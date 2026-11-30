@@ -67,6 +67,13 @@
 **Facebook:** `Ganó A: cargaste a Lía y la familia está junta. Pero Don Chuy sigue afuera. A) Sales por él B) Te quedas con tu familia. Comenta. (Ficción animada)`
 **Fijado:** `🅰️ = sales por Don Chuy · 🅱️ = te quedas con tu familia. Gana el comentario con más likes.`
 
+## EP8 · Siguen remando (Parte 8) — ganó B en la Parte 6
+**TikTok:** `Ustedes eligieron seguir remando 💔 Lo dejaron atrás… pero se agarró de una puerta. Y en la colina está Don Chuy. ¿Van por él o primero a la capilla? A o B 👇 #elmarsefue #donchuy #tudecides #animacion #historias #fyp`
+**Instagram:** `Ustedes eligieron: seguir remando 🚣 Rosa, Beto y Doña Carmen dejaron atrás al hombre que no sabía nadar… y la culpa pesa. Luego lo ven agarrado a una puerta 🙏 Y en la colina: un señor de sombrero. Es Don Chuy, el dueño de la lancha. 🅰️ Van por Don Chuy (tal vez no llegan a la capilla) 🅱️ Primero a la capilla. Comenta 👇 — Ficción animada. #elmarsefue #loquecuentadonchuy #animacion3d #reels`
+**YouTube Shorts:** título `Lo dejaron atrás… ¿hicieron bien? 🌊 #shorts` · descripción `Parte 8 de "El Mar se Fue". Ganó B: siguieron remando. Comenta A o B: lo que gane, pasa. Ficción animada. #elmarsefue #donchuy`
+**Facebook:** `Ganó B: siguieron remando y dejaron atrás al hombre. Ahora ven a Don Chuy en la colina. A) Van por él B) Primero a la capilla. Comenta. (Ficción animada)`
+**Fijado:** `🅰️ = van por Don Chuy · 🅱️ = primero a la capilla. Gana el comentario con más likes.`
+
 ## Al publicar
 - Activa la etiqueta de **contenido generado con IA**.
 - Portada con texto: `EL MAR SE FUE · PARTE 1` / `PARTE 2`.
