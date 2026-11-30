@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<style>
+  :root { --tinta:#0E1A2B; --tinta2:#16263D; --amarillo:#FFC83D; --verde:#25D366; --blanco:#F7F4EC; --gris:#9DB0C8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { width:1080px; height:1920px; overflow:hidden; background:var(--tinta); }
+  body { font-family:'Inter Display','Inter',sans-serif; color:var(--blanco); position:relative; }
+  .rejilla { position:absolute; inset:0; background-image:
+      linear-gradient(rgba(255,255,255,.035) 2px, transparent 2px),
+      linear-gradient(90deg, rgba(255,255,255,.035) 2px, transparent 2px);
+    background-size:90px 90px; }
+  .glow { position:absolute; width:1100px; height:1100px; border-radius:50%; left:-10px; top:330px;
+    background:radial-gradient(circle, rgba(255,200,61,.13), transparent 62%); }
+  .marca { position:absolute; top:150px; left:0; right:0; text-align:center; }
+  .marca span { display:inline-block; padding:16px 34px; border:3px solid var(--amarillo); border-radius:60px;
+    font-weight:800; font-size:34px; letter-spacing:6px; color:var(--amarillo); }
+  .puntos { position:absolute; top:255px; left:0; right:0; display:flex; justify-content:center; gap:18px; }
+  .puntos i { width:22px; height:22px; border-radius:50%; background:rgba(255,255,255,.15); transition:none; }
+  .puntos i.on { background:var(--amarillo); }
+  .centro { position:absolute; left:80px; right:80px; top:430px; height:820px;
+    display:flex; flex-direction:column; justify-content:center; align-items:flex-start; }
+  .num { width:190px; height:190px; border-radius:40px; background:var(--amarillo); color:var(--tinta);
+    font-weight:900; font-size:140px; line-height:190px; text-align:center; margin-bottom:46px;
+    box-shadow:0 18px 0 rgba(0,0,0,.25); }
+  .titulo { font-weight:900; font-size:104px; line-height:1.02; letter-spacing:-2px; }
+  .titulo.cta { color:var(--amarillo); }
+  .sub { margin-top:34px; font-weight:600; font-size:48px; line-height:1.2; color:var(--gris); }
+  .visual { margin-top:56px; width:100%; }
+  .busca { background:var(--blanco); color:#333; border-radius:70px; padding:34px 46px; font-size:44px; font-weight:600;
+    display:flex; align-items:center; gap:26px; }
+  .busca b { width:46px; height:46px; border:7px solid #888; border-radius:50%; position:relative; flex:none; }
+  .busca b::after { content:''; position:absolute; width:22px; height:7px; background:#888; right:-20px; bottom:-8px; transform:rotate(45deg); }
+  .nores { margin-top:30px; font-size:44px; font-weight:700; color:#FF7A6B; padding-left:20px; }
+  .cal { display:flex; gap:14px; flex-wrap:wrap; }
+  .cal div { width:164px; height:170px; border-radius:30px; background:var(--tinta2); border:4px solid rgba(255,255,255,.12);
+    display:flex; flex-direction:column; align-items:center; justify-content:center; }
+  .cal div b { font-size:76px; font-weight:900; } .cal div small { font-size:30px; color:var(--gris); font-weight:700; }
+  .cal div.mark { border-color:var(--amarillo); } .cal div.mark b { color:var(--amarillo); }
+  .chat { display:flex; flex-direction:column; gap:22px; }
+  .burbuja { max-width:80%; padding:26px 34px; border-radius:34px; font-size:42px; font-weight:600; line-height:1.25; }
+  .burbuja.cli { background:var(--tinta2); border-bottom-left-radius:8px; }
+  .burbuja.neg { align-self:flex-end; background:#1E6B47; border-bottom-right-radius:8px; }
+  .subs { position:absolute; left:70px; right:70px; top:1370px; height:300px; display:flex; align-items:center; justify-content:center; text-align:center; }
+  .subs p { font-weight:800; font-size:62px; line-height:1.18; background:rgba(0,0,0,.42); padding:22px 34px; border-radius:26px; }
+  .subs p em { font-style:normal; color:var(--amarillo); }
+  .pie { position:absolute; bottom:120px; left:0; right:0; text-align:center; font-size:34px; font-weight:700; color:var(--gris); letter-spacing:2px; }
+  .barra { position:absolute; left:0; top:0; height:12px; background:var(--amarillo); }
+</style></head>
+<body>
+  <div class="rejilla"></div><div class="glow"></div>
+  <div class="barra" id="barra"></div>
+  <div class="marca"><span>CHANGARRO DIGITAL</span></div>
+  <div class="puntos" id="puntos"></div>
+  <div class="centro" id="centro"></div>
+  <div class="subs"><p id="subs"></p></div>
+  <div class="pie" id="pie">Trucos gratis para tu negocio</div>
+<script>
+let D = null;
+const ease = x => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
+function visualHTML(v) {
+  if (v === 'busqueda') return `<div class="busca"><b></b>barbería cerca de mí</div><div class="nores">Tu negocio: no aparece</div>`;
+  if (v === 'calendario') return `<div class="cal">${[['12','DIC'],['24','DIC'],['25','DIC'],['31','DIC'],['1','ENE']].map(([d,m])=>`<div class="${d==='24'||d==='31'?'mark':''}"><b>${d}</b><small>${m}</small></div>`).join('')}</div>`;
+  if (v === 'chat') return `<div class="chat"><div class="burbuja cli">Hola, ¿precios?</div><div class="burbuja neg">/precios</div></div>`;
+  return '';
+}
+let ultima = -1;
+window.cargar = d => { D = d; const pasos = d.escenas.filter(e => e.tipo === 'paso').length;
+  document.getElementById('puntos').innerHTML = Array.from({length:pasos}, () => '<i></i>').join(''); };
+window.cuadro = t => {
+  const E = D.escenas; let i = E.findIndex((e, k) => t >= e.ini && (k === E.length - 1 || t < E[k + 1].ini));
+  if (i < 0) i = 0; const e = E[i];
+  if (i !== ultima) { ultima = i;
+    document.getElementById('centro').innerHTML =
+      (e.tipo === 'paso' ? `<div class="num" id="anNum">${e.n}</div>` : '') +
+      `<div class="titulo ${e.tipo === 'cta' ? 'cta' : ''}" id="anTit">${e.titulo}</div>` +
+      (e.sub ? `<div class="sub" id="anSub">${e.sub}</div>` : '') +
+      (e.visual ? `<div class="visual" id="anVis">${visualHTML(e.visual)}</div>` : '');
+    [...document.querySelectorAll('#puntos i')].forEach((p, k) => p.classList.toggle('on', e.tipo === 'paso' ? k < e.n : e.tipo === 'cta'));
+  }
+  const lt = t - e.ini;
+  const anim = (id, delay, dy) => { const el = document.getElementById(id); if (!el) return;
+    const p = ease((lt - delay) / 0.35); el.style.opacity = p; el.style.transform = `translateY(${(1 - p) * dy}px)`; };
+  const num = document.getElementById('anNum');
+  if (num) { const p = ease(lt / 0.3); num.style.transform = `scale(${0.4 + 0.6 * p + Math.sin(Math.min(1, lt / 0.5) * Math.PI) * 0.08})`; num.style.opacity = p; }
+  anim('anTit', 0.08, 60); anim('anSub', 0.25, 40); anim('anVis', 0.4, 50);
+  const c = D.subs.find(s => t >= s.ini && t < s.fin);
+  document.getElementById('subs').parentElement.style.opacity = c ? 1 : 0;
+  document.getElementById('subs').innerHTML = c ? c.html : '';
+  document.getElementById('barra').style.width = (t / D.dur * 1080) + 'px';
+};
+</script></body></html>
