@@ -190,6 +190,12 @@ def efectos(guion, dur):
             for n in range(8): poner(buf, pasa_altos(ruido(0.06, 45, 2600 + n), 0.9) * 0.25, t0 + 0.4 + n * 0.45)
             poner(buf, sfx_mezcla(d - 4.5) * 0.5, t0 + 4)
         elif a == "crema": poner(buf, sfx_mezcla(d - 1.6) * 0.6, t0 + 0.3); poner(buf, sfx_brillo(), t0 + d - 1.2)
+        elif a == "verduomelet": poner(buf, sfx_chisporroteo(d - 1) * 0.6, t0 + 1.0)
+        elif a == "bateomelet": poner(buf, sfx_mezcla(d - 1) * 0.6, t0 + 0.8)
+        elif a == "vierte": poner(buf, sfx_chisporroteo(d - 3.5) * 0.5, t0 + 3.2)
+        elif a == "rellena":
+            for k in range(3): poner(buf, sfx_pop() * 0.35, t0 + 3.1 + k * 0.9)
+        elif a == "dobla": poner(buf, sfx_whoosh() * 0.5, t0 + 0.3); poner(buf, sfx_whoosh() * 0.4, t0 + 4.7)
         elif a == "sazona": poner(buf, sfx_pop() * 0.4, t0 + 0.6)
         elif a == "asacarne": poner(buf, sfx_chisporroteo(4.4) * 0.9, t0 + 0.5); poner(buf, sfx_corte(5) * 0.5, t0 + 6.9)
         elif a == "guaca": poner(buf, sfx_mezcla(d - 1) * 0.5, t0 + 0.9)
