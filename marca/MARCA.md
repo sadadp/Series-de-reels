@@ -74,6 +74,13 @@
 **Facebook:** `Ganó B: siguieron remando y dejaron atrás al hombre. Ahora ven a Don Chuy en la colina. A) Van por él B) Primero a la capilla. Comenta. (Ficción animada)`
 **Fijado:** `🅰️ = van por Don Chuy · 🅱️ = primero a la capilla. Gana el comentario con más likes.`
 
+## EP9 · Por Don Chuy (Parte 9) — ganó A en la Parte 7
+**TikTok:** `Ustedes eligieron salir por Don Chuy 🌊 Le prometiste a tu familia que regresas… pero Don Chuy ya no puede caminar. Y a lo lejos viene una lancha. ¿Lo cargas tú o esperan? A o B 👇 #elmarsefue #donchuy #tudecides #animacion #historias #fyp`
+**Instagram:** `Ustedes eligieron: salir por Don Chuy 🙏 Lía te suplicó que no te fueras. Dani te hizo prometer que regresas. Llegaste con Don Chuy… pero su pierna ya no responde, y el agua sigue subiendo. A lo lejos: una lancha 🚤 "Es mi lancha…" 🅰️ Lo cargas tú, ya 🅱️ Esperan la lancha (no sabes quién la trae). Comenta 👇 — Ficción animada. #elmarsefue #loquecuentadonchuy #animacion3d #reels`
+**YouTube Shorts:** título `Volvió por él… ¿y ahora qué? 🌊 #shorts` · descripción `Parte 9 de "El Mar se Fue". Ganó A: saliste por Don Chuy. Comenta A o B: lo que gane, pasa. Ficción animada. #elmarsefue #donchuy`
+**Facebook:** `Ganó A: saliste por Don Chuy. Llegaste, pero él ya no puede caminar y viene una lancha a lo lejos. A) Lo cargas tú B) Esperan la lancha. Comenta. (Ficción animada)`
+**Fijado:** `🅰️ = lo cargas tú · 🅱️ = esperan la lancha. Gana el comentario con más likes.`
+
 ## Al publicar
 - Activa la etiqueta de **contenido generado con IA**.
 - Portada con texto: `EL MAR SE FUE · PARTE 1` / `PARTE 2`.
