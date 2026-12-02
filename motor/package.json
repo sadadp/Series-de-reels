@@ -1,0 +1,26 @@
+{
+  "name": "motor-reels",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "node scripts/render.mjs"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^5.3.0",
+    "@fontsource/montserrat": "^5.3.0",
+    "@react-three/fiber": "^8.18.0",
+    "@remotion/bundler": "^4.0.548",
+    "@remotion/cli": "^4.0.548",
+    "@remotion/google-fonts": "^4.0.548",
+    "@remotion/renderer": "^4.0.548",
+    "@remotion/three": "^4.0.548",
+    "@types/react": "^18.3.32",
+    "@types/three": "^0.187.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.548",
+    "three": "^0.187.0",
+    "typescript": "^7.0.2"
+  }
+}

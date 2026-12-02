@@ -1,0 +1,26 @@
+{
+  "slug": "2026-12-02_fortuna-buffett",
+  "tono": "irreverente",
+  "scenes": [
+    {"at": "Murió el hombre", "type": "hook", "obj": "monedas", "props": {"kicker": "MURIÓ WARREN BUFFETT", "titulo": "$160 MIL MILLONES", "sub": "¿y sus hijos?"}},
+    {"at": "¿Qué chingados va", "type": "titulo", "obj": "flujo", "props": {"titulo": "¿A dónde va la lana?", "color": "alerta"}},
+    {"at": "Warren Buffett, el", "type": "titulo", "obj": "pilares", "props": {"kicker": "QUIÉN ERA", "titulo": "Warren Buffett", "sub": "El inversionista más famoso del planeta"}},
+    {"at": "murió este primero", "type": "dato", "obj": "linea", "props": {"kicker": "1 DE DICIEMBRE 2026", "numero": 96, "sufijo": " años", "label": "Murió en Omaha, Nebraska"}},
+    {"at": "Y ojo con", "type": "titulo", "obj": "casa", "props": {"kicker": "DATO RARO", "titulo": "La misma casa", "sub": "desde 1958"}},
+    {"at": "por treinta y", "type": "dato", "obj": "casa", "props": {"numero": 31500, "prefijo": "$", "label": "Lo que pagó por su casa en 1958"}},
+    {"at": "Con una fortuna", "type": "dato", "obj": "monedas", "props": {"numero": 160000000000, "prefijo": "$", "label": "Su fortuna estimada (USD)"}},
+    {"at": "Desde hace años", "type": "dato", "obj": "dona", "props": {"kicker": "SU PLAN", "numero": 99, "prefijo": "+", "sufijo": "%", "label": "No es para su familia", "pct": 99}},
+    {"at": "Es para regalarse", "type": "titulo", "obj": "dona", "props": {"titulo": "Es para regalarse", "pct": 99}},
+    {"at": "Pero aquí es", "type": "titulo", "obj": "corte", "props": {"kicker": "GIRO", "titulo": "Aquí se pone peor", "color": "alerta"}},
+    {"at": "Durante casi veinte", "type": "dato", "obj": "flujo", "props": {"kicker": "CASI 20 AÑOS", "numero": 47000000000, "prefijo": "+$", "label": "a la Fundación Gates"}},
+    {"at": "Y de repente...", "type": "titulo", "obj": "corte", "props": {"kicker": "GATES", "titulo": "Le cerró la llave", "sub": "Ni un centavo más tras su muerte", "color": "alerta"}},
+    {"at": "¿Entonces a dónde", "type": "titulo", "obj": "pilares", "props": {"kicker": "EL DESTINO", "titulo": "4 fundaciones", "sub": "manejadas por sus propios hijos"}},
+    {"at": "Susie, Howard", "type": "lista", "obj": "pilares", "props": {"titulo": "Sus hijos", "items": ["Susie", "Howard", "Peter"]}},
+    {"at": "Y tienen fecha", "type": "titulo", "obj": "linea", "props": {"kicker": "FECHA LÍMITE", "titulo": "31 dic 2034", "sub": "todas las acciones entregadas", "color": "alerta"}},
+    {"at": "O sea, los", "type": "titulo", "obj": "monedas", "props": {"kicker": "DATO BOMBA", "titulo": "No heredan la fortuna", "sub": "Heredan la chamba de regalarla"}},
+    {"at": "Guárdate esto", "type": "lista", "obj": "pilares", "props": {"titulo": "Guárdate esto", "items": ["$160 mil millones", "+99% a caridad", "4 fundaciones · 2034"]}},
+    {"at": "Y aquí va", "type": "dilema", "obj": "monedas", "props": {"kicker": "TÚ QUÉ HARÍAS", "a": "Caridad", "b": "Hijos"}},
+    {"at": "Porque Buffett decía", "type": "titulo", "obj": "casa", "props": {"kicker": "LA REGLA DE BUFFETT", "titulo": "“Suficiente para hacer cualquier cosa…”", "sub": "…pero no tanto como para no hacer nada."}},
+    {"at": "Y con esa", "type": "hook", "obj": "monedas", "props": {"titulo": "$160 MIL MILLONES", "sub": "¿y sus hijos?"}}
+  ]
+}

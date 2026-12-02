@@ -1,0 +1,14 @@
+{
+  "drive": {
+    "raiz": "11b5uwKIZlIK0-mLJLNJh4-je_8sZHlJ7",
+    "01_Ideas_y_Fuentes": "1IwWFnpptyXBNXuCiSBaIrwYysaBfW_Un",
+    "02_Referencias": "19Y5aQkWi_DZupfvaoJ94WkevTqhJUb4v",
+    "03_Captions_y_Copy": "1b9uuCWk4eVvU2Pw7u590sJECxRHIameD",
+    "04_Videos_Finalizados": "1k96VVEhel3mjmYL7-g1ogqek9vCUhmLa",
+    "05_Pendientes_Subida_Manual": "1oTJIUr1ftKyiApcy5KjVe19whUb28SyB"
+  },
+  "voz": {"voice_id": "svrHd8NySjbCTALnWLoS", "nombre": "Arturo (mexicano, casual)", "modelo": "eleven_multilingual_v2", "speed": 1.08, "stability": 0.38, "style": 0.45},
+  "tono": "irreverente",
+  "duracion_objetivo_s": [65, 120],
+  "publicacion": {"nivel_actual": 3, "youtube": "pendiente_credenciales", "tiktok": "pendiente_credenciales", "instagram": "pendiente_credenciales", "facebook": "pendiente_credenciales"}
+}
