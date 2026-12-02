@@ -33,20 +33,22 @@ scenes.forEach((s, i) => {
 });
 const pub = path.join(motor, 'public', plan.slug);
 fs.mkdirSync(pub, {recursive: true});
+fs.copyFileSync(path.join(motor, 'assets_grano.png'), path.join(motor, 'public', 'grano.png'));
 fs.copyFileSync(path.join(dir, 'voz_limpia.wav'), path.join(pub, 'voz.wav'));
-const props = {audio: `${plan.slug}/voz.wav`, music: `${plan.slug}/musica.wav`, sfx: `${plan.slug}/sfx.wav`, words, scenes, duration, tono: plan.tono || 'irreverente'};
+const props = {audio: `${plan.slug}/voz.wav`, music: `${plan.slug}/musica.wav`, sfx: `${plan.slug}/sfx.wav`, words, scenes, duration, tono: plan.tono || 'irreverente', grano: !!plan.grano};
 fs.writeFileSync(path.join(dir, 'props.json'), JSON.stringify(props, null, 1));
 execFileSync('python3', [path.join(motor, 'scripts/audio_fx.py'), path.join(dir, 'props.json'), pub], {stdio: 'inherit'});
 
 const serveUrl = await bundle({entryPoint: path.join(motor, 'src/index.ts')});
-const comp = await selectComposition({serveUrl, id: 'Reel', inputProps: props, chromiumOptions: {gl: 'angle'}, browserExecutable: BROWSER});
+const comp = await selectComposition({serveUrl, id: 'Reel', inputProps: props, chromiumOptions: {gl: process.env.GL || 'angle'}, browserExecutable: BROWSER});
 const frames = process.env.FRAMES ? process.env.FRAMES.split('-').map(Number) : null;
 const out = path.join(dir, frames ? 'preview.mp4' : `${plan.slug}.mp4`);
 let last = 0;
 await renderMedia({
   composition: comp, serveUrl, codec: 'h264', outputLocation: out, inputProps: props,
-  crf: 18, audioBitrate: '320k', pixelFormat: 'yuv420p', concurrency: Number(process.env.CONC || 3),
-  chromiumOptions: {gl: 'angle'}, browserExecutable: BROWSER, frameRange: frames || undefined, timeoutInMilliseconds: 120000,
+  envVariables: Object.fromEntries(Object.entries(process.env).filter(([k]) => k.startsWith('REMOTION_'))),
+  crf: 17, x264Preset: 'veryfast', audioBitrate: '320k', pixelFormat: 'yuv420p', concurrency: Number(process.env.CONC || Math.min(4, (await import('node:os')).cpus().length)),
+  chromiumOptions: {gl: process.env.GL || 'angle'}, browserExecutable: BROWSER, frameRange: frames || undefined, timeoutInMilliseconds: 120000,
   onProgress: ({progress}) => { const p = Math.floor(progress * 20); if (p !== last) { last = p; console.log(`render ${p * 5}%`); } },
 });
 console.log('LISTO', out);

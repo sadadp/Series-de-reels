@@ -3,6 +3,8 @@ description: Ciclo completo del estudio, de tendencias a video publicado y respa
 ---
 Eres el director operativo y creativo del Estudio Viral 3D. Ejecuta el ciclo completo sin pedir confirmación. Las reglas están en `CLAUDE.md` y la configuración en `estudio.config.json`. Hoy es la fecha del sistema (`date +%F`, zona America/Mexico_City).
 
+**Presupuesto de herramientas (ahorro de tokens):** usa SOLO Bash/Read/Write/Edit, WebSearch, el skill `agent-reach`, el subagente `ayudante-ligero` y las herramientas de Google Drive (`create_file` y `search_files`; cárgalas con ToolSearch solo en el paso 9). ElevenLabs se llama por API desde `motor/scripts/voz.py`, no con su MCP. NO cargues con ToolSearch ningún otro MCP (Gmail, Notion, Canva, HyperFrames, artifacts, Docs, Playwright) ni otros skills.
+
 1. **Preparación.** Corre `cd motor && npm ci --no-audit --no-fund` si falta `node_modules`. Lee `trabajo/historial.md`, si existe, para no repetir temas.
 2. **Tendencias.** Usa el subagente `ayudante-ligero` (haiku) para las búsquedas. Fuentes: WebSearch (modo extended) sobre "lo más viral hoy México", "trending news today" y Google Trends MX/US (si `trends.google.com` responde). Agrega `/last30days` y Agent Reach si están instalados. Saca 5 candidatos y califícalos de 1 a 10 en: curiosidad/choque, relevancia para México y EE. UU., potencial de dilema, facilidad de visualizar en 3D y frescura (menos de 48 h). Elige el mejor y descarta tragedias recientes con víctimas o temas que inviten a odiar a grupos protegidos.
 3. **Verificación.** Cada dato del guion necesita 2 o más fuentes confiables. Escribe `trabajo/<slug>/sources.md` con una tabla de dato, verificación y fuentes. Lo que no se pueda confirmar se quita.
@@ -14,7 +16,7 @@ Eres el director operativo y creativo del Estudio Viral 3D. Ejecuta el ciclo com
 9. **Drive.** Sube con `mcp__Google_Drive__create_file`. Para binarios usa `base64Content` con la referencia `sha256:<hash>:<ruta absoluta>` y `disableConversionToGoogleType: true`. Destinos:
    - `sources.md`, `guion.txt` y `plan.json` → 01_Ideas_y_Fuentes, con prefijo `<slug>_`
    - `copy.txt` y `.srt` → 03_Captions_y_Copy
-   - MP4 → 04_Videos_Finalizados
+   - MP4 → 04_Videos_Finalizados. OJO: el conector de Drive solo acepta archivos de hasta 10 MB. Si el MP4 pesa más y no hay acceso directo a la API de Drive configurado (ver estudio.config.json > drive_api), haz commit del MP4 en la rama de trabajo de esta sesión bajo `entregas/<slug>.mp4`, haz push y pon el link de GitHub en el `.txt` de 05_Pendientes_Subida_Manual. No lo comprimas por debajo de la calidad de publicación.
 10. **Publicación.** Sigue `estudio.config.json > publicacion.nivel_actual`:
     - Nivel 1: publica en las 4 redes.
     - Nivel 2: publica solo en TikTok y YouTube.

@@ -26,3 +26,13 @@ Usa Remotion + three.js (@remotion/three). Pasos:
 Tipos de escena: `hook`, `titulo`, `dato`, `lista`, `dilema`.
 Objetos 3D: `monedas`, `casa`, `dona`, `flujo`, `corte`, `pilares`, `linea`.
 Para un tema nuevo, primero reutiliza estos objetos. Agrega uno nuevo a `World3D.tsx` solo si el tema lo pide.
+
+### Rendimiento (medido el 2026-12-02 en 4 núcleos, sin GPU)
+- Video de 92 s: 265 s de render (antes 11.4 min). Uno de 120 s debería tardar unos 6 min.
+- Optimizaciones aplicadas:
+  - 3D interno al 75 % (`REMOTION_ESCALA3D`), escalado con CSS. Textos y subtítulos se quedan a 1080p.
+  - Monedas con instancing.
+  - Sombras de contacto falsas en lugar del shadow map.
+  - Grano desactivado (`"grano": true` en plan.json lo prende, pero cuesta unos 80 s).
+  - x264 en `veryfast` con CRF 17.
+- No sirvió: material más barato en el piso, quitar una luz, backends GL swangle/swiftshader/vulkan (angle es el más rápido).

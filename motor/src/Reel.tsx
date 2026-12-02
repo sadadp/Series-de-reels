@@ -7,7 +7,7 @@ import {World3D, Scene} from './World3D';
 import {C, FONT_TITULO, FONT_TEXTO} from './theme';
 
 export type Word = {w: string; s: number; e: number};
-export type ReelProps = {audio: string; music?: string; sfx?: string; words: Word[]; scenes: Scene[]; duration: number; tono?: 'irreverente' | 'bleep' | 'limpio'};
+export type ReelProps = {audio: string; music?: string; sfx?: string; words: Word[]; scenes: Scene[]; duration: number; tono?: 'irreverente' | 'bleep' | 'limpio'; grano?: boolean};
 
 const GROSERIAS = ['chingados', 'chingada', 'cabrona', 'cabrón', 'pinche', 'verga'];
 const censura = (w: string) => {
@@ -148,7 +148,7 @@ const Captions: React.FC<{words: Word[]; tono: string}> = ({words, tono}) => {
         const on = t >= w.s - 0.03 && t <= w.e + 0.05;
         const txt = (tono === 'irreverente' ? w.w : censura(w.w)).replace(/[.,…]+$/, '').toUpperCase();
         return (
-          <span key={i} style={{display: 'inline-block', margin: '0 18px', fontFamily: FONT_TEXTO, fontWeight: 900, fontSize: 92, lineHeight: 1.1, color: on ? C.acento : C.texto, transform: on ? 'scale(1.08) translateY(-6px)' : 'none', WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', textShadow: '0 8px 0 #000, 0 0 30px rgba(0,0,0,.9)'}}>
+          <span key={i} style={{display: 'inline-block', margin: '0 24px', fontFamily: FONT_TEXTO, fontWeight: 900, fontSize: 92, lineHeight: 1.1, color: on ? C.acento : C.texto, transform: on ? 'scale(1.08) translateY(-6px)' : 'none', WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', textShadow: '0 8px 0 #000, 0 0 30px rgba(0,0,0,.9)'}}>
             {txt}
           </span>
         );
@@ -157,21 +157,15 @@ const Captions: React.FC<{words: Word[]; tono: string}> = ({words, tono}) => {
   );
 };
 
+// Grano: textura de ruido precalculada, desplazada por cuadro (antes feTurbulence por cuadro)
 const Grain: React.FC = () => {
   const frame = useCurrentFrame();
-  return (
-    <AbsoluteFill style={{pointerEvents: 'none', mixBlendMode: 'overlay', opacity: 0.18}}>
-      <svg width="100%" height="100%">
-        <filter id="n">
-          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={frame % 20} />
-        </filter>
-        <rect width="100%" height="100%" filter="url(#n)" />
-      </svg>
-    </AbsoluteFill>
-  );
+  const x = Math.floor(rnd2(frame) * 256), y = Math.floor(rnd2(frame + 99) * 256);
+  return <AbsoluteFill style={{pointerEvents: 'none', opacity: 0.07, backgroundImage: `url(${staticFile('grano.png')})`, backgroundPosition: `${x}px ${y}px`}} />;
 };
+const rnd2 = (i: number) => { const v = Math.sin(i * 91.7 + 3.1) * 43758.5453; return v - Math.floor(v); };
 
-export const Reel: React.FC<ReelProps> = ({audio, music, sfx, words, scenes, duration, tono = 'irreverente'}) => {
+export const Reel: React.FC<ReelProps> = ({audio, music, sfx, words, scenes, duration, tono = 'irreverente', grano = false}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const t = frame / fps;
@@ -193,7 +187,7 @@ export const Reel: React.FC<ReelProps> = ({audio, music, sfx, words, scenes, dur
         return d >= 0 && d < 0.15 && i > 0 ? <AbsoluteFill key={'f' + i} style={{background: C.texto, opacity: 0.35 * (1 - d / 0.15)}} /> : null;
       })}
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at center, transparent 50%, rgba(0,0,0,0.75) 100%)'}} />
-      <Grain />
+      {grano && <Grain />}
       <Captions words={words} tono={tono} />
       <div style={{position: 'absolute', bottom: 0, left: 0, height: 10, width: `${(t / duration) * 100}%`, background: C.acento}} />
       {audio && <Audio src={staticFile(audio)} />}
@@ -211,7 +205,7 @@ const SceneView: React.FC<{scene: Scene; idx: number}> = ({scene, idx}) => {
   return (
     <AbsoluteFill>
       <World3DLocal scene={abs} idx={idx} />
-      <Overlay scene={scene} t={t} />
+      <Overlay scene={scene} t={idx === 0 ? t + 0.8 : t} />
     </AbsoluteFill>
   );
 };
