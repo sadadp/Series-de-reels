@@ -81,6 +81,13 @@
 **Facebook:** `Ganó A: saliste por Don Chuy. Llegaste, pero él ya no puede caminar y viene una lancha a lo lejos. A) Lo cargas tú B) Esperan la lancha. Comenta. (Ficción animada)`
 **Fijado:** `🅰️ = lo cargas tú · 🅱️ = esperan la lancha. Gana el comentario con más likes.`
 
+## EP10 · La capilla se llena (Parte 10) — ganó B en la Parte 8
+**TikTok:** `Ustedes eligieron ir primero a la capilla ⛪ Rosa, Beto y Doña Carmen llegan… y Lía se entera de que su hermano está allá afuera con Don Chuy. Beto tiene la lancha. ¿Va por ellos o nadie sale? A o B 👇 #elmarsefue #donchuy #tudecides #animacion #historias #fyp`
+**Instagram:** `Ustedes eligieron: primero a la capilla ⛪ Las dos historias por fin se juntan: el Padre abre, Rosa, Beto y Doña Carmen entran… y Dani pregunta por el muchacho que salió por Don Chuy. "¡Es mi hermano!" 😭 Beto dice que puede ir con la lancha… pero el agua sigue subiendo. 🅰️ Beto va por ellos 🅱️ Nadie sale: esperan y rezan. Comenta 👇 — Ficción animada. #elmarsefue #loquecuentadonchuy #animacion3d #reels`
+**YouTube Shorts:** título `¿Quién va por ellos? 🌊 #shorts` · descripción `Parte 10 de "El Mar se Fue". Ganó B: primero a la capilla. Comenta A o B: lo que gane, pasa. Ficción animada. #elmarsefue #donchuy`
+**Facebook:** `Ganó B: llegaron primero a la capilla y las dos familias se juntan. Pero allá afuera siguen Don Chuy y el muchacho. A) Beto va por ellos B) Nadie sale. Comenta. (Ficción animada)`
+**Fijado:** `🅰️ = Beto va por ellos · 🅱️ = nadie sale. Gana el comentario con más likes.`
+
 ## Al publicar
 - Activa la etiqueta de **contenido generado con IA**.
 - Portada con texto: `EL MAR SE FUE · PARTE 1` / `PARTE 2`.
