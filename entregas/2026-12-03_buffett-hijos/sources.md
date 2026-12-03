@@ -1,0 +1,5 @@
+- Fundación Gates sin dinero tras su muerte: komonews.com (Buffett donates to Gates Foundation, plans to cut the charity off), fortune.com 2026-07-14 (ends $48B Gates donations, redirects to children's foundations).
+- Fundaciones familiares manejadas por sus hijos: nebraskapublicmedia.org (carta final), es.benzinga.com, portafolio.co.
+- PENDIENTE de 2ª fuente: cifra "160 mil millones" (impuesta en el hook por el usuario); "casi 20 años" a Gates.
+- Cita "suficiente para hacer cualquier cosa, pero no tanto como para no hacer nada": atribuida a Buffett (publicaciones varias).
+- NO confirmado: muerte de Buffett (no aparece en fuentes) → el guion no la afirma.

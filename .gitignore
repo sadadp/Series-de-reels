@@ -7,3 +7,4 @@ trabajo/*/
 *.mp3
 !assets/audio/*.mp3
 !assets/audio/muestras/*.mp3
+!entregas/**/*.mp4
