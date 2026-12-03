@@ -1,5 +1,8 @@
-- Fundación Gates sin dinero tras su muerte: komonews.com (Buffett donates to Gates Foundation, plans to cut the charity off), fortune.com 2026-07-14 (ends $48B Gates donations, redirects to children's foundations).
-- Fundaciones familiares manejadas por sus hijos: nebraskapublicmedia.org (carta final), es.benzinga.com, portafolio.co.
-- PENDIENTE de 2ª fuente: cifra "160 mil millones" (impuesta en el hook por el usuario); "casi 20 años" a Gates.
-- Cita "suficiente para hacer cualquier cosa, pero no tanto como para no hacer nada": atribuida a Buffett (publicaciones varias).
-- NO confirmado: muerte de Buffett (no aparece en fuentes) → el guion no la afirma.
+Datos verificados por el usuario (2026-12-03):
+- Falleció el 1 dic 2026 a los 96 años: https://www.berkshirehathaway.com/dec0126.pdf · https://www.theguardian.com/business/2026/dec/02/warren-buffett-obituary · https://time.com/article/2026/12/02/warren-buffett-dies/
+- Fortuna al morir: ~$158 mil millones (Forbes) / cerca de $160 mil millones (Bloomberg).
+- ~99.5% de sus acciones a las 4 fundaciones familiares de sus hijos, fecha límite 31 dic 2034, $0 a la Fundación Gates: https://stablecoininsider.org/warren-buffett-net-worth/ (única fuente citada para el plazo; falta 2ª fuente)
+- Gates sin dinero tras su muerte: komonews.com, fortune.com (2026-07-14).
+- Fundaciones manejadas por sus hijos (Susie, Howard, Peter): nebraskapublicmedia.org (carta final), es.benzinga.com, portafolio.co.
+- Cita "suficiente para hacer cualquier cosa… pero no tanto como para no hacer nada": atribuida a Buffett.
+- Hook "160 mil millones": cubierto por Bloomberg (~160) y Forbes (~158).
