@@ -1,0 +1,40 @@
+name: Publicar entregas
+on:
+  push:
+    paths: ['entregas/**/*.mp4']
+  workflow_dispatch:
+    inputs:
+      video: {description: 'Ruta del MP4 en entregas/ a publicar', required: true}
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - name: Detectar MP4 nuevos
+        id: v
+        run: |
+          if [ -n "${{ inputs.video }}" ]; then echo "${{ inputs.video }}" > lista.txt
+          else
+            B="${{ github.event.before }}"
+            if [ -z "${B//0/}" ] || ! git cat-file -e "$B" 2>/dev/null; then B="${{ github.sha }}~1"; fi
+            git diff --name-only --diff-filter=AM "$B" "${{ github.sha }}" -- 'entregas/**/*.mp4' > lista.txt
+          fi
+          cat lista.txt
+      - name: Publicar
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+        run: while read -r f; do [ -n "$f" ] && python3 scripts/publicar.py "$f"; done < lista.txt
+      - name: Paquete TikTok (subida manual)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tiktok-listo
+          path: |
+            entregas/**/*.mp4
+            entregas/**/tiktok.txt

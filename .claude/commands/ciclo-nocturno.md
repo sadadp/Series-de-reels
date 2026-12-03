@@ -17,12 +17,8 @@ Eres el director operativo y creativo del Estudio Viral 3D. Ejecuta el ciclo com
    - `sources.md`, `guion.txt` y `plan.json` → 01_Ideas_y_Fuentes, con prefijo `<slug>_`
    - `copy.txt` y `.srt` → 03_Captions_y_Copy
    - MP4 → 04_Videos_Finalizados. OJO: el conector de Drive solo acepta archivos de hasta 10 MB. Si el MP4 pesa más y no hay acceso directo a la API de Drive configurado (ver estudio.config.json > drive_api), haz commit del MP4 en la rama de trabajo de esta sesión bajo `entregas/<slug>.mp4`, haz push y pon el link de GitHub en el `.txt` de 05_Pendientes_Subida_Manual. No lo comprimas por debajo de la calidad de publicación.
-10. **Publicación.** Sigue `estudio.config.json > publicacion.nivel_actual`:
-    - Nivel 1: publica en las 4 redes.
-    - Nivel 2: publica solo en TikTok y YouTube.
-    - Nivel 3: publica solo en YouTube.
+10. **Publicación.** Ya no se publica desde aquí: el workflow `.github/workflows/publicar.yml` sube a YouTube Shorts, Instagram Reels y Facebook Reels cuando llega un MP4 nuevo a `entregas/`. Copia el MP4, `guion.txt`, `sources.md` y `copy.txt` (formato `TITULO:`, `CAPTION:`, `HASHTAGS:`, `DESCRIPCION_YT:`) a `entregas/<slug>/`, haz commit y push. TikTok es manual: el workflow deja el MP4 y `tiktok.txt` como artefacto `tiktok-listo`; avísalo en el resumen.
 
-    Lo que no se publique (o falle) va a 05_Pendientes_Subida_Manual: el MP4 y un `<slug>.txt` con título, caption y hashtags.
 11. **Registro.** Agrega una fila a `aprendizajes.md` en 01_Ideas_y_Fuentes y una línea a `trabajo/historial.md` (fecha, slug, hook). Haz commit y push de `trabajo/historial.md`.
 12. **Limpieza.** Confirma que todo subió y luego borra `trabajo/<slug>/` y `motor/public/<slug>/`.
 13. **Resumen.** Termina con un resumen de 5 líneas: tema, hook, duración, links de Drive y estado de cada red.
