@@ -7,8 +7,24 @@
     "04_Videos_Finalizados": "1k96VVEhel3mjmYL7-g1ogqek9vCUhmLa",
     "05_Pendientes_Subida_Manual": "1oTJIUr1ftKyiApcy5KjVe19whUb28SyB"
   },
-  "voz": {"voice_id": "svrHd8NySjbCTALnWLoS", "nombre": "Arturo (mexicano, casual)", "modelo": "eleven_multilingual_v2", "speed": 1.08, "stability": 0.38, "style": 0.45},
+  "voz": {
+    "voice_id": "I1n8B4pOly0qmOu46LFX",
+    "nombre": "Alejandro (mexicano, energético)",
+    "modelo": "eleven_v3",
+    "speed": 1.14,
+    "stability": 0.35,
+    "style": 0.75
+  },
   "tono": "irreverente",
-  "duracion_objetivo_s": [65, 120],
-  "publicacion": {"nivel_actual": 3, "youtube": "pendiente_credenciales", "tiktok": "pendiente_credenciales", "instagram": "pendiente_credenciales", "facebook": "pendiente_credenciales"}
+  "duracion_objetivo_s": [
+    65,
+    120
+  ],
+  "publicacion": {
+    "nivel_actual": 3,
+    "youtube": "pendiente_credenciales",
+    "tiktok": "pendiente_credenciales",
+    "instagram": "pendiente_credenciales",
+    "facebook": "pendiente_credenciales"
+  }
 }

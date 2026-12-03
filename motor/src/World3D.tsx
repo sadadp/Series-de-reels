@@ -97,27 +97,23 @@ const Sombra: React.FC<{x?: number; z?: number; r?: number}> = ({x = 0, z = 0, r
   </mesh>
 );
 
-const Casa: React.FC<{t: number}> = ({t}) => {
-  const s = spring({frame: t * 30, fps: 30, config: {damping: 12}});
+const Tarjeta: React.FC<{t: number}> = ({t}) => {
+  const s = spring({frame: t * 30, fps: 30, config: {damping: 14}});
   return (
-    <group scale={[s, s, s]} rotation={[0, t * 0.35, 0]}>
-      <Sombra r={2} />
-      <mesh position={[0, 1, 0]}>
-        <boxGeometry args={[2.6, 2, 2.2]} />
-        <meshStandardMaterial color={'#e9e4d8'} roughness={0.7} />
+    <group scale={[s, s, s]} position={[0, 1.7 + Math.sin(t * 1.4) * 0.08, 0]} rotation={[0, Math.sin(t * 0.5) * 0.35, 0]}>
+      <Sombra r={2.2} />
+      <mesh>
+        <boxGeometry args={[3.2, 2, 0.09]} />
+        <meshStandardMaterial color={'#141a2e'} roughness={0.5} metalness={0.3} />
       </mesh>
-      <mesh position={[0, 2.65, 0]} rotation={[0, Math.PI / 4, 0]}>
-        <coneGeometry args={[2.25, 1.3, 4]} />
-        <meshStandardMaterial color={'#5b2b22'} roughness={0.6} />
+      <mesh position={[-0.9, 0.55, 0.06]}>
+        <boxGeometry args={[1.1, 0.12, 0.02]} />
+        <meshStandardMaterial color={C.acento} emissive={C.acento} emissiveIntensity={1.2} />
       </mesh>
-      <mesh position={[0, 0.55, 1.11]}>
-        <boxGeometry args={[0.55, 1.1, 0.05]} />
-        <meshStandardMaterial color={'#3a2618'} />
-      </mesh>
-      {[-0.8, 0.8].map((x) => (
-        <mesh key={x} position={[x, 1.25, 1.11]}>
-          <boxGeometry args={[0.5, 0.5, 0.05]} />
-          <meshStandardMaterial color={C.acento} emissive={C.acento} emissiveIntensity={1.4} />
+      {[0, 1, 2].map((i) => (
+        <mesh key={i} position={[-0.4 + (i === 2 ? 0 : 0.2), 0.1 - i * 0.35, 0.06]}>
+          <boxGeometry args={[i === 2 ? 1.2 : 2, 0.07, 0.02]} />
+          <meshStandardMaterial color={'#3a4570'} />
         </mesh>
       ))}
     </group>
@@ -222,7 +218,8 @@ const Particulas: React.FC<{t: number}> = ({t}) => {
 
 const OBJ: Record<string, React.FC<{t: number; props?: any}>> = {
   monedas: ({t, props}) => <Monedas t={t} n={props?.n} />,
-  casa: ({t}) => <Casa t={t} />,
+  tarjeta: ({t}) => <Tarjeta t={t} />,
+  casa: ({t}) => <Tarjeta t={t} />,
   dona: ({t, props}) => <Dona t={t} pct={props?.pct} />,
   flujo: ({t}) => <Flujo t={t} cortado={false} />,
   corte: ({t}) => <Flujo t={t} cortado />,

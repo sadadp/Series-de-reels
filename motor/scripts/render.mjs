@@ -24,7 +24,7 @@ const scenes = plan.scenes.map((sc) => {
   }
   throw new Error('Ancla no encontrada: ' + sc.at);
 });
-const duration = Math.round((words[words.length - 1].e + 0.6) * 100) / 100;
+const duration = Math.round((words[words.length - 1].e + 0.3) * 100) / 100;
 scenes.forEach((s, i) => {
   if (s.type === 'lista') {
     const end = scenes[i + 1]?.from ?? duration;
@@ -47,7 +47,7 @@ let last = 0;
 await renderMedia({
   composition: comp, serveUrl, codec: 'h264', outputLocation: out, inputProps: props,
   envVariables: Object.fromEntries(Object.entries(process.env).filter(([k]) => k.startsWith('REMOTION_'))),
-  crf: 17, x264Preset: 'veryfast', audioBitrate: '320k', pixelFormat: 'yuv420p', concurrency: Number(process.env.CONC || Math.min(4, (await import('node:os')).cpus().length)),
+  crf: 22, x264Preset: 'veryfast', audioBitrate: '320k', pixelFormat: 'yuv420p', concurrency: Number(process.env.CONC || Math.min(4, (await import('node:os')).cpus().length)),
   chromiumOptions: {gl: process.env.GL || 'angle'}, browserExecutable: BROWSER, frameRange: frames || undefined, timeoutInMilliseconds: 120000,
   onProgress: ({progress}) => { const p = Math.floor(progress * 20); if (p !== last) { last = p; console.log(`render ${p * 5}%`); } },
 });

@@ -21,10 +21,10 @@ Lo dispara una tarea programada a las 2:13 a.m. (hora de CDMX). Los pasos comple
 Usa Remotion + three.js (@remotion/three). Pasos:
 1. `trabajo/<slug>/guion.txt` → voz de ElevenLabs con timestamps (`motor/scripts/voz.py`)
 2. `plan.json` con escenas ancladas a frases del guion
-3. `node motor/scripts/render.mjs trabajo/<slug>` genera `<slug>.mp4` y la música y efectos procedurales
+3. `node motor/scripts/render.mjs trabajo/<slug>` genera `<slug>.mp4` y la mezcla de música y SFX reales de `assets/audio/` (ElevenLabs, sin síntesis en código)
 
 Tipos de escena: `hook`, `titulo`, `dato`, `lista`, `dilema`.
-Objetos 3D: `monedas`, `casa`, `dona`, `flujo`, `corte`, `pilares`, `linea`.
+Objetos 3D: `monedas`, `tarjeta` (antes `casa`), `dona`, `flujo`, `corte`, `pilares`, `linea`.
 Para un tema nuevo, primero reutiliza estos objetos. Agrega uno nuevo a `World3D.tsx` solo si el tema lo pide.
 
 ### Rendimiento (medido el 2026-12-02 en 4 núcleos, sin GPU)
@@ -34,5 +34,5 @@ Para un tema nuevo, primero reutiliza estos objetos. Agrega uno nuevo a `World3D
   - Monedas con instancing.
   - Sombras de contacto falsas en lugar del shadow map.
   - Grano desactivado (`"grano": true` en plan.json lo prende, pero cuesta unos 80 s).
-  - x264 en `veryfast` con CRF 17.
+  - x264 en `veryfast` con CRF 22.
 - No sirvió: material más barato en el piso, quitar una luz, backends GL swangle/swiftshader/vulkan (angle es el más rápido).

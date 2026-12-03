@@ -191,8 +191,8 @@ export const Reel: React.FC<ReelProps> = ({audio, music, sfx, words, scenes, dur
       <Captions words={words} tono={tono} />
       <div style={{position: 'absolute', bottom: 0, left: 0, height: 10, width: `${(t / duration) * 100}%`, background: C.acento}} />
       {audio && <Audio src={staticFile(audio)} />}
-      {music && <Audio src={staticFile(music)} volume={0.12} />}
-      {sfx && <Audio src={staticFile(sfx)} volume={0.5} />}
+      {music && <Audio src={staticFile(music)} volume={1} />}
+      {sfx && <Audio src={staticFile(sfx)} volume={1} />}
     </AbsoluteFill>
   );
 };
