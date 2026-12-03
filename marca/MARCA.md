@@ -88,6 +88,13 @@
 **Facebook:** `Ganó B: llegaron primero a la capilla y las dos familias se juntan. Pero allá afuera siguen Don Chuy y el muchacho. A) Beto va por ellos B) Nadie sale. Comenta. (Ficción animada)`
 **Fijado:** `🅰️ = Beto va por ellos · 🅱️ = nadie sale. Gana el comentario con más likes.`
 
+## EP11 · La puerta (Parte 11) — ganó B en la Parte 9
+**TikTok:** `Ustedes eligieron esperar la lancha 🚤 Pero no los vieron… y el agua ya les llega al pecho. Entonces aparece alguien en una puerta flotando: el hombre que dejaron atrás 😳 ¿Suben a Don Chuy o siguen esperando? A o B 👇 #elmarsefue #donchuy #tudecides #animacion #historias #fyp`
+**Instagram:** `Ustedes eligieron: esperar la lancha 🌊 La lancha pasó de largo rumbo a la capilla. Don Chuy te pide que lo dejes: "Yo ya viví mucho". Tú no te vas. Y entonces llega Memo, el hombre que dejaron en el agua, flotando en una puerta: "Me dejaron atrás… pero yo no los voy a dejar a ustedes" 🙏 🅰️ Suben a Don Chuy a la puerta y tú nadas empujando 🅱️ Siguen esperando la lancha. Comenta 👇 — Ficción animada. #elmarsefue #loquecuentadonchuy #animacion3d #reels`
+**YouTube Shorts:** título `Lo dejaron atrás… y volvió por ellos 🌊 #shorts` · descripción `Parte 11 de "El Mar se Fue". Ganó B: esperaron la lancha. Comenta A o B: lo que gane, pasa. Ficción animada. #elmarsefue #donchuy`
+**Facebook:** `Ganó B: esperaron la lancha, pero no los vieron. Con el agua al pecho, llega Memo en una puerta. A) Suben a Don Chuy a la puerta B) Siguen esperando la lancha. Comenta. (Ficción animada)`
+**Fijado:** `🅰️ = suben a Don Chuy a la puerta · 🅱️ = siguen esperando la lancha. Gana el comentario con más likes.`
+
 ## Al publicar
 - Activa la etiqueta de **contenido generado con IA**.
 - Portada con texto: `EL MAR SE FUE · PARTE 1` / `PARTE 2`.
