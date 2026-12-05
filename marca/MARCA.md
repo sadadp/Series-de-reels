@@ -95,6 +95,13 @@
 **Facebook:** `Ganó B: esperaron la lancha, pero no los vieron. Con el agua al pecho, llega Memo en una puerta. A) Suben a Don Chuy a la puerta B) Siguen esperando la lancha. Comenta. (Ficción animada)`
 **Fijado:** `🅰️ = suben a Don Chuy a la puerta · 🅱️ = siguen esperando la lancha. Gana el comentario con más likes.`
 
+## EP12 · El remolino (Parte 12) — ganó A en la Parte 10
+**TikTok:** `Ustedes eligieron que Beto fuera por ellos 🚣 Rosa no lo dejó ir solo. Bajo la tormenta ven algo a lo lejos… pero entre ellos y Don Chuy hay un remolino 🌀 ¿Lo cruzan o lo rodean? A o B 👇 #elmarsefue #donchuy #tudecides #animacion #historias #fyp`
+**Instagram:** `Ustedes eligieron: Beto va por ellos 🚣 Sale corriendo de la capilla y Rosa va detrás: "¡No vas a ir solo!" Reman bajo la tormenta rodeando la colina… y de pronto, un remolino 🌀 Cruzarlo es rápido pero peligroso. Rodearlo es seguro, pero el agua sigue subiendo. 🅰️ Cruzan el remolino 🅱️ Lo rodean. Comenta 👇 — Ficción animada. #elmarsefue #loquecuentadonchuy #animacion3d #reels`
+**YouTube Shorts:** título `¿Cruzarías este remolino? 🌀 #shorts` · descripción `Parte 12 de "El Mar se Fue". Ganó A: Beto fue por ellos. Comenta A o B: lo que gane, pasa. Ficción animada. #elmarsefue #donchuy`
+**Facebook:** `Ganó A: Beto fue por ellos, y Rosa con él. Pero hay un remolino en el camino. A) Lo cruzan (rápido, peligroso) B) Lo rodean (seguro, lento). Comenta. (Ficción animada)`
+**Fijado:** `🅰️ = cruzan el remolino · 🅱️ = lo rodean. Gana el comentario con más likes.`
+
 ## Al publicar
 - Activa la etiqueta de **contenido generado con IA**.
 - Portada con texto: `EL MAR SE FUE · PARTE 1` / `PARTE 2`.
