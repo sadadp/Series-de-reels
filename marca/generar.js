@@ -100,6 +100,7 @@ const POSES = {
     ["sopa-tortilla", "SOPA", "DE TORTILLA", "Tiras siempre crujientes", "fondo-sopa-tortilla.png"],
     ["esquites", "ESQUITES", "DE LA CALLE", "El secreto: dorarlos", "fondo-esquites.png"],
     ["pollo-curry", "POLLO", "AL CURRY", "El minuto que lo cambia todo", "fondo-pollo-curry.png"],
+    ["huevos-rancheros", "HUEVOS", "RANCHEROS", "El secreto: freír la salsa", "fondo-huevos-rancheros.png"],
   ];
   if (etapa === "portadas" || etapa === "todo") {
     const dir = path.join(__dirname, "..", "portadas"); fs.mkdirSync(dir, { recursive: true });
