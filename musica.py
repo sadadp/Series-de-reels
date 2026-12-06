@@ -190,6 +190,11 @@ def efectos(guion, dur):
             for n in range(8): poner(buf, pasa_altos(ruido(0.06, 45, 2600 + n), 0.9) * 0.25, t0 + 0.4 + n * 0.45)
             poner(buf, sfx_mezcla(d - 4.5) * 0.5, t0 + 4)
         elif a == "crema": poner(buf, sfx_mezcla(d - 1.6) * 0.6, t0 + 0.3); poner(buf, sfx_brillo(), t0 + d - 1.2)
+        elif a in ("cortacv", "picacv"):
+            for k in range(int((d - 1.0) / 0.35)): poner(buf, sfx_corte(int(t0 * 10) + k) * 0.5, t0 + 0.5 + k * 0.35)
+        elif a == "limoncv": poner(buf, sfx_mezcla(d - 1.5) * 0.35, t0 + 1.3)
+        elif a == "reposacv": poner(buf, sfx_whoosh(0.5) * 0.6, t0 + 0.3); poner(buf, sfx_pop() * 0.9, t0 + 1.8); poner(buf, sfx_whoosh(0.5) * 0.6, t0 + d - 2.6); poner(buf, sfx_brillo(), t0 + d - 1.8)
+        elif a == "mezclacv": poner(buf, sfx_mezcla(d - 3) * 0.5, t0 + 2.6); poner(buf, sfx_brillo(), t0 + d - 1.2)
         elif a == "caramelo": poner(buf, sfx_chisporroteo(d - 1) * 0.35, t0 + 0.5); poner(buf, sfx_brillo(), t0 + d - 2)
         elif a == "moldecar": poner(buf, sfx_mezcla(2.0) * 0.4, t0 + 0.9); poner(buf, sfx_whoosh(0.5) * 0.5, t0 + 3.5)
         elif a == "licuaflan": poner(buf, sfx_pop() * 0.5, t0 + 0.5); poner(buf, suave(ruido(4.5, 0.3, 2300 + int(t0)), 0.6) * 0.25, t0 + 1.5); poner(buf, sfx_ding(), t0 + 6.2)
