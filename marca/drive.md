@@ -43,3 +43,5 @@ los videos no (13-60 MB): se suben a mano desde el teléfono o la computadora.
 | Hamburguesa con queso | 1GORmDWVwJkv97DkTgEJPvkscPBrNLbfU |
 | Galletas de jengibre | 1I5dNs2-Vk9bKqzBCcsqxQ5ljLG30GuQO |
 | Torta ahogada | 1W8jFnIGmvonyc07FaMcTIf3JqVndc9KS |
+| Espagueti a la carbonara | 1a4C9sjggHFhOatPc-KRwmO6uKL_Sys1O |
+| Churros con chocolate | 1rHJD45S8aZ7LjA74VPmwlKajPjN0juBS |
