@@ -52,3 +52,4 @@ los videos no (13-60 MB): se suben a mano desde el teléfono o la computadora.
 | Pan francés | 1cSPXlFdHwUu0VdhiENoD7qXfqNraV5T0 |
 | Sopa de tortilla | 185lmHBaEgN0cG0-CI7MhQDs-dY5M92WB |
 | Esquites | 1VGBgzDyOFY31mNLaycXOJkt4vwnc50l6 |
+| Pollo al curry | 1IhjW264U6s2O5jZcueKAb4VBsTxBS-BL |
