@@ -1,0 +1,25 @@
+// Huevos rancheros. Visual, sin voz: al inicio Michi se termina su pollo al curry (video anterior)
+window.RECETA = {
+  platillo: "rancheros",
+  titulo: ["HUEVOS", "RANCHEROS"],
+  letrero: "RECETA DEL CHEF MICHI",
+  pizarron: ["HUEVOS", "rancheros"],
+  usuario: "@chefmichi",
+  pasos: [
+    {"accion": "sobras", "dur": 7.5, "texto": "¿Por qué los huevos rancheros de la fonda saben mejor que los de tu casa? Porque su salsa se fríe."},
+    {"accion": "rewind", "dur": 1.0, "texto": ""},
+    {"accion": "secreto", "dur": 10.4, "texto": "Hoy hacemos huevos rancheros, y el secreto es freír la salsa en aceite caliente: así espesa, se pone más rojita y pierde el sabor a crudo."},
+    {"accion": "presenta", "dur": 7.3, "ingrediente": "huevo", "etiqueta": "4 huevos, 4 tortillas y frijoles", "texto": "Para dos personas: cuatro huevos, cuatro tortillas de maíz y una taza de frijoles refritos."},
+    {"accion": "presenta", "dur": 7.5, "ingrediente": "jitomate", "etiqueta": "3 jitomates, 2 serranos, cebolla y ajo", "texto": "Para la salsa: tres jitomates, uno o dos chiles serranos, un pedazo de cebolla y un diente de ajo."},
+    {"accion": "presenta", "dur": 3.7, "ingrediente": "queso", "etiqueta": "queso fresco y cilantro", "texto": "Y queso fresco y cilantro para el final."},
+    {"accion": "salsaroja", "dur": 11.6, "texto": "Hierve los jitomates y los chiles diez minutos, hasta que la piel se arrugue. Licúalos con la cebolla, el ajo, sal y un chorrito del agua donde se cocieron."},
+    {"accion": "friesalsa", "dur": 14.5, "texto": "Ahora el secreto: calienta una cucharada de aceite y vacía la salsa. Va a chisporrotear, así que con cuidado. Muévela cinco minutos a fuego medio, hasta que espese y se ponga de un rojo más oscuro."},
+    {"accion": "tortillas", "dur": 9.0, "texto": "Pasa las tortillas unos segundos por aceite caliente, de cada lado, para que no se rompan ni se aguaden con la salsa."},
+    {"accion": "frijoles", "dur": 6.8, "texto": "Calienta los frijoles con un chorrito de agua, moviendo, hasta que queden cremosos."},
+    {"accion": "huevo", "dur": 10.1, "texto": "Para los huevos, un poco de aceite a fuego medio. Rompe cada huevo primero en un platito y deslízalo al sartén, así la yema no se rompe."},
+    {"accion": "bana", "dur": 9.5, "texto": "Inclina el sartén y, con una cuchara, baña la clara con el aceite caliente. Así se cuece por arriba y la yema se queda líquida."},
+    {"accion": "armadiv", "dur": 9.3, "texto": "Pon un huevo sobre cada tortilla y báñalo con bastante salsa ranchera, que quede bien cubierto. Y en medio, los frijoles."},
+    {"accion": "serve", "dur": 6.2, "texto": "Termina con queso fresco desmoronado y cilantro, y cómelos recién hechos."},
+    {"accion": "outro", "dur": 3.8, "texto": "¿Qué quieres que cocine después? ¡Comenta!"},
+  ],
+};
