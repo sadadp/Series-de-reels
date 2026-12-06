@@ -4,7 +4,7 @@ Estudio autónomo de reels verticales (TikTok, Reels, Shorts) en español mexica
 La configuración (IDs de Drive, voz, tono y nivel de publicación) está en `estudio.config.json`.
 
 ## Ciclo nocturno (`/ciclo-nocturno`)
-Lo dispara una tarea programada a las 2:13 a.m. (hora de CDMX). Los pasos completos están en `.claude/commands/ciclo-nocturno.md`.
+Lo dispara una tarea programada a las 2:13 a.m. (hora de CDMX). Entrega 2 videos por día listos antes de las 7:00 a.m.; el usuario los publica a mano (no hay publicación automática). Los pasos completos están en `.claude/commands/ciclo-nocturno.md`.
 
 ## Reglas que no se rompen
 - Cero desinformación: cada cifra, fecha o nombre lleva al menos 2 fuentes confiables en `sources.md`. Si un dato no se puede confirmar, sale del guion.

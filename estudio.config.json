@@ -21,10 +21,12 @@
     120
   ],
   "publicacion": {
-    "nivel_actual": 3,
-    "youtube": "pendiente_credenciales",
-    "tiktok": "pendiente_credenciales",
-    "instagram": "pendiente_credenciales",
-    "facebook": "pendiente_credenciales"
+    "modo": "manual",
+    "nota": "El usuario sube los videos a mano; el estudio solo los deja listos."
+  },
+  "entrega": {
+    "videos_por_dia": 2,
+    "hora_lista": "07:00",
+    "zona": "America/Mexico_City"
   }
 }
