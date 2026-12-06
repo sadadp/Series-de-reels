@@ -90,6 +90,7 @@ const POSES = {
     ["hamburguesa", "HAMBURGUESA", "CON QUESO", "El secreto: un hoyito", "fondo-hamburguesa.png"],
     ["galletas-jengibre", "GALLETAS", "DE JENGIBRE", "El secreto: masa fría", "fondo-galletas-jengibre.png"],
     ["torta-ahogada", "TORTA", "AHOGADA", "El secreto: el pan", "fondo-torta-ahogada.png"],
+    ["carbonara", "ESPAGUETI", "A LA CARBONARA", "Sin una gota de crema", "fondo-carbonara.png"],
   ];
   if (etapa === "portadas" || etapa === "todo") {
     const dir = path.join(__dirname, "..", "portadas"); fs.mkdirSync(dir, { recursive: true });

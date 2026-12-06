@@ -190,6 +190,10 @@ def efectos(guion, dur):
             for n in range(8): poner(buf, pasa_altos(ruido(0.06, 45, 2600 + n), 0.9) * 0.25, t0 + 0.4 + n * 0.45)
             poner(buf, sfx_mezcla(d - 4.5) * 0.5, t0 + 4)
         elif a == "crema": poner(buf, sfx_mezcla(d - 1.6) * 0.6, t0 + 0.3); poner(buf, sfx_brillo(), t0 + d - 1.2)
+        elif a == "cuecepas": poner(buf, sfx_pop() * 0.5, t0 + 1.6)
+        elif a == "tocino": poner(buf, sfx_chisporroteo(d - 2) * 0.8, t0 + 1.0)
+        elif a == "mezclahuevo": poner(buf, sfx_mezcla(d - 1.5) * 0.6, t0 + 1.0)
+        elif a == "juntacarbo": poner(buf, sfx_mezcla(d - 10) * 0.6, t0 + 9.4); poner(buf, sfx_brillo() * 0.5, t0 + 13.0)
         elif a == "salsajit": poner(buf, sfx_mezcla(5.0) * 0.8, t0 + 3.8)
         elif a == "salsaarbol": poner(buf, sfx_mezcla(4.5) * 0.8, t0 + 1.4)
         elif a == "cebollac":
