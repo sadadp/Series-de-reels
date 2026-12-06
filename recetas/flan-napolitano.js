@@ -1,0 +1,26 @@
+// Flan napolitano. Visual, sin voz: al inicio Michi se termina sus huevos rancheros (video anterior)
+window.RECETA = {
+  platillo: "flan",
+  titulo: ["FLAN", "NAPOLITANO"],
+  letrero: "RECETA DEL CHEF MICHI",
+  pizarron: ["FLAN", "napolitano"],
+  usuario: "@chefmichi",
+  pasos: [
+    {"accion": "sobras", "dur": 6.38, "texto": "Si tu flan sale lleno de hoyitos, como esponja, es porque lo estás horneando demasiado fuerte."},
+    {"accion": "rewind", "dur": 1.0, "texto": ""},
+    {"accion": "secreto", "dur": 10.4, "texto": "Hoy hacemos flan napolitano, y el secreto es hornearlo a baño maría, con calor suave. Así queda cremoso y liso, sin un solo hoyito."},
+    {"accion": "presenta", "dur": 3.28, "ingrediente": "azucarGlas", "etiqueta": "1 taza de azúcar", "texto": "Para el caramelo: una taza de azúcar."},
+    {"accion": "presenta", "dur": 5.44, "ingrediente": "leche", "etiqueta": "1 lata de condensada y 1 de evaporada", "texto": "Para el flan: una lata de leche condensada y una lata de leche evaporada."},
+    {"accion": "presenta", "dur": 1.74, "ingrediente": "huevo", "etiqueta": "5 huevos", "texto": "Cinco huevos."},
+    {"accion": "presenta", "dur": 7.82, "ingrediente": "quesoCrema", "etiqueta": "190 g de queso crema y vainilla", "texto": "Y lo que lo hace napolitano: una barra de queso crema de ciento noventa gramos, y una cucharadita de vainilla."},
+    {"accion": "caramelo", "dur": 12.0, "texto": "Pon el azúcar en un sartén a fuego medio, sin agua. No la muevas con cuchara: mejor mueve el sartén en círculos, para que no se haga grumos. Cuando tenga color miel, apágalo."},
+    {"accion": "moldecar", "dur": 8.44, "texto": "Vacía el caramelo en el molde y gíralo rápido, para cubrir el fondo y un poco las paredes. Se endurece en segundos, y está bien."},
+    {"accion": "licuaflan", "dur": 10.08, "texto": "Licúa las dos leches, los huevos, el queso crema y la vainilla, solo un minuto. Si lo licúas de más, le entra aire y salen hoyitos."},
+    {"accion": "viertefl", "dur": 5.22, "texto": "Vierte la mezcla en el molde, sobre el caramelo, y tápalo con papel aluminio."},
+    {"accion": "horneafl", "dur": 11.7, "texto": "Ponlo dentro de un refractario más grande con agua caliente: eso es el baño maría. Hornea a ciento ochenta grados una hora, hasta que al moverlo, el centro tiemble apenas."},
+    {"accion": "enfriafl", "dur": 6.22, "texto": "Déjalo enfriar, y mételo al refrigerador por lo menos cuatro horas. Mejor toda la noche."},
+    {"accion": "desmolda", "dur": 8.94, "texto": "Para desmoldar, pasa un cuchillo por la orilla, pon un plato encima y voltéalo de un jalón. El caramelo cae solito."},
+    {"accion": "serve", "dur": 3.06, "texto": "Rebánalo, y báñalo con su caramelo."},
+    {"accion": "outro", "dur": 3.96, "texto": "¿Qué quieres que cocine después? ¡Comenta!"},
+  ],
+};
