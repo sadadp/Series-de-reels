@@ -63,8 +63,8 @@ const CAMS = {
   hornoR: [V3(-1.0, 0.4, 5.6), V3(-1.5, -1.2, 1.4)],
   sala: [V3(0.6, 2.7, 9.0), V3(0.6, 1.35, 0)],
 };
-const zonaDe = a => ({ hook: "hook", rewind: "intro", intro: "intro", drop: "bowl", stir: "bowl", pour: "pan", flip: "pan", serve: "plate", outro: "outro", arma: "dish", "baña": "dish", queso: "dish", hornea: "horno", extiende: "dish", salsa: "dish", lava: "bowl", alina: "bowl", cocina: "pan", corta: "pan", remoja: "bowl", marina: "bowl", dora: "pan", pina: "pan", tortillas: "pan", ralla: "bowl", hierve: "pan", cuece: "pan", pasa: "pan", emulsiona: "pan", tip: "pan", esterilla: "dish", relleno: "dish", enrolla: "dish", rebana: "dish", activa: "bowl", amasa: "dish", reposa: "dish", estira: "dish", unta: "dish", hilo: "dish", acomoda: "dish", glasea: "dish", precalienta: "hornoR", base: "dish", rodajas: "dish", espiral: "dish", "aliña": "dish", tapa: "horno", destapa: "horno", bate: "bowl", galletas: "bowl", crema: "bowl", cuecepapa: "pan", machapapa: "bowl", calientatort: "pan", enrollat: "dish", friet: "pan", pico: "bowl", abreml: "dish", tuestaml: "pan", armaml: "dish", gratina: "hornoR", masachurro: "pan", duya: "bowl", friechurro: "pan", revuelca: "bowl", chocolate: "pan", cuecepas: "pan", tocino: "pan", mezclahuevo: "bowl", juntacarbo: "pan", salsajit: "bowl", salsaarbol: "bowl", cebollac: "bowl", rellenatorta: "dish", ahoga: "plate", acrema: "bowl", secos: "bowl", enfriagal: "bowl", cortagal: "dish", horneagal: "hornoR", decora: "dish", forma: "dish", salham: "dish", asaham: "pan", quesoham: "pan", tuestapan: "pan", armaham: "plate", verduomelet: "pan", bateomelet: "bowl", vierte: "pan", rellena: "pan", dobla: "pan", sazona: "bowl", asacarne: "pan", guaca: "bowl", derrite: "pan", montalo: "plate", cuecelengua: "pan", pela: "dish", adobo: "bowl", envuelve: "dish", vaporlengua: "pan", crutones: "pan", pollopl: "pan", aderezo: "bowl", lechugas: "bowl", mezcla: "bowl", empaniza: "bowl", friepollo: "pan", salsanar: "pan", espesa: "pan", revuelve: "pan", holandesa: "pan", monta: "pan", pocha: "pan", tuesta: "pan", armaben: "plate", carnes: "pan", camaron: "pan", huevofrito: "pan", verduras: "pan", arrozwok: "pan", juntawok: "pan", sofrito: "pan", leche: "pan", tomate: "pan", lento: "pan", cuecepasta: "pan", juntapasta: "pan", salsaroja: "bowl", salsaverde: "bowl", frijoles: "pan", huevo: "pan", bana: "pan", armadiv: "dish", hojas: "bowl", manteca: "bowl", masa: "bowl", flota: "bowl", vaporera: "pan", suda: "dish", rajas: "pan", cuecemaiz: "pan", cuececarne: "pan", cuela: "bowl", friesalsa: "pan", junta: "pan", claras: "bowl", molde: "dish", enfria: "dish", unta: "dish", fresas: "dish", mascarpone: "bowl", envuelve: "bowl", moja: "pan", refri: "bowl", cacao: "dish", frie: "pan", escurre: "dish", licua: "bowl", sofrie: "pan", calienta: "pan", asa: "pan", cebollitas: "pan", pica: "dish", secreto: "intro", pico: "dish", guacamole: "dish", capa: "dish" }[a] || "wide");
-const zonaPaso = p => (R.platillo === "dorados" && p.accion === "sobras") ? "sala" : (R.platillo === "molletes" && p.accion === "sobras") ? "sala" : (R.platillo === "churros" && p.accion === "sobras") ? "sala" : (R.platillo === "carbonara" && p.accion === "sobras") ? "sala" : (R.platillo === "ahogada" && p.accion === "sobras") ? "sala" : (R.platillo === "jengibre" && p.accion === "sobras") ? "sala" : (R.platillo === "hamburguesa" && p.accion === "sobras") ? "sala" : (R.platillo === "omelet" && p.accion === "sobras") ? "sala" : (R.platillo === "montado" && p.accion === "sobras") ? "sala" : (R.platillo === "lengua" && p.accion === "sobras") ? "sala" : (R.platillo === "cesar" && p.accion === "sobras") ? "sala" : (R.platillo === "pollonaranja" && p.accion === "sobras") ? "sala" : (R.platillo === "benedictinos" && p.accion === "sobras") ? "sala" : (R.platillo === "arrozfrito" && p.accion === "sobras") ? "sala" : (R.platillo === "galletas" && p.accion === "sobras") ? "sala" : (R.platillo === "bolonesa" && p.accion === "sobras") ? "sala" : (R.platillo === "bolonesa" && p.accion === "carne") ? "pan" : (R.platillo === "divorciados" && p.accion === "sobras") ? "sala" : (R.platillo === "tamales" && p.accion === "sobras") ? "sala" : (R.platillo === "tamales" && p.accion === "salsa") ? "bowl" : (R.platillo === "tamales" && p.accion === "cuece") ? "pan" : (R.platillo === "azteca" && p.accion === "sobras") ? "sala" : (R.platillo === "azteca" && p.accion === "salsa") ? "bowl" : (R.platillo === "azteca" && p.accion === "hornea") ? "dish" : (R.platillo === "mostachon" && p.accion === "sobras") ? "sala" : (R.platillo === "mostachon" && ["hornea", "relleno"].includes(p.accion)) ? (p.accion === "hornea" ? "dish" : "bowl") : (R.platillo === "tiramisu" && p.accion === "hook") ? "sala" : (R.platillo === "tiramisu" && p.accion === "cafe") ? "pan" : (R.platillo === "lasana" && p.accion === "hornea") ? "dish" : (R.platillo === "lasana" && p.accion === "sobras") ? "sala" : (R.platillo === "lasana" && ["salsa", "bechamel"].includes(p.accion)) ? "pan" : (R.platillo === "lasana" && ["sofrie", "carne"].includes(p.accion)) ? "pan" : (R.platillo === "cerealgta" && ["hook", "juega", "control"].includes(p.accion)) ? "sala" : (R.platillo === "cerealgta" && ["prepara", "leche"].includes(p.accion)) ? "bowl" : (R.platillo === "chilaquiles" && p.accion === "baña") ? "pan" : (p.destino === "sarten" && ["drop", "stir"].includes(p.accion)) ? "pan" : zonaDe(p.accion);
+const zonaDe = a => ({ hook: "hook", rewind: "intro", intro: "intro", drop: "bowl", stir: "bowl", pour: "pan", flip: "pan", serve: "plate", outro: "outro", arma: "dish", "baña": "dish", queso: "dish", hornea: "horno", extiende: "dish", salsa: "dish", lava: "bowl", alina: "bowl", cocina: "pan", corta: "pan", remoja: "bowl", marina: "bowl", dora: "pan", pina: "pan", tortillas: "pan", ralla: "bowl", hierve: "pan", cuece: "pan", pasa: "pan", emulsiona: "pan", tip: "pan", esterilla: "dish", relleno: "dish", enrolla: "dish", rebana: "dish", activa: "bowl", amasa: "dish", reposa: "dish", estira: "dish", unta: "dish", hilo: "dish", acomoda: "dish", glasea: "dish", precalienta: "hornoR", base: "dish", rodajas: "dish", espiral: "dish", "aliña": "dish", tapa: "horno", destapa: "horno", bate: "bowl", galletas: "bowl", crema: "bowl", rebanapapa: "dish", confita: "pan", batehuevo: "bowl", reposatort: "bowl", cuaja: "pan", volteat: "pan", cuecepapa: "pan", machapapa: "bowl", calientatort: "pan", enrollat: "dish", friet: "pan", pico: "bowl", abreml: "dish", tuestaml: "pan", armaml: "dish", gratina: "hornoR", masachurro: "pan", duya: "bowl", friechurro: "pan", revuelca: "bowl", chocolate: "pan", cuecepas: "pan", tocino: "pan", mezclahuevo: "bowl", juntacarbo: "pan", salsajit: "bowl", salsaarbol: "bowl", cebollac: "bowl", rellenatorta: "dish", ahoga: "plate", acrema: "bowl", secos: "bowl", enfriagal: "bowl", cortagal: "dish", horneagal: "hornoR", decora: "dish", forma: "dish", salham: "dish", asaham: "pan", quesoham: "pan", tuestapan: "pan", armaham: "plate", verduomelet: "pan", bateomelet: "bowl", vierte: "pan", rellena: "pan", dobla: "pan", sazona: "bowl", asacarne: "pan", guaca: "bowl", derrite: "pan", montalo: "plate", cuecelengua: "pan", pela: "dish", adobo: "bowl", envuelve: "dish", vaporlengua: "pan", crutones: "pan", pollopl: "pan", aderezo: "bowl", lechugas: "bowl", mezcla: "bowl", empaniza: "bowl", friepollo: "pan", salsanar: "pan", espesa: "pan", revuelve: "pan", holandesa: "pan", monta: "pan", pocha: "pan", tuesta: "pan", armaben: "plate", carnes: "pan", camaron: "pan", huevofrito: "pan", verduras: "pan", arrozwok: "pan", juntawok: "pan", sofrito: "pan", leche: "pan", tomate: "pan", lento: "pan", cuecepasta: "pan", juntapasta: "pan", salsaroja: "bowl", salsaverde: "bowl", frijoles: "pan", huevo: "pan", bana: "pan", armadiv: "dish", hojas: "bowl", manteca: "bowl", masa: "bowl", flota: "bowl", vaporera: "pan", suda: "dish", rajas: "pan", cuecemaiz: "pan", cuececarne: "pan", cuela: "bowl", friesalsa: "pan", junta: "pan", claras: "bowl", molde: "dish", enfria: "dish", unta: "dish", fresas: "dish", mascarpone: "bowl", envuelve: "bowl", moja: "pan", refri: "bowl", cacao: "dish", frie: "pan", escurre: "dish", licua: "bowl", sofrie: "pan", calienta: "pan", asa: "pan", cebollitas: "pan", pica: "dish", secreto: "intro", pico: "dish", guacamole: "dish", capa: "dish" }[a] || "wide");
+const zonaPaso = p => (R.platillo === "espanola" && p.accion === "sobras") ? "sala" : (R.platillo === "dorados" && p.accion === "sobras") ? "sala" : (R.platillo === "molletes" && p.accion === "sobras") ? "sala" : (R.platillo === "churros" && p.accion === "sobras") ? "sala" : (R.platillo === "carbonara" && p.accion === "sobras") ? "sala" : (R.platillo === "ahogada" && p.accion === "sobras") ? "sala" : (R.platillo === "jengibre" && p.accion === "sobras") ? "sala" : (R.platillo === "hamburguesa" && p.accion === "sobras") ? "sala" : (R.platillo === "omelet" && p.accion === "sobras") ? "sala" : (R.platillo === "montado" && p.accion === "sobras") ? "sala" : (R.platillo === "lengua" && p.accion === "sobras") ? "sala" : (R.platillo === "cesar" && p.accion === "sobras") ? "sala" : (R.platillo === "pollonaranja" && p.accion === "sobras") ? "sala" : (R.platillo === "benedictinos" && p.accion === "sobras") ? "sala" : (R.platillo === "arrozfrito" && p.accion === "sobras") ? "sala" : (R.platillo === "galletas" && p.accion === "sobras") ? "sala" : (R.platillo === "bolonesa" && p.accion === "sobras") ? "sala" : (R.platillo === "bolonesa" && p.accion === "carne") ? "pan" : (R.platillo === "divorciados" && p.accion === "sobras") ? "sala" : (R.platillo === "tamales" && p.accion === "sobras") ? "sala" : (R.platillo === "tamales" && p.accion === "salsa") ? "bowl" : (R.platillo === "tamales" && p.accion === "cuece") ? "pan" : (R.platillo === "azteca" && p.accion === "sobras") ? "sala" : (R.platillo === "azteca" && p.accion === "salsa") ? "bowl" : (R.platillo === "azteca" && p.accion === "hornea") ? "dish" : (R.platillo === "mostachon" && p.accion === "sobras") ? "sala" : (R.platillo === "mostachon" && ["hornea", "relleno"].includes(p.accion)) ? (p.accion === "hornea" ? "dish" : "bowl") : (R.platillo === "tiramisu" && p.accion === "hook") ? "sala" : (R.platillo === "tiramisu" && p.accion === "cafe") ? "pan" : (R.platillo === "lasana" && p.accion === "hornea") ? "dish" : (R.platillo === "lasana" && p.accion === "sobras") ? "sala" : (R.platillo === "lasana" && ["salsa", "bechamel"].includes(p.accion)) ? "pan" : (R.platillo === "lasana" && ["sofrie", "carne"].includes(p.accion)) ? "pan" : (R.platillo === "cerealgta" && ["hook", "juega", "control"].includes(p.accion)) ? "sala" : (R.platillo === "cerealgta" && ["prepara", "leche"].includes(p.accion)) ? "bowl" : (R.platillo === "chilaquiles" && p.accion === "baña") ? "pan" : (p.destino === "sarten" && ["drop", "stir"].includes(p.accion)) ? "pan" : zonaDe(p.accion);
 const camDe = p => p.accion === "presenta" ? [V3(p.slot + 0.6, 3.2, 7.6), V3(p.slot + 0.6, 2.5, 0)] : CAMS[zonaPaso(p)];
 const CHEF_X = { wide: 0, hook: 0.15, intro: 0, bowl: 0.1, pan: 0.15, plate: 0.15, outro: 0, dish: 0.25, horno: 0.35, hornoR: 1.4, sala: -0.2 };
 const chefDe = p => p.accion === "presenta" ? p.slot + 1.3 : CHEF_X[zonaPaso(p)];
@@ -2132,6 +2132,36 @@ const cremaTd = []; for (let n = 0; n < 5; n++) { const c = mesh(new THREE.Capsu
 const quesoTd = []; for (let n = 0; n < 24; n++) { const q = new THREE.Mesh(new THREE.BoxGeometry(0.04, 0.03, 0.04), M("#fffdf5")); q.position.set((hash(n + 5320) - 0.5) * 0.5, 0.25, (hash(n + 5321) - 0.5) * 0.95); platoTd.add(q); quesoTd.push(q); }
 const salsaTd = []; for (let n = 0; n < 10; n++) { const d = new THREE.Mesh(new THREE.SphereGeometry(0.045, 8, 6), M("#6fae3a")); d.scale.y = 0.4; d.position.set((hash(n + 5340) - 0.5) * 0.45, 0.24, (hash(n + 5341) - 0.5) * 0.9); platoTd.add(d); salsaTd.push(d); }
 platoTd.scale.setScalar(1.1); plato.add(platoTd);
+// ---------- tortilla española ----------
+const ESESP = R.platillo === "espanola";
+const COL_TORT_TE = "#f5c84a", COL_DORA_TE = "#d99a3a";
+// tacos dorados en la mano (lo del video anterior)
+const platoTdM = new THREE.Group();
+{ platoTdM.add(mesh(new THREE.CylinderGeometry(0.32, 0.26, 0.04, 24), "#fbfaf6", { contorno: 1.04 }));
+  [-0.08, 0, 0.08].forEach((z, k) => { const t2 = taquitoTd("#d9a24e"); t2.scale.setScalar(0.45); t2.position.set(0, 0.05, z); platoTdM.add(t2); });
+  for (let n = 0; n < 4; n++) { const c = new THREE.Mesh(new THREE.BoxGeometry(0.03, 0.02, 0.03), M("#fffdf5")); c.position.set((n - 1.5) * 0.05, 0.1, (n % 2 - 0.5) * 0.08); platoTdM.add(c); } }
+platoTdM.position.set(0, -0.1, 0.1);
+const manoTdM = enMano(platoTdM);
+// tabla: papas y láminas
+const tablaTe = new THREE.Group(); tablaTe.position.copy(BOWL); tablaTe.position.y = 0.06; tablaTe.visible = false; scene.add(tablaTe);
+tablaTe.add(mesh(new THREE.BoxGeometry(2.2, 0.1, 1.3), "#d8a46a", { contorno: 1.02 }));
+const papasTe = [0, 1, 2].map(n => { const m = mesh(new THREE.SphereGeometry(0.2, 14, 10), "#c8965a", { contorno: 1.05 }); m.scale.set(1.25, 0.8, 0.9); m.position.set(-0.6 + n * 0.3, 0.2, -0.3); tablaTe.add(m); return m; });
+const laminasT = []; for (let n = 0; n < 14; n++) { const l = mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.02, 14), "#f6ecc8", { contorno: 1.06 }); l.position.set(0.1 + (n % 5) * 0.16, 0.08 + Math.floor(n / 5) * 0.02, -0.25 + Math.floor(n / 5) * 0.25); l.rotation.z = 0.2; l.visible = false; tablaTe.add(l); laminasT.push(l); }
+const tirasCeb = []; for (let n = 0; n < 8; n++) { const c = mesh(new THREE.TorusGeometry(0.1, 0.015, 4, 12, Math.PI), "#f3ead2", { contorno: 1.06 }); c.rotation.x = Math.PI / 2; c.position.set(-0.6 + (n % 4) * 0.15, 0.08, 0.3 + Math.floor(n / 4) * 0.12); c.visible = false; tablaTe.add(c); tirasCeb.push(c); }
+// sartén: láminas confitándose y la tortilla
+const laminasS = []; for (let n = 0; n < 26; n++) { const l = mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.02, 14), "#f6ecc8", { contorno: 1.06 }); const a = hash(n + 5400) * 6.28, r = Math.sqrt(hash(n + 5401)) * 0.6; l.userData.p = [Math.cos(a) * r, Math.sin(a) * r]; l.userData.ry = 0; l.rotation.z = (hash(n + 5402) - 0.5) * 0.5; l.visible = false; sarten.add(l); laminasS.push(l); }
+const tortTe = new THREE.Group(); tortTe.position.y = 0.2; tortTe.visible = false; sarten.add(tortTe);
+{ const c = mesh(new THREE.CylinderGeometry(0.76, 0.72, 0.22, 36), COL_TORT_TE, { contorno: 1.03 }); tortTe.add(c); tortTe.userData.c = c; const top = new THREE.Mesh(new THREE.CircleGeometry(0.75, 32), M(COL_TORT_TE)); top.rotation.x = -Math.PI / 2; top.position.y = 0.111; tortTe.add(top); tortTe.userData.top = top;
+  for (let n = 0; n < 12; n++) { const p2 = new THREE.Mesh(new THREE.CircleGeometry(0.06, 10), M("#f6ecc8")); p2.rotation.x = -Math.PI / 2; const a = hash(n + 5420) * 6.28, r = Math.sqrt(hash(n + 5421)) * 0.6; p2.position.set(Math.cos(a) * r, 0.113, Math.sin(a) * r); tortTe.add(p2); } }
+const platoVolteo = mesh(new THREE.CylinderGeometry(0.95, 0.85, 0.05, 32), "#fbfaf6", { contorno: 1.03 }); platoVolteo.visible = false; sarten.add(platoVolteo);
+// tazón: huevo batido con papas
+const huevoTe = new THREE.Mesh(new THREE.SphereGeometry(0.6, 22, 10, 0, Math.PI * 2, 0, Math.PI / 2), M("#ffcf4a")); huevoTe.visible = false; tazon.add(huevoTe);
+const lamTaz = []; for (let n = 0; n < 12; n++) { const l = mesh(new THREE.CylinderGeometry(0.1, 0.1, 0.02, 12), "#f3e2a8", { contorno: 1.06 }); const a = hash(n + 5440) * 6.28, r = Math.sqrt(hash(n + 5441)) * 0.45; l.userData.p = [Math.cos(a) * r, Math.sin(a) * r]; l.userData.ry = 0; l.rotation.z = (hash(n + 5442) - 0.5) * 0.8; l.visible = false; tazon.add(l); lamTaz.push(l); }
+// plato: rebanadas
+const platoTe = new THREE.Group();
+const rebsTe = []; for (let k = 0; k < 6; k++) { const a0 = k * Math.PI / 3; const g = new THREE.Group(); const w = mesh(new THREE.CylinderGeometry(0.62, 0.6, 0.2, 12, 1, false, a0 + 0.03, Math.PI / 3 - 0.06), COL_DORA_TE, { contorno: 1.03 }); g.add(w); const mid = a0 + Math.PI / 6; const s2 = k === 0 ? 0.18 : 0.02; g.position.set(Math.sin(mid) * s2, 0.14, Math.cos(mid) * s2); platoTe.add(g); rebsTe.push(g); }
+const cortesTe = []; for (let k = 0; k < 6; k++) { const a0 = k * Math.PI / 3; const f = new THREE.Mesh(new THREE.PlaneGeometry(0.6, 0.2), M("#f8e7a8", { side: THREE.DoubleSide })); f.position.set(Math.sin(a0) * 0.3, 0, Math.cos(a0) * 0.3); f.rotation.y = a0 + Math.PI / 2; rebsTe[k].add(f); }
+platoTe.scale.setScalar(1.25); plato.add(platoTe);
 const fabrica = n => (FABRICA[n] || huevo)();
 
 // cascarón partido: dos mitades + yema + clara
@@ -2285,6 +2315,8 @@ CH.brazos[1].agarre.add(manoDuya);
 CH.brazos[-1].agarre.add(manoChM);
 // tacos dorados: objetos que Michi sostiene
 CH.brazos[-1].agarre.add(manoMlM);
+// tortilla española: objetos que Michi sostiene
+CH.brazos[-1].agarre.add(manoTdM);
 
 // ---------- partículas (deterministas) ----------
 const POOL = [];
@@ -2323,6 +2355,11 @@ function armarRafagas() {
     else if (a === "queso") rafaga(ti + 0.2, { origen: V3(BOWL.x, 3.2, BOWL.z), n: 60, colores: ["#ffd75e", "#ffe48a"], tipo: "cuadro", vel: 0.8, g: -5, vida: 1.2, tam: 0.04 });
     if (a === "hornea") rafaga(ti + s.dur * 0.6, { origen: V3(BOWL.x, 1.0, BOWL.z), n: 30, colores: ["#ffffff"], tipo: "esfera", vel: 0.6, g: 1.2, vida: 1.4, tam: 0.07 });
     if (a === "serve" && R.platillo === "mole") rafaga(ti + 1.5, { origen: V3(PLATE.x, 2.6, PLATE.z), n: 50, colores: ["#f3e3bf"], tipo: "esfera", vel: 0.5, g: -5, vida: 1.0, tam: 0.025 });
+    if (R.platillo === "espanola") {
+      if (a === "batehuevo") rafaga(ti + 1.1, { origen: V3(BOWL.x, 1.8, BOWL.z), n: 30, colores: ["#ffffff"], tipo: "cuadro", vel: 0.3, g: -5, vida: 0.7, tam: 0.015 });
+      if (a === "volteat") rafaga(ti + 3.0, { origen: V3(PAN.x, 0.8, PAN.z), n: 30, colores: ["#ffffff", "#fff3b0"], tipo: "estrella", vel: 1.2, g: -0.5, vida: 1.1, tam: 0.05 });
+      if (a === "serve") rafaga(ti + 1.6, { origen: V3(PLATE.x, 1.4, PLATE.z), n: 30, colores: ["#ffffff", "#fff3b0"], tipo: "estrella", vel: 1.2, g: -0.5, vida: 1.1, tam: 0.05 });
+    }
     if (R.platillo === "dorados") {
       if (a === "machapapa") rafaga(ti + 1.6, { origen: V3(BOWL.x, 1.8, BOWL.z), n: 30, colores: ["#ffffff", "#2b2b2b"], tipo: "cuadro", vel: 0.3, g: -5, vida: 0.7, tam: 0.015 });
       if (a === "friet") rafaga(ti + 5.4, { origen: V3(PAN.x, 0.7, PAN.z), n: 30, colores: ["#ffffff", "#fff3b0"], tipo: "estrella", vel: 1.2, g: -0.5, vida: 1.1, tam: 0.05 });
@@ -2636,6 +2673,14 @@ function poseBrazos(p, u, k, t) {
     if (p.accion === "aliña") { aL = 1.2 + Math.sin(u * 10) * 0.15; fL = 0.5 + Math.cos(u * 10) * 0.3; }
     if (["tapa", "destapa"].includes(p.accion)) { aL = 1.3; aR = -1.3; fL = fR = 0.6; }
   }
+  if (ESESP) {
+    if (p.accion === "sobras") { const ph = (u % 1.8) / 1.8, sube = Math.sin(Math.PI * clamp((ph - 0.15) / 0.55)); aL = 0.35; fL = -1.2; aR = 0.4 + sube * 0.25; fR = -1.0 - sube * 1.1; }
+    if (p.accion === "rebanapapa") { aL = 1.1 + Math.sin(u * 6) * 0.15; fL = -0.3; aR = -1.1 - Math.sin(u * 6 + 1) * 0.15; fR = -0.3; }
+    if (p.accion === "confita") { const v = u > 4.0 && u < 5.6; aR = v ? -1.05 - Math.sin(u * 7) * 0.14 : -0.3; fR = v ? 0.75 + Math.cos(u * 7) * 0.3 : 0; }
+    if (p.accion === "batehuevo") { if (u < 2.6) { aL = 1.1 + Math.sin(u * 12) * 0.1; fL = -0.6 + Math.cos(u * 12) * 0.15; } else if (u > 4.6 && u < 5.8) { aL = 1.1; fL = -0.7; } }
+    if (p.accion === "cuaja") { const v = u > 2.6 && u < 4.0; aR = v ? -1.25 : -0.3; fR = v ? -0.55 : 0; }
+    if (p.accion === "volteat") { const v = (u > 0.2 && u < 1.2) || (u > 1.7 && u < 3.2) || (u > 4.0 && u < 4.8); aL = v ? 0.9 : 0.35; aR = v ? -0.9 : -0.35; fL = fR = v ? -0.9 : 0; }
+  }
   if (ESDOR) {
     if (p.accion === "sobras") { const ph = (u % 1.8) / 1.8, sube = Math.sin(Math.PI * clamp((ph - 0.15) / 0.55)); aL = 0.35; fL = -1.2; aR = 0.4 + sube * 0.25; fR = -1.0 - sube * 1.1; }
     if (p.accion === "cuecepapa") { const v = u > 0.3 && u < 1.4; aR = v ? -1.2 : -0.3; fR = v ? -0.5 : 0; }
@@ -2947,6 +2992,15 @@ function renderAt(t) {
   if (ESNACHOS) { espatula.visible = false; cuchara.visible = p.accion === "capa"; }
   if (ESCARNE) { espatula.visible = ["asa", "cebollitas", "tortillas"].includes(p.accion); if (!["marina", "arma"].includes(p.accion)) cuchara.visible = false; }
   if (ESCHILA) { const esp = ["frie", "sofrie", "baña"].includes(p.accion); espatula.visible = esp; if (esp || ["escurre", "licua"].includes(p.accion)) cuchara.visible = false; }
+  if (ESESP) {
+    manoTdM.visible = false; manoCuch.visible = false; cuchara.visible = false; batidor.visible = false; cucharon.visible = false;
+    if (p.accion === "sobras") { manoTdM.visible = true; manoCuch.visible = true; const ph = (u % 1.8) / 1.8; CH.boca.scale.set(1.3, ph > 0.45 && ph < 0.75 ? 1.2 : 0.35 + Math.abs(Math.sin(t * 14)) * 0.3, 0.5); }
+    batidorL.visible = p.accion === "batehuevo" && u < 2.6; batidorL.userData.pico.visible = false;
+    enderezar(manoTdM, fL, aL); enderezar(manoCuch, fR, aR);
+    espatula.visible = p.accion === "confita" && u > 4.0 && u < 5.6;
+    const trabaja = ["rebanapapa", "confita", "batehuevo", "cuaja", "volteat"].includes(p.accion);
+    CH.cuerpo.rotation.x = trabaja ? 0.15 + Math.sin(t * 2) * 0.02 : 0;
+  }
   if (ESDOR) {
     manoMlM.visible = false; manoCuch.visible = false; batidor.visible = false; batidorL.visible = false; cucharon.visible = false;
     if (p.accion === "sobras") { manoMlM.visible = true; manoCuch.visible = true; const ph = (u % 1.8) / 1.8; CH.boca.scale.set(1.3, ph > 0.45 && ph < 0.75 ? 1.2 : 0.35 + Math.abs(Math.sin(t * 14)) * 0.3, 0.5); }
@@ -4954,6 +5008,52 @@ function renderAt(t) {
     cremaTd.forEach((c, n) => { const v = clamp((sv - 2.3 - n * 0.08) / 0.3); c.visible = v > 0; c.scale.set(1, Math.max(0.05, v), 1); });
     quesoTd.forEach((q, n) => q.visible = sv > 3.1 + n * 0.02);
     salsaTd.forEach((d, n) => d.visible = sv > 3.8 + n * 0.04);
+  }
+  // --- tortilla española ---
+  tablaTe.visible = false; laminasS.forEach(l => l.visible = false); tortTe.visible = false; platoVolteo.visible = false; huevoTe.visible = false; lamTaz.forEach(l => l.visible = false); platoTe.visible = ESESP;
+  if (ESESP) {
+    const enS = ["confita", "cuaja", "volteat"].includes(p.accion), enT = ["batehuevo", "reposatort"].includes(p.accion);
+    sarten.visible = enS; olla.visible = false; tazon.visible = enT; tazon.rotation.x = enT ? 0.4 : 0;
+    if (enT) { relleno.visible = false; remolino.visible = false; masaT.visible = false; holT.visible = false; }
+    llama.visible = enS; if (enS) llama.material.opacity = 0.4 + 0.3 * Math.sin(t * 25); llama.scale.setScalar(enS ? 0.75 : 1); vapor.forEach(v => v.visible = enS);
+    sartenRelleno.visible = false; sartenRemolino.visible = false; burbCh.forEach(b => b.visible = false); tapaS.visible = false; aceiteCh.visible = false;
+    const col = (a, b, q) => "#" + new THREE.Color(a).lerp(new THREE.Color(b), clamp(q)).getHexString();
+    const chorro = (A, yB, c, ancho) => { chorroL.visible = true; chorroL.material = M(c); const h = Math.max(0.05, A.y - yB); chorroL.position.set(A.x, yB + h / 2, A.z); chorroL.scale.set(ancho, h, ancho); };
+    if (p.accion === "rebanapapa") {
+      tablaTe.visible = true; plato.visible = false;
+      papasTe.forEach(m => m.visible = u < 1.2);
+      laminasT.forEach((l, n) => { const v = clamp((u - 1.2 - n * 0.08) / 0.25); l.visible = v > 0; l.scale.setScalar(Math.max(0.01, easeOutBack(v))); });
+      tirasCeb.forEach((c, n) => { const v = clamp((u - 3.3 - n * 0.1) / 0.25); c.visible = v > 0; c.scale.setScalar(Math.max(0.01, easeOutBack(v))); });
+    }
+    if (p.accion === "confita") {
+      aceiteCh.visible = true; aceiteCh.material = M("#f2d84e", { transparent: true, opacity: 0.55 });
+      burbCh.forEach((b, n) => { const on = u > 1.0 && Math.sin(t * 3 + n * 1.7) > 0.5; b.visible = on; b.scale.setScalar(on ? 0.5 + Math.abs(Math.sin(t * 5 + n)) * 0.5 : 1); });
+      laminasS.forEach((l, n) => { const v = clamp((u - 0.2 - n * 0.04) / 0.3); l.visible = v > 0; const [x, z] = l.userData.p, g = u > 4.2 && u < 5.6 ? (u - 4.2) * 0.8 : u >= 5.6 ? 1.12 : 0; l.position.set(x * Math.cos(g) - z * Math.sin(g), 0.17 + (n % 4) * 0.015 + (1 - easeIn(v)) * 1.2, x * Math.sin(g) + z * Math.cos(g)); l.material = M(col("#f6ecc8", "#f3dc98", (u - 2) / 7)); });
+    }
+    if (enT) {
+      const bat = p.accion === "batehuevo" ? clamp((u - 0.5) / 2.0) : 1;
+      huevoTe.visible = u > 0.3 || p.accion === "reposatort"; huevoTe.position.y = 0.24; huevoTe.scale.set(0.8, 0.25 + bat * 0.12, 0.8); huevoTe.material = M(col("#ffb21f", "#ffcf4a", bat));
+      lamTaz.forEach((l, n) => { const v = p.accion === "batehuevo" ? clamp((u - 4.8 - n * 0.05) / 0.35) : 1; l.visible = v > 0; const [x, z] = l.userData.p; l.position.set(x, 0.38 + (n % 3) * 0.02 + (1 - easeIn(v)) * 1.2, z); });
+      if (p.accion === "reposatort") { relojT.visible = u > 1.6 && u < 6.5; if (relojT.visible) { relojT.position.set(BOWL.x + 1.05, 0.5, BOWL.z + 0.9); relojT.scale.setScalar(0.7 * easeOutBack(clamp((u - 1.6) / 0.4))); agujaT.rotation.z = -clamp((u - 1.8) / 4) * Math.PI * 4; } }
+    }
+    if (p.accion === "cuaja") {
+      aceiteCh.visible = u < 3.0; aceiteCh.material = M("#f2d84e", { transparent: true, opacity: 0.4 });
+      if (u > 2.8 && u < 3.9) chorro(new THREE.Vector3(PAN.x - 0.1, 2.0, PAN.z + 0.1), 0.3, "#ffcf4a", 1.8);
+      const q = clamp((u - 2.9) / 1.0); tortTe.visible = q > 0; tortTe.position.set(0, 0.2, 0); tortTe.rotation.x = 0; tortTe.scale.set(0.4 + q * 0.6, Math.max(0.05, q), 0.4 + q * 0.6);
+      tortTe.userData.c.material = M(col(COL_TORT_TE, "#f0c050", (u - 5) / 3)); tortTe.userData.top.material = M(COL_TORT_TE);
+    }
+    if (p.accion === "volteat") {
+      tortTe.visible = true; tortTe.scale.setScalar(1);
+      const pd = clamp((u - 0.3) / 0.8), f = clamp((u - 1.9) / 1.0), back = clamp((u - 4.1) / 0.6);
+      platoVolteo.visible = u > 0.3 && u < 3.4; platoVolteo.position.y = 0.35 + (1 - easeIn(pd)) * 1.2 + Math.sin(Math.PI * f) * 0.9;
+      tortTe.rotation.x = Math.PI * ease(f); tortTe.position.y = 0.2 + Math.sin(Math.PI * f) * 0.9 + (u > 3.0 && back < 1 ? 0.5 * (1 - back) : 0);
+      tortTe.userData.c.material = M(f > 0.5 ? COL_DORA_TE : "#f0c050"); tortTe.userData.top.material = M(f > 0.5 ? "#f0c050" : COL_TORT_TE);
+    }
+    // plato
+    pila.forEach(hc => hc.visible = false); miel.visible = false; mantequilla.visible = false; canelaPolvo.visible = false;
+    const sv = ["serve", "outro"].includes(p.accion) ? (p.accion === "outro" ? 99 : u) : (enHook ? 99 : -1);
+    rebsTe.forEach((g, n) => { const v = clamp((sv - 0.1 - n * 0.06) / 0.3); g.visible = v > 0; g.scale.setScalar(Math.max(0.01, easeOutBack(v))); });
+    const sep = clamp((sv - 1.5) / 0.6); rebsTe[0].position.set(Math.sin(Math.PI / 6) * (0.02 + sep * 0.25), 0.14, Math.cos(Math.PI / 6) * (0.02 + sep * 0.25));
   }
   // --- roles de canela ---
   jarra.visible = ESROLES && ["activa", "drop"].includes(p.accion) && !(p.accion === "drop" && u > 1.0);
