@@ -102,6 +102,7 @@ const POSES = {
     ["pollo-curry", "POLLO", "AL CURRY", "El minuto que lo cambia todo", "fondo-pollo-curry.png"],
     ["huevos-rancheros", "HUEVOS", "RANCHEROS", "El secreto: freír la salsa", "fondo-huevos-rancheros.png"],
     ["flan-napolitano", "FLAN", "NAPOLITANO", "Sin un solo hoyito", "fondo-flan-napolitano.png"],
+    ["ceviche", "CEVICHE", "DE PESCADO", "Quince minutos, ni uno más", "fondo-ceviche.png"],
   ];
   if (etapa === "portadas" || etapa === "todo") {
     const dir = path.join(__dirname, "..", "portadas"); fs.mkdirSync(dir, { recursive: true });
