@@ -1,5 +1,18 @@
 {
   "model": "opusplan",
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Read",
+      "Write",
+      "Edit",
+      "WebSearch",
+      "WebFetch",
+      "Agent(ayudante-ligero)",
+      "mcp__ElevenLabs__*",
+      "mcp__Google_Drive__*"
+    ]
+  },
   "enabledPlugins": {
     "gsd-core@gsd-core": false,
     "humanizer@humanizer": false,
