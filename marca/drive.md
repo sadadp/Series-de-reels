@@ -50,3 +50,4 @@ los videos no (13-60 MB): se suben a mano desde el teléfono o la computadora.
 | Tortilla española | 1JxZ-CPfC-fjTfGsU92uIHfw850IqqB_K |
 | Arroz con leche | 1v4BmybJoy-DtvkRyS2ypp-HVty9le5ax |
 | Pan francés | 1cSPXlFdHwUu0VdhiENoD7qXfqNraV5T0 |
+| Sopa de tortilla | 185lmHBaEgN0cG0-CI7MhQDs-dY5M92WB |
