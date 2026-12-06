@@ -190,6 +190,11 @@ def efectos(guion, dur):
             for n in range(8): poner(buf, pasa_altos(ruido(0.06, 45, 2600 + n), 0.9) * 0.25, t0 + 0.4 + n * 0.45)
             poner(buf, sfx_mezcla(d - 4.5) * 0.5, t0 + 4)
         elif a == "crema": poner(buf, sfx_mezcla(d - 1.6) * 0.6, t0 + 0.3); poner(buf, sfx_brillo(), t0 + d - 1.2)
+        elif a == "licuacr": poner(buf, sfx_pop() * 0.5, t0 + 0.5); poner(buf, suave(ruido(4.5, 0.3, 2300 + int(t0)), 0.6) * 0.25, t0 + 1.5); poner(buf, sfx_ding(), t0 + 6.0)
+        elif a == "reposacr": poner(buf, sfx_whoosh(0.4) * 0.5, t0 + 0.6); poner(buf, sfx_ding() * 0.6, t0 + d - 1.0)
+        elif a == "viertecr": poner(buf, sfx_chisporroteo(d - 3.2) * 0.6, t0 + 3.2)
+        elif a == "voltecr": poner(buf, sfx_chisporroteo(d) * 0.5, t0); poner(buf, sfx_whoosh(0.5) * 0.8, t0 + 4.6); poner(buf, sfx_pop() * 0.8, t0 + 5.4)
+        elif a == "rellenacr": poner(buf, sfx_mezcla(2.0) * 0.4, t0 + 0.4); poner(buf, sfx_whoosh(0.4) * 0.5, t0 + 3.4); poner(buf, sfx_pop() * 0.7, t0 + 5.2)
         elif a in ("cortacv", "picacv"):
             for k in range(int((d - 1.0) / 0.35)): poner(buf, sfx_corte(int(t0 * 10) + k) * 0.5, t0 + 0.5 + k * 0.35)
         elif a == "limoncv": poner(buf, sfx_mezcla(d - 1.5) * 0.35, t0 + 1.3)

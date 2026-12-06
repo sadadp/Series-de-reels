@@ -1,0 +1,25 @@
+// Crepas de cajeta. Visual, sin voz: al inicio Michi se termina su ceviche (video anterior)
+window.RECETA = {
+  platillo: "crepas",
+  titulo: ["CREPAS", "DE CAJETA"],
+  letrero: "RECETA DEL CHEF MICHI",
+  pizarron: ["CREPAS", "de cajeta"],
+  usuario: "@chefmichi",
+  pasos: [
+    {"accion": "sobras", "dur": 5.3, "texto": "¿Tus crepas se rompen al voltearlas? No es tu sartén: es tu prisa."},
+    {"accion": "rewind", "dur": 1.0, "texto": ""},
+    {"accion": "secreto", "dur": 10.44, "texto": "Hoy hacemos crepas de cajeta, y el secreto es dejar reposar la masa media hora. Así la harina se hidrata y las crepas salen delgaditas, sin romperse."},
+    {"accion": "presenta", "dur": 3.72, "ingrediente": "harina", "etiqueta": "1 taza de harina", "texto": "Para unas doce crepas: una taza de harina,"},
+    {"accion": "presenta", "dur": 2.2, "ingrediente": "leche", "etiqueta": "1 ½ tazas de leche", "texto": "una taza y media de leche,"},
+    {"accion": "presenta", "dur": 1.56, "ingrediente": "huevo", "etiqueta": "2 huevos", "texto": "dos huevos,"},
+    {"accion": "presenta", "dur": 4.24, "ingrediente": "mantequilla", "etiqueta": "2 cdas de mantequilla y sal", "texto": "dos cucharadas de mantequilla derretida y una pizca de sal."},
+    {"accion": "presenta", "dur": 3.68, "ingrediente": "cajeta", "etiqueta": "cajeta y nuez picada", "texto": "Para el relleno: cajeta y nuez picada."},
+    {"accion": "licuacr", "dur": 9.6, "texto": "Licúa la harina, la leche, los huevos, la mantequilla y la sal, hasta que no quede ni un grumo. Debe quedar líquida, como crema para café."},
+    {"accion": "reposacr", "dur": 7.48, "texto": "Ahora el secreto: déjala reposar media hora, tapada. Si tienes prisa, por lo menos quince minutos."},
+    {"accion": "viertecr", "dur": 10.9, "texto": "Calienta un sartén a fuego medio con un poquito de mantequilla. Vierte un cucharón pequeño de masa y gira el sartén rápido, para que cubra todo el fondo en una capa delgadita."},
+    {"accion": "voltecr", "dur": 8.72, "texto": "Cuando las orillas se despeguen y se vean doraditas, más o menos un minuto, voltéala con la espátula y dale treinta segundos más."},
+    {"accion": "rellenacr", "dur": 6.54, "texto": "Unta cajeta en media crepa, dóblala a la mitad, y otra vez a la mitad, en forma de triángulo."},
+    {"accion": "serve", "dur": 4.64, "texto": "Báñalas con un poco más de cajeta tibia, y espolvorea la nuez."},
+    {"accion": "outro", "dur": 3.96, "texto": "¿Qué quieres que cocine después? ¡Comenta!"},
+  ],
+};
