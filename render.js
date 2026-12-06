@@ -84,7 +84,7 @@ const srtTime = s => {
   const total = Math.ceil((fin - ini) * FPS), t0 = Date.now();
   for (let f = 0; f < total; f++) {
     await page.evaluate(t => window.renderAt(t), ini + f / FPS);
-    const buf = await page.screenshot({ type: "jpeg", quality: 92 });
+    const buf = await page.screenshot({ type: "jpeg", quality: 92, timeout: 180000 });
     if (!proc.stdin.write(buf)) await new Promise(r => proc.stdin.once("drain", r));
     if (f % FPS === 0) process.stdout.write(`\r${Math.round(f / total * 100)}%  (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
   }
