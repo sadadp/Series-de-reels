@@ -1,4 +1,6 @@
 REPOS Y HERRAMIENTAS INSTALADOS - Estudio Viral 3D
+
+PARA INSTALAR TODO: bash scripts/instalar.sh  (ver seccion H)
 Generado: 2026-12-07
 
 A) DENTRO DE ESTE REPOSITORIO (sadadp/Series-de-reels)
@@ -52,3 +54,9 @@ G) NO INSTALADO / FALLA
 - yt-dlp (YouTube para last30days)
 - X/Twitter (sin login)
 - TikTok/Instagram en last30days (requiere llave ScrapeCreators)
+
+H) INSTALACION
+- Comando unico: bash scripts/instalar.sh
+- Instala: motor (npm), yt-dlp, ffmpeg, los repos de la seccion C, CLIs de E y plugins de D.
+- Las skills de la seccion A ya vienen con git clone del repo.
+- A mano: conectores MCP (ElevenLabs, Drive) y red del entorno en Unrestricted.
