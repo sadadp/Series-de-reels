@@ -3,7 +3,7 @@
 > Pega este prompt como tarea programada nueva (o como `.claude/commands/ciclo-historias.md`). Es el mismo estudio, otro canal.
 
 ## Datos que tú llenas
-- **CARPETA_DRIVE_REFERENCIAS:** `________________` (nombre exacto de la carpeta en Drive con tus videos de referencia)
+- **CARPETA_DRIVE_REFERENCIAS:** `Estudio_Historias_Animadas/` (carpeta en Drive con tus videos de referencia)
 - **NOMBRE_DEL_CANAL:** `________________`
 - **IDIOMA / VOZ:** español mexicano · voice_id: `________________` (o "la de Alejandro")
 - **GÉNERO DE LAS HISTORIAS:** `________________` (ej. historias reales curiosas, anécdotas, misterio, drama cotidiano)
