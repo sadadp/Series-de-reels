@@ -1,0 +1,54 @@
+REPOS Y HERRAMIENTAS INSTALADOS - Estudio Viral 3D
+Generado: 2026-12-07
+
+A) DENTRO DE ESTE REPOSITORIO (sadadp/Series-de-reels)
+Skills copiadas en .claude/skills/ (versionadas en git):
+- https://github.com/Jakeschincariol/youtube-agent-skill (MIT)
+  yt-audit, yt-chapters, yt-comment, yt-edit, yt-package, yt-plan, yt-retention, yt-script, yt-seo, yt-shorts, yt-viral
+- https://github.com/Jakeschincariol/instagram-agent-skill (MIT)
+  ig-audit, ig-caption, ig-carousel, ig-comment, ig-dm, ig-human, ig-plan, ig-profile, ig-reel, ig-reply, ig-repurpose, ig-story, ig-viral
+- https://github.com/mvanhorn/last30days-skill (MIT, v4.9.0)
+  last30days
+Licencias: .claude/skills/_licencias/
+Propios del estudio: .claude/commands/ciclo-nocturno.md, .claude/agents/ayudante-ligero.md
+
+B) MOTOR DE RENDER (motor/package.json, via npm)
+- remotion, @remotion/cli, @remotion/bundler, @remotion/renderer, @remotion/google-fonts, @remotion/three (4.0.548)
+- three 0.187, @react-three/fiber 8.18, react 18.3
+
+C) CLONES EN EL CONTENEDOR (/home/user, por el setup script del entorno; NO estan en git)
+- https://github.com/greensock/GSAP
+- https://github.com/OpenMontageInc/OpenMontage
+- https://github.com/NVIDIA/SkillSpector
+- https://github.com/tashfeenahmed/freellmapi
+- https://github.com/DietrichGebert/ponytail
+- https://github.com/mrpaidsocial/mrpaidsocial-video-editor-agent
+- https://github.com/iart-ai/explainer-video-skills
+- https://github.com/iart-ai/javascript-animation-skills
+- https://github.com/iart-ai/kinetic-typography-skills
+- https://github.com/iart-ai/motion-design-skills
+- https://github.com/iart-ai/tiktok-video-skills
+- https://github.com/iart-ai/webgl-animation-skills
+- https://github.com/lemomo-ai/lemo-opuscar (99 estilos)
+- https://github.com/garrytan/gstack (skills gstack-*)
+- https://github.com/bmad-code-org/BMAD-METHOD (skills bmad-*, bmod-*)
+- https://github.com/RobMitt/grill-me-skill
+- https://github.com/Panniantong/Agent-Reach (agent-reach)
+
+D) PLUGINS DE CLAUDE CODE
+- blader/humanizer
+- thedotmack/claude-mem
+- open-gsd/gsd-core
+- ayghri/i-have-adhd (desactivado)
+
+E) CLIs (uv tool)
+- graphifyy (graphify), browser-use 1.0.6, agent-reach
+- Ya presentes: black, flake8, poetry, pyright, ruff
+
+F) CONECTORES MCP
+ElevenLabs, Google Drive, Gmail, Notion, Canva, HyperFrames (HeyGen), claude-artifacts, claude-mem
+
+G) NO INSTALADO / FALLA
+- yt-dlp (YouTube para last30days)
+- X/Twitter (sin login)
+- TikTok/Instagram en last30days (requiere llave ScrapeCreators)
