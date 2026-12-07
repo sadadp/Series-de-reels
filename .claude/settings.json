@@ -10,7 +10,8 @@
       "WebFetch",
       "Agent(ayudante-ligero)",
       "mcp__ElevenLabs__*",
-      "mcp__Google_Drive__*"
+      "mcp__Google_Drive__*",
+      "Skill"
     ]
   },
   "enabledPlugins": {

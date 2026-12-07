@@ -26,7 +26,7 @@
   },
   "entrega": {
     "videos_por_dia": 2,
-    "hora_lista": "07:00",
+    "hora_lista": "06:00",
     "zona": "America/Mexico_City"
   }
 }
