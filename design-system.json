@@ -1,41 +1,32 @@
 {
-  "name": "Motion Pro Editorial",
+  "name": "Stick Story 3D",
+  "language": "en",
+  "topics": ["historical curiosities", "everyday curiosities", "finance explained", "science & oddities"],
   "canvas": { "width": 1080, "height": 1920, "fps": 30 },
-  "safeZones": { "top": 220, "bottom": 480, "left": 60, "right": 150, "note": "TikTok/Shorts/Reels: UI de plataforma tapa arriba ~220px, abajo ~480px y lateral derecho ~150px (botones)." },
-  "grid": { "columns": 6, "gutter": 24, "margin": 60, "baseline": 8 },
-  "color": {
-    "bg": "#0A0B0F",
-    "bgRaised": "#12141B",
-    "card": "#161922",
-    "cardBorder": "rgba(255,255,255,0.08)",
-    "text": "#F4F5F8",
-    "textMuted": "#8A90A2",
-    "accent": "#6C5CFF",
-    "accentGlow": "rgba(108,92,255,0.45)",
-    "accent2": "#2BE4B5",
-    "danger": "#FF5C7A"
+  "safeZones": { "top": 220, "bottom": 480, "left": 60, "right": 150, "note": "Captions sit at y≈1330 (inside safe zone). Keep faces/action out of the bottom 480px and right 150px." },
+  "look": {
+    "engine": "Three.js (WebGL) rendered frame by frame, deterministic",
+    "character": "Round-head stickman: big sphere head with painted face texture (moods: smile, wow, worry, smug…), capsule torso, thin cylinder limbs, hand/foot spheres, inverted-hull ink outline (#1b1210, ~3.5%).",
+    "world": "Stylised 3D sets per story (tomb, ship deck, prison, office, lab…), canvas-painted textures, ink-outlined props, hard coloured lighting + volumetric dust. One saturated palette per scene (warm amber, pink, ocean blue, dusk purple).",
+    "camera": "Never static: push-ins, low/high angles, orbit, whip between scenes. A cut or camera move every 1.5–2.5 s.",
+    "tone": "ACES filmic, exposure 0.9, fog for depth, shadows on."
   },
-  "type": {
-    "display": { "family": "Space Grotesk", "weights": [500, 700], "preload": true },
-    "body": { "family": "Inter", "weights": [400, 600], "preload": true },
-    "mono": { "family": "JetBrains Mono", "weights": [500], "preload": true },
-    "scale": { "hero": 168, "h1": 96, "h2": 56, "body": 40, "caption": 36, "label": 26 },
-    "rule": "Fuentes autoalojadas en assets/fonts y cargadas con document.fonts.ready antes del cuadro 0."
+  "captions": {
+    "font": "Montserrat ExtraBold 800 (assets/fonts)",
+    "size": 92,
+    "color": "#FFFFFF",
+    "highlight": "#FFD23A",
+    "stroke": "14px #14090A, plus 8px drop shadow",
+    "position": "centered, y≈1330",
+    "rule": "1–4 words at a time, synced to ElevenLabs word timestamps; key number/word highlighted; always clean text, no emojis."
   },
-  "surface": {
-    "radius": 36,
-    "border": "1.5px solid rgba(255,255,255,0.08)",
-    "shadow": "0 30px 80px rgba(0,0,0,0.55), 0 2px 0 rgba(255,255,255,0.04) inset",
-    "depth": "tarjetas con perspective(1400px) rotateX/rotateY ±6° y capa de glow del acento detrás"
-  },
+  "voice": { "lang": "en", "model": "eleven_v3", "wanted": { "stability": 0.35, "style": 0.75, "speed": 1.14 }, "note": "stability/style/speed cannot be set via the MCP tool; production calls need the API directly." },
   "motion": {
-    "enter": { "duration": 0.5, "ease": "back.out(1.4)", "blurFrom": 8 },
+    "enter": { "duration": 0.5, "ease": "back.out(1.4)" },
     "exit": { "duration": 0.3, "ease": "power2.in" },
-    "cursor": "trayectoria en arco (bezier), nunca recta",
-    "idle": "micro-movimiento continuo (float ±6px, 4 s sine.inOut yoyo) vía grupo padre null object",
-    "minReadPerCard": 1.5,
-    "counter": { "duration": 1.0, "ease": "power3.out", "decimals": "respetar los decimales del dato; autoajuste de tamaño para caber en el cuadro" }
+    "idle": "breathing/bob on characters, flicker on lights, drifting dust — nothing is ever fully still",
+    "counters": "numbers count up ~1 s with real decimals and auto-fit"
   },
   "audio": { "sfxDb": -15, "sfxFadeMs": 20, "musicDb": -20, "ducking": true, "tailSec": 0.3 },
-  "captions": { "position": "y=1180–1380", "style": "palabra activa en accent2, resto en text, sin emojis, siempre limpios" }
+  "originality": "References inspire the genre (3D stickman storytelling), not content. Never copy another channel's scripts, scenes or characters."
 }

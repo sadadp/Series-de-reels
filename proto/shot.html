@@ -1,0 +1,30 @@
+<!doctype html><meta charset=utf-8>
+<style>@font-face{font-family:M;font-weight:800;src:url(../assets/fonts/montserrat-latin-800-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;background:#000;overflow:hidden}canvas{display:block}
+#cap{position:absolute;left:40px;width:1000px;top:1330px;text-align:center;font:800 92px/1.05 M;color:#fff;paint-order:stroke fill;-webkit-text-stroke:14px #14090a;letter-spacing:-.01em;filter:drop-shadow(0 8px 0 rgba(0,0,0,.35))}</style>
+<script type=importmap>{"imports":{"three":"../node_modules/three/build/three.module.js"}}</script>
+<div id=cap></div>
+<script type=module>
+import * as THREE from 'three';
+import { makeStick } from '../lib/stick.js';
+import { makeTomb, makeJar } from '../lib/tomb.js';
+await document.fonts.load('800 92px M');
+const shot = +new URLSearchParams(location.search).get('shot');
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(1080, 1920); r.setPixelRatio(1);
+r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFShadowMap; r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = .9; r.outputColorSpace = THREE.SRGBColorSpace;
+document.body.prepend(r.domElement);
+const scene = new THREE.Scene(); makeTomb(scene, { pedestalJar: !shot });
+const cam = new THREE.PerspectiveCamera(shot ? 34 : 44, 1080 / 1920, .1, 60);
+const hero = makeStick({ shirt: 0x2f7f6f, hat: 'explorer', mood: shot ? 'wow' : 'smile' });
+hero.traverse(o => { if (o.isMesh) o.castShadow = true; });
+scene.add(hero);
+if (!shot) {
+  hero.position.set(-.9, 0, 0.6); hero.rotation.y = .45; hero.userData.armR.rotation.set(0, 0, -.5); hero.userData.armL.rotation.z = .25; hero.userData.legL.rotation.x = -.18; hero.userData.legR.rotation.x = .12;
+  cam.position.set(.5, 1.7, 8.2); cam.lookAt(-.2, 2.1, -1.0); document.getElementById('cap').innerHTML = 'Over <span style="color:#ffd23a">3,000</span> years old.';
+} else {
+  hero.position.set(-.35, 0, 2.2); hero.rotation.y = .25; const h2 = makeJar(.36); h2.position.set(.5, 1.55, 3.6); scene.add(h2);
+  hero.userData.armR.rotation.set(-1.25, 0, -.35); hero.userData.armL.rotation.z = .2;
+  cam.position.set(1.1, 2.55, 7.4); cam.lookAt(-.1, 2.35, 2); document.getElementById('cap').innerHTML = 'And it\'s still <span style="color:#ffd23a">edible.</span>';
+}
+r.render(scene, cam); window.done = true;
+</script>
