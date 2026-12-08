@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+:root{--bg:#0A0B0F;--surf:#171A23;--b:rgba(255,255,255,.08);--bs:rgba(255,255,255,.16);--t:#F5F7FA;--m:#9AA3B2;--a:#5B8CFF;--a2:#FFB547;--pos:#35E0A1;--neg:#FF5C7A}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;background:var(--bg);color:var(--t);font-family:Inter,"Inter Tight",system-ui,sans-serif;position:relative;overflow:hidden}
+.glow{position:absolute;border-radius:50%;filter:blur(120px)}
+.g1{width:700px;height:700px;left:-200px;top:200px;background:rgba(91,140,255,.28)}
+.g2{width:560px;height:560px;right:-220px;top:1100px;background:rgba(255,181,71,.14)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--b) 1px,transparent 1px),linear-gradient(90deg,var(--b) 1px,transparent 1px);background-size:120px 120px;opacity:.35;mask-image:radial-gradient(circle at 50% 40%,#000 20%,transparent 75%)}
+.tag{position:absolute;left:64px;top:230px;font:600 28px "JetBrains Mono",monospace;letter-spacing:.18em;color:var(--a);text-transform:uppercase}
+.card{position:absolute;background:linear-gradient(180deg,#1b1f2b,var(--surf));border:1px solid var(--bs);border-radius:28px;box-shadow:0 24px 60px rgba(0,0,0,.55),0 2px 0 rgba(255,255,255,.05) inset}
+.hook{position:absolute;left:64px;width:866px;top:330px;font:800 112px/1.04 "Inter Tight",Inter,sans-serif;letter-spacing:-.03em}
+.hook em{font-style:normal;color:var(--a)}
+.cap{position:absolute;left:64px;width:866px;top:1230px;text-align:center;font:800 52px "Inter Tight",Inter;text-shadow:0 2px 12px #000}
+.cap b{color:var(--a2)}
+.lbl{font:600 28px Inter;color:var(--m)}
+.stat{font:700 168px/1 "JetBrains Mono",monospace;letter-spacing:-.04em}
+.pill{display:inline-block;padding:10px 22px;border-radius:99px;font:700 30px "JetBrains Mono";background:rgba(255,92,122,.14);color:var(--neg);border:1px solid rgba(255,92,122,.4)}
+.pill.p{background:rgba(53,224,161,.14);color:var(--pos);border-color:rgba(53,224,161,.4)}
+.cursor{position:absolute;width:44px;height:44px;filter:drop-shadow(0 8px 12px rgba(0,0,0,.6))}
+</style></head><body>
+<div class="glow g1"></div><div class="glow g2"></div><div class="grid"></div>
+<div class="tag">● Dato que nadie te dice</div>
+<div class="hook">Tu dinero <em>pierde valor</em> mientras duerme</div>
+<div class="card" style="left:64px;top:790px;width:866px;height:330px;padding:44px;transform:rotate(-1.2deg)">
+ <div class="lbl">PODER DE COMPRA · 12 MESES</div>
+ <div class="stat" style="margin-top:28px;color:var(--neg)">-4.3<span style="font-size:84px">%</span></div></div>
+<div class="cap" style="font-size:46px;top:1200px;white-space:nowrap;left:0;width:1080px">En este pueblo... <b>huss huss huss huss</b></div>
+</body></html>
