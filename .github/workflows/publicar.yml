@@ -1,0 +1,41 @@
+name: publicar
+on:
+  push:
+    paths: ['entregas/**/*.mp4']
+  workflow_dispatch:
+    inputs:
+      slug: { description: 'Carpeta en entregas/ a publicar', required: true }
+permissions: { contents: write }
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: Detectar slugs nuevos
+        id: s
+        run: |
+          if [ -n "${{ github.event.inputs.slug }}" ]; then echo "slugs=${{ github.event.inputs.slug }}" >> $GITHUB_OUTPUT
+          else echo "slugs=$(git diff --name-only HEAD~1 HEAD -- 'entregas/*/video.mp4' | cut -d/ -f2 | sort -u | tr '\n' ' ')" >> $GITHUB_OUTPUT; fi
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q requests google-api-python-client google-auth google-auth-oauthlib
+      - name: Respaldo en Google Drive
+        env: { GDRIVE_SA_JSON: '${{ secrets.GDRIVE_SA_JSON }}', GDRIVE_FOLDER_ID: '${{ secrets.GDRIVE_FOLDER_ID }}' }
+        run: for s in ${{ steps.s.outputs.slugs }}; do python scripts/publish_drive.py entregas/$s; done
+      - name: YouTube Shorts
+        env: { YT_CLIENT_ID: '${{ secrets.YT_CLIENT_ID }}', YT_CLIENT_SECRET: '${{ secrets.YT_CLIENT_SECRET }}', YT_REFRESH_TOKEN: '${{ secrets.YT_REFRESH_TOKEN }}' }
+        run: for s in ${{ steps.s.outputs.slugs }}; do python scripts/publish_youtube.py entregas/$s; done
+      - name: URL pública del MP4 (release) para Meta
+        id: rel
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          for s in ${{ steps.s.outputs.slugs }}; do gh release create "v-$s" "entregas/$s/video.mp4" --title "$s" --notes "auto" 2>/dev/null || gh release upload "v-$s" "entregas/$s/video.mp4" --clobber
+            echo "url_$s=https://github.com/${{ github.repository }}/releases/download/v-$s/video.mp4" >> $GITHUB_OUTPUT; done
+      - name: Instagram Reels + Facebook Reels
+        env: { META_TOKEN: '${{ secrets.META_PAGE_TOKEN }}', IG_USER_ID: '${{ secrets.IG_USER_ID }}', FB_PAGE_ID: '${{ secrets.FB_PAGE_ID }}' }
+        run: for s in ${{ steps.s.outputs.slugs }}; do python scripts/publish_meta.py entregas/$s "https://github.com/${{ github.repository }}/releases/download/v-$s/video.mp4"; done
+      - name: Paquete TikTok
+        run: for s in ${{ steps.s.outputs.slugs }}; do mkdir -p tiktok-listo/$s && cp entregas/$s/video.mp4 entregas/$s/tiktok.txt tiktok-listo/$s/; done
+      - uses: actions/upload-artifact@v4
+        with: { name: tiktok-listo, path: tiktok-listo }

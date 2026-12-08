@@ -1,0 +1,22 @@
+<!doctype html><meta charset=utf-8>
+<style>
+@font-face{font-family:M;font-weight:800;src:url(../assets/fonts/montserrat-latin-800-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;background:#000;overflow:hidden;font-family:M}
+#host canvas{display:block}#ov{position:absolute;inset:0;pointer-events:none}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+#cap{position:absolute;left:50%;top:1290px;width:1000px;text-align:center;font:800 96px/1.05 M;color:#fff;paint-order:stroke fill;-webkit-text-stroke:15px #14090a;filter:drop-shadow(0 8px 0 rgba(0,0,0,.4));transform-origin:50% 50%;white-space:normal}
+#cap span{display:inline-block;margin:0 8px}#cap .hi{color:#ffd23a}#cap .act{transform:translateY(-4px) scale(1.06)}
+.card{position:absolute;display:none;text-align:center;padding:26px 46px 30px;border-radius:44px;border:10px solid #14090a;box-shadow:0 14px 0 #14090a;color:#14090a;white-space:nowrap}
+.card b{display:block;font:800 230px/1 M;letter-spacing:-.03em}.card small{display:block;font:800 52px/1.15 M;letter-spacing:.06em;text-transform:uppercase}
+.card.y{background:#ffd23a}.card.w{background:#fff}.card.r{background:#ff4d5e;color:#fff}.card.g{background:#3ddc97}.card.b{background:#5ec8ff}.card.k{background:#14090a;color:#ffd23a;border-color:#ffd23a}
+.card.stamp b{font-size:150px;letter-spacing:.02em}.card.item b{font-size:96px;letter-spacing:0}.card.item{padding:18px 36px}
+</style>
+<script type=importmap>{"imports":{"three":"../node_modules/three/build/three.module.js"}}</script>
+<div id=host></div><div id=ov></div>
+<script type=module>
+import { createEngine } from '../lib/engine.js';
+await document.fonts.load('800 96px M');
+const [storyboard, wj] = await Promise.all([fetch(new URLSearchParams(location.search).get('sb')).then(r => r.json()), fetch(new URLSearchParams(location.search).get('words')).then(r => r.json())]);
+window.eng = await createEngine({ storyboard, words: wj.words, canvasHost: document.getElementById('host'), overlay: document.getElementById('ov') });
+window.renderAt = (t) => { window.eng.render(t); return true; }; window.dur = window.eng.dur; window.ready = true;
+</script>
