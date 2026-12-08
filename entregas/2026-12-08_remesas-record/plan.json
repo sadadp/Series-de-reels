@@ -1,0 +1,152 @@
+{
+ "slug": "2026-12-08_remesas-record",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "¿Cómo chingados mandan",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "kicker": "REMESAS A MÉXICO",
+    "titulo": "RÉCORD EN OCTUBRE",
+    "sub": "¿pese a las trabas?"
+   }
+  },
+  {
+   "at": "Primero lo básico",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "SEGÚN BANXICO",
+    "titulo": "Octubre 2026",
+    "sub": "Remesas a México"
+   }
+  },
+  {
+   "at": "En octubre, las remesas",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "OCTUBRE 2026",
+    "numero": 6069,
+    "prefijo": "$",
+    "sufijo": " millones",
+    "label": "dólares en remesas"
+   }
+  },
+  {
+   "at": "Eso es seis punto",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "VS. OCTUBRE 2025",
+    "titulo": "+6.3% más",
+    "sub": "que el año pasado"
+   }
+  },
+  {
+   "at": "Y aquí viene el giro",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "GIRO",
+    "titulo": "Más trabas migratorias",
+    "sub": "y aun así llegó el dinero",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Hagamos la cuenta",
+   "type": "titulo",
+   "obj": "dona",
+   "props": {
+    "kicker": "CADA DÍA",
+    "titulo": "Casi $200 millones",
+    "sub": "de dólares al día"
+   }
+  },
+  {
+   "at": "Se hicieron catorce",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "ENVÍOS EN OCTUBRE",
+    "titulo": "14.2 millones",
+    "sub": "de envíos"
+   }
+  },
+  {
+   "at": "Un año antes",
+   "type": "dato",
+   "obj": "pilares",
+   "props": {
+    "kicker": "PROMEDIO POR ENVÍO",
+    "numero": 426,
+    "prefijo": "$",
+    "label": "antes: $403"
+   }
+  },
+  {
+   "at": "Pero ojo con esto",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "OJO",
+    "titulo": "Enero a octubre",
+    "sub": "$53,255 millones"
+   }
+  },
+  {
+   "at": "Eso es solo dos",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "ACUMULADO DEL AÑO",
+    "titulo": "Solo +2.6%",
+    "sub": "más que en 2025"
+   }
+  },
+  {
+   "at": "Dato bomba",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "titulo": "Casi $200 millones al día",
+    "sub": "Un envío a la vez"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "$6,069 millones",
+     "14.2 millones de envíos",
+     "$426 promedio"
+    ]
+   }
+  },
+  {
+   "at": "Y aquí va la pregunta",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ HARÍAS",
+    "a": "Seguir mandando",
+    "b": "Ya no depender"
+   }
+  },
+  {
+   "at": "Porque si octubre",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "titulo": "RÉCORD EN OCTUBRE",
+    "sub": "¿pese a las trabas?"
+   }
+  }
+ ]
+}
