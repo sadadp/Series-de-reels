@@ -2,9 +2,16 @@
   "name": "En este Pueblo — 3D blocky storytime",
   "version": "2.0.0",
   "basedOn": "Drive: Referencias En este Pueblo (9 videos, formato y ritmo; NO se copian personajes ni assets de terceros)",
-  "canvas": { "width": 1080, "height": 1920, "fps": 30 },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
   "format": {
-    "durationSeconds": [60, 100],
+    "durationSeconds": [
+      60,
+      100
+    ],
     "structure": "Gancho 'En este pueblo todos tienen X... excepto yo' → absurdo escalando con cada vecino/oficio → giro → remate",
     "signatureTic": "Tras «En este pueblo...» siempre «huss huss huss huss»; en pantalla aparece pop «HUSS n» con contador que sube cada vez",
     "narration": "primera persona, humor, ritmo rápido, una idea por frase"
@@ -12,13 +19,89 @@
   "world": {
     "engine": "Three.js (Remotion), personajes propios de cajas con cara en textura, cabeza/brazos con micro-animación",
     "setting": "pueblo: plaza adoquinada, casas pastel con rótulo (PLAZA DEL PUEBLO, PANADERÍA, CORREO, ANIVERSARIOS, FAMILIA n), perro, cartero, alcalde",
-    "palette": { "sky": "#8FB0C8", "night": "#0C1230", "cobble": "#9A9AA6", "wall": ["#E6C9A0","#F0D79A","#A9D8C0","#E8A7B8","#B9A5E0"], "roof": ["#C8573A","#B84A5A"], "sign": ["#3B6EA8","#B5654A","#4A8A78"] },
+    "palette": {
+      "sky": "#8FB0C8",
+      "night": "#0C1230",
+      "cobble": "#9A9AA6",
+      "wall": [
+        "#E6C9A0",
+        "#F0D79A",
+        "#A9D8C0",
+        "#E8A7B8",
+        "#B9A5E0"
+      ],
+      "roof": [
+        "#C8573A",
+        "#B84A5A"
+      ],
+      "sign": [
+        "#3B6EA8",
+        "#B5654A",
+        "#4A8A78"
+      ]
+    },
     "lighting": "hemisférica + sol direccional con sombras suaves; versión noche con azul luna",
     "camera": "vertical 38° a 13–15 m, cortes cada 2–4 s, dolly/zoom lentos, nunca estática"
   },
-  "captions": { "style": "una palabra o frase corta, abajo-centro, blanco con contorno oscuro grueso, palabra activa en #FFD23F", "font": "Inter Tight 800", "size": 64, "y": 1330 },
-  "huss": { "font": "Inter Tight 900", "size": 190, "color": "#FFD23F", "stroke": "#1A1A2E", "counter": "blanco", "rotate": -4, "anim": "pop con overshoot 0.4 s + destello" },
-  "safeZones": { "top": 220, "bottom": 480, "left": 64, "right": 150 },
-  "motion": { "entry": "0.5 s back.out", "exit": "0.3 s power3.in", "idle": "respiración/balanceo continuo en todo personaje", "minReadSeconds": 1.5 },
-  "audio": { "voice": { "model": "eleven_v3", "stability": 0.35, "style": 0.75, "speed": 1.14 }, "sfxDb": -15, "musicDb": -20, "ducking": true, "tailPadSeconds": 0.3 }
+  "captions": {
+    "style": "una palabra o frase corta, abajo-centro, blanco con contorno oscuro grueso, palabra activa en #FFD23F",
+    "font": "Inter Tight 800",
+    "size": 64,
+    "y": 1330,
+    "mode": "palabra por palabra (1–2 palabras), filtrar etiquetas [sighs]/[laughs] de v3"
+  },
+  "huss": {
+    "font": "Inter Tight 900",
+    "size": 190,
+    "color": "#FFD23F",
+    "stroke": "#1A1A2E",
+    "counter": "blanco",
+    "rotate": -4,
+    "anim": "pop con overshoot 0.4 s + destello"
+  },
+  "safeZones": {
+    "top": 220,
+    "bottom": 480,
+    "left": 64,
+    "right": 150
+  },
+  "motion": {
+    "entry": "0.5 s back.out",
+    "exit": "0.3 s power3.in",
+    "idle": "respiración/balanceo continuo en todo personaje",
+    "minReadSeconds": 1.5
+  },
+  "audio": {
+    "voice": {
+      "model": "eleven_v3",
+      "stability": 0.35,
+      "style": 0.75,
+      "speed": 1.14
+    },
+    "sfxDb": -15,
+    "musicDb": -20,
+    "ducking": true,
+    "tailPadSeconds": 0.3
+  },
+  "references_observed": {
+    "reviewed": "5 de 9 (los 4 restantes pesan >10 MB y el conector de Drive no los baja)",
+    "captions": "1 palabra (o 2) a la vez, centradas a ~65% de alto, grandes, contorno grueso; en algunas, mayúsculas con trazo negro",
+    "shots": "alterna primeros planos con expresión (ojos grandes, gota de sudor) y planos generales del pueblo; corte cada 2–4 s",
+    "scenes": [
+      "plaza",
+      "panadería",
+      "correo",
+      "casas con familia 1/2",
+      "árbol",
+      "calle con vecinos",
+      "habitación",
+      "noche con luna y luces"
+    ],
+    "extras": "pop de texto (¡HUSS!), corazones 3D, perro, cartas voladoras, pantalla final de TikTok (no copiar)",
+    "skyVariants": [
+      "día azul #8FB0C8",
+      "atardecer durazno #E8B89A",
+      "noche #0C1230"
+    ]
+  }
 }
