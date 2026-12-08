@@ -1,0 +1,20 @@
+{
+  "slug": "2026-12-08_empleos-fed",
+  "tono": "irreverente",
+  "scenes": [
+    {"at": "¿Cómo chingados pierde", "type": "hook", "obj": "flujo", "props": {"kicker": "ESTADOS UNIDOS", "titulo": "PIERDE EMPLEOS", "sub": "¿y suben los intereses?"}},
+    {"at": "Primero lo básico", "type": "titulo", "obj": "pilares", "props": {"kicker": "REPORTE DE NOVIEMBRE", "titulo": "Se esperaban chambas", "sub": "Salió lo contrario"}},
+    {"at": "La economía perdió", "type": "dato", "obj": "linea", "props": {"kicker": "NOVIEMBRE 2026", "numero": 6000, "prefijo": "-", "label": "empleos perdidos en EE. UU."}},
+    {"at": "Y aquí viene el giro", "type": "titulo", "obj": "corte", "props": {"kicker": "GIRO", "titulo": "El desempleo bajó", "color": "alerta"}},
+    {"at": "O sea, se perdieron", "type": "dato", "obj": "dona", "props": {"kicker": "TASA DE DESEMPLEO", "numero": 4, "sufijo": "%", "label": "y aun así bajó", "pct": 4}},
+    {"at": "Una cuenta empleos", "type": "titulo", "obj": "pilares", "props": {"kicker": "DOS ENCUESTAS", "titulo": "Empresas vs. hogares", "sub": "No siempre coinciden"}},
+    {"at": "Y ojo con esto", "type": "titulo", "obj": "flujo", "props": {"kicker": "LO NORMAL", "titulo": "Menos empleos = tasas abajo", "sub": "Pero esta vez no"}},
+    {"at": "Pero la Fed", "type": "titulo", "obj": "monedas", "props": {"kicker": "LA FED", "titulo": "Se espera que SUBA las tasas", "color": "alerta"}},
+    {"at": "Además, el reporte", "type": "titulo", "obj": "linea", "props": {"kicker": "REVISIONES", "titulo": "Meses pasados, peor", "sub": "Los números se recortaron"}},
+    {"at": "Y por qué te importa", "type": "titulo", "obj": "tarjeta", "props": {"kicker": "Y EN MÉXICO", "titulo": "Créditos y dólar", "sub": "se mueven con Washington"}},
+    {"at": "O sea, lo que decida", "type": "titulo", "obj": "corte", "props": {"kicker": "DATO BOMBA", "titulo": "Pierden empleos y suben tasas", "sub": "Pasa en la economía más grande"}},
+    {"at": "Guárdate esto", "type": "lista", "obj": "pilares", "props": {"titulo": "Guárdate esto", "items": ["-6,000 empleos", "Desempleo: 4%", "Fed: alza probable"]}},
+    {"at": "Y aquí va la pregunta", "type": "dilema", "obj": "monedas", "props": {"kicker": "TÚ QUÉ HARÍAS", "a": "Subir tasas", "b": "Salvar chambas"}},
+    {"at": "Porque la Fed tiene", "type": "hook", "obj": "flujo", "props": {"titulo": "PIERDE EMPLEOS", "sub": "¿y suben los intereses?"}}
+  ]
+}
