@@ -1,0 +1,24 @@
+<!doctype html><html><body style="margin:0;background:#000">
+<script type="importmap">{"imports":{"three":"http://app.local/node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+const W=1080,H=1920;
+const r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(W,H);document.body.appendChild(r.domElement);
+const sc=new THREE.Scene();
+const cam=new THREE.PerspectiveCamera(40,W/H,0.1,50);
+const tl=new THREE.TextureLoader();
+const load=u=>new Promise(res=>tl.load(u,res));
+const [map,dm]=await Promise.all([load('http://app.local/proto25/plate.png'),load('http://app.local/proto25/depth.png')]);
+
+const asp=768/1376, ph=2*Math.tan(THREE.MathUtils.degToRad(20))*3.0*1.18, pw=ph*asp;
+const g=new THREE.PlaneGeometry(pw,ph,300,540);
+const m=new THREE.ShaderMaterial({uniforms:{map:{value:map},dm:{value:dm},k:{value:0.6}},
+vertexShader:`uniform sampler2D dm;uniform float k;varying vec2 v;void main(){v=uv;float d=texture2D(dm,uv).r;vec3 p=position;p.z+=(d-0.35)*k;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`,
+fragmentShader:`uniform sampler2D map;varying vec2 v;void main(){gl_FragColor=texture2D(map,v);}`});
+const mesh=new THREE.Mesh(g,m);sc.add(mesh);
+window.renderAt=(t,s=1)=>{ // t 0..1 
+ const e=t*t*(3-2*t);
+ cam.position.set(Math.sin(t*Math.PI*2*0.5)*0.28*s, 0.05+0.1*e, 3.0-0.8*e);
+ cam.lookAt(0,-0.05,0);r.render(sc,cam);};
+window.ready=true;
+</script></body></html>
