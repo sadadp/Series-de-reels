@@ -11,6 +11,7 @@ Lo dispara una tarea programada a las 2:13 a.m. (hora de CDMX). Entrega 2 videos
 - Las fuentes NUNCA se mencionan dentro del video.
 - Títulos, captions, hashtags y miniaturas siempre van limpios. Las groserías solo van en la voz y los subtítulos, y solo con TONO=irreverente.
 - La duración va de 65 a 120 s. Estructura: hook en 0–3 s, contexto y giro hasta 25 s, re-hook 1 entre 25 y 55 s, re-hook 2 entre 55 y 90 s, remate con loop al final.
+- Hooks variados: `referencias/hooks.md` tiene 15 fórmulas; nunca repetir fórmula en 6 videos ni abrir dos veces seguidas igual. Con TONO=irreverente la voz y los subtítulos van cargados de groserías en todo el guion, no solo en el hook.
 - Prohibido: intros, logos, "hola amigos", "en conclusión", "sígueme", "dale like", "comenta X".
 - Cada video lleva un dilema real (para comentarios), un dato bomba (para compartidos) y una tarjeta resumen guardable (para guardados).
 - Hay un cambio visual cada 2–3 s. El motor ya lo hace con cortes de cámara cada 2.5 s, más una escena nueva cada 3–6 s.
