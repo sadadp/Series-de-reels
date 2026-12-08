@@ -1,0 +1,23 @@
+<!doctype html><meta charset=utf-8>
+<style>
+@font-face{font-family:M;font-weight:800;src:url(../assets/fonts/montserrat-latin-800-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;background:#000;overflow:hidden;font-family:M}
+#host canvas{display:block}#ov{position:absolute;inset:0;pointer-events:none}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+#cap{position:absolute;left:50%;top:1330px;transform:translate(-50%,0);width:1000px;text-align:center;font:800 76px/1.05 M;color:#fff;paint-order:stroke fill;-webkit-text-stroke:12px #000;white-space:nowrap}
+#cap.hi{color:#ffd23a}
+.card{position:absolute;display:none;text-align:center;padding:22px 42px 26px;border-radius:40px;border:9px solid #111;box-shadow:0 12px 0 #111;color:#111;white-space:nowrap}
+.card b{display:block;font:800 200px/1 M;letter-spacing:-.03em}.card small{display:block;font:800 48px/1.15 M;letter-spacing:.06em;text-transform:uppercase}
+.card.y{background:#ffd23a}.card.w{background:#fff}.card.r{background:#ff4d5e;color:#fff}.card.g{background:#3ddc97}.card.b{background:#5ec8ff}.card.k{background:#111;color:#ffd23a;border-color:#ffd23a}
+.card.stamp b{font-size:130px}.card.item b{font-size:88px;letter-spacing:0}.card.item{padding:16px 34px}
+</style>
+<script type=importmap>{"imports":{"three":"../node_modules/three/build/three.module.js"}}</script>
+<div id=host></div><div id=ov></div>
+<script type=module>
+import { createEngine } from '../lib/engine25.js';
+await document.fonts.load('800 76px M');
+const q = new URLSearchParams(location.search);
+const [storyboard, wj] = await Promise.all([fetch(q.get('sb')).then(r => r.json()), fetch(q.get('words')).then(r => r.json())]);
+window.eng = await createEngine({ storyboard, words: wj.words, canvasHost: document.getElementById('host'), overlay: document.getElementById('ov') });
+window.renderAt = (t) => { window.eng.render(t); return true; }; window.dur = window.eng.dur; window.ready = true;
+</script>
