@@ -1,63 +1,24 @@
 {
-  "name": "Motion Pro Editorial",
-  "version": "1.0.0",
+  "name": "En este Pueblo — 3D blocky storytime",
+  "version": "2.0.0",
+  "basedOn": "Drive: Referencias En este Pueblo (9 videos, formato y ritmo; NO se copian personajes ni assets de terceros)",
   "canvas": { "width": 1080, "height": 1920, "fps": 30 },
-  "safeZones": {
-    "note": "TikTok/Shorts/Reels: nada crítico fuera de este rectángulo",
-    "top": 220, "bottom": 480, "left": 64, "right": 150,
-    "contentBox": { "x": 64, "y": 220, "w": 866, "h": 1220 },
-    "captionBand": { "y": 1180, "h": 260 }
+  "format": {
+    "durationSeconds": [60, 100],
+    "structure": "Gancho 'En este pueblo todos tienen X... excepto yo' → absurdo escalando con cada vecino/oficio → giro → remate",
+    "signatureTic": "Tras «En este pueblo...» siempre «huss huss huss huss»; en pantalla aparece pop «HUSS n» con contador que sube cada vez",
+    "narration": "primera persona, humor, ritmo rápido, una idea por frase"
   },
-  "grid": { "columns": 6, "gutter": 24, "margin": 64, "baseUnit": 8 },
-  "color": {
-    "bg": "#0A0B0F",
-    "bgElevated": "#12141B",
-    "surface": "#171A23",
-    "border": "rgba(255,255,255,0.08)",
-    "borderStrong": "rgba(255,255,255,0.16)",
-    "text": "#F5F7FA",
-    "textMuted": "#9AA3B2",
-    "accent": "#5B8CFF",
-    "accentGlow": "rgba(91,140,255,0.35)",
-    "accent2": "#FFB547",
-    "positive": "#35E0A1",
-    "negative": "#FF5C7A"
+  "world": {
+    "engine": "Three.js (Remotion), personajes propios de cajas con cara en textura, cabeza/brazos con micro-animación",
+    "setting": "pueblo: plaza adoquinada, casas pastel con rótulo (PLAZA DEL PUEBLO, PANADERÍA, CORREO, ANIVERSARIOS, FAMILIA n), perro, cartero, alcalde",
+    "palette": { "sky": "#8FB0C8", "night": "#0C1230", "cobble": "#9A9AA6", "wall": ["#E6C9A0","#F0D79A","#A9D8C0","#E8A7B8","#B9A5E0"], "roof": ["#C8573A","#B84A5A"], "sign": ["#3B6EA8","#B5654A","#4A8A78"] },
+    "lighting": "hemisférica + sol direccional con sombras suaves; versión noche con azul luna",
+    "camera": "vertical 38° a 13–15 m, cortes cada 2–4 s, dolly/zoom lentos, nunca estática"
   },
-  "typography": {
-    "preload": "Cargar y esperar document.fonts.ready ANTES del cuadro 0",
-    "display": { "family": "Inter Tight", "weights": [700, 800], "tracking": "-0.03em" },
-    "body": { "family": "Inter", "weights": [400, 600] },
-    "numeric": { "family": "JetBrains Mono", "weights": [500, 700], "features": "tnum" },
-    "scale": { "hook": 132, "title": 88, "stat": 168, "body": 44, "caption": 52, "label": 28 }
-  },
-  "surface": {
-    "radius": 28,
-    "borderWidth": 1,
-    "shadow": "0 24px 60px rgba(0,0,0,0.55), 0 2px 0 rgba(255,255,255,0.04) inset",
-    "glow": "0 0 80px var(--accentGlow)"
-  },
-  "motion": {
-    "entry": { "duration": 0.5, "ease": "back.out(1.4)", "blurFrom": 8 },
-    "exit": { "duration": 0.3, "ease": "power3.in" },
-    "cursor": { "path": "arc", "ease": "power2.inOut", "linear": false },
-    "counter": { "duration": 1.0, "ease": "power2.out", "decimals": "auto", "autoFit": true },
-    "idle": "micro-movimiento continuo (float ±6px, 4–6 s, sine.inOut) en todo elemento visible",
-    "minReadSeconds": 1.5,
-    "stagger": 0.06,
-    "rules": [
-      "Nada se mueve linealmente",
-      "Nada se detiene por completo",
-      "Grupos padre tipo Null Object con keyframe overlapping",
-      "Salidas más rápidas que entradas"
-    ]
-  },
-  "captions": {
-    "style": "word-by-word, palabra activa en accent, máx 3 líneas, limpias (sin emojis ni ruido)",
-    "font": "display", "size": 52, "stroke": "rgba(10,11,15,0.9)"
-  },
-  "audio": {
-    "voice": { "model": "eleven_v3", "stability": 0.35, "style": 0.75, "speed": 1.14 },
-    "sfxDb": -15, "sfxFadeMs": 20, "musicDb": -20, "ducking": true, "tailPadSeconds": 0.3
-  },
-  "signatureTic": "Tras decir «En este pueblo...» siempre «huss huss huss huss», como en los videos."
+  "captions": { "style": "una palabra o frase corta, abajo-centro, blanco con contorno oscuro grueso, palabra activa en #FFD23F", "font": "Inter Tight 800", "size": 64, "y": 1330 },
+  "huss": { "font": "Inter Tight 900", "size": 190, "color": "#FFD23F", "stroke": "#1A1A2E", "counter": "blanco", "rotate": -4, "anim": "pop con overshoot 0.4 s + destello" },
+  "safeZones": { "top": 220, "bottom": 480, "left": 64, "right": 150 },
+  "motion": { "entry": "0.5 s back.out", "exit": "0.3 s power3.in", "idle": "respiración/balanceo continuo en todo personaje", "minReadSeconds": 1.5 },
+  "audio": { "voice": { "model": "eleven_v3", "stability": 0.35, "style": 0.75, "speed": 1.14 }, "sfxDb": -15, "musicDb": -20, "ducking": true, "tailPadSeconds": 0.3 }
 }
