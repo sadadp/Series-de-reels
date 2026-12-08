@@ -1,0 +1,30 @@
+<!doctype html><meta charset=utf-8>
+<style>
+@font-face{font-family:M;font-weight:800;src:url(/assets/fonts/montserrat-latin-800-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;background:#000;overflow:hidden}
+#cap{position:absolute;left:50%;top:1290px;transform:translate(-50%,0);font:800 74px/1 M;color:#fff;paint-order:stroke fill;-webkit-text-stroke:11px #000;white-space:nowrap;text-shadow:0 4px 8px rgba(0,0,0,.35)}
+</style>
+<script type=importmap>{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<div id=cap>honey never</div>
+<script type=module>
+import * as THREE from 'three';
+const W=1080,H=1920,r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(W,H);document.body.prepend(r.domElement);
+const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,W/H,.05,50),tl=new THREE.TextureLoader();
+const L=u=>new Promise(res=>tl.load(u,res));
+const [map,dm,ch]=await Promise.all([L('/proto25b/env.png'),L('/proto25b/env.depth.png'),L('/proto25b/char.png')]);
+const ph=2*Math.tan(THREE.MathUtils.degToRad(20))*3*1.22,pw=ph*768/1376;
+const env=new THREE.Mesh(new THREE.PlaneGeometry(pw,ph,240,430),new THREE.ShaderMaterial({uniforms:{map:{value:map},dm:{value:dm}},
+ vertexShader:`uniform sampler2D dm;varying vec2 v;void main(){v=uv;float d=texture2D(dm,uv).r;vec3 p=position;p.z+=(d-.35)*.9;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`,
+ fragmentShader:`uniform sampler2D map;varying vec2 v;void main(){gl_FragColor=texture2D(map,v);}`}));sc.add(env);
+const ca=ch.image.width/ch.image.height,hh=1.55;
+const sprite=new THREE.Mesh(new THREE.PlaneGeometry(hh*ca,hh),new THREE.MeshBasicMaterial({map:ch,transparent:true,alphaTest:.02}));
+sprite.geometry.translate(0,hh/2,0);
+// sombra de contacto suave
+const sh=new THREE.Mesh(new THREE.CircleGeometry(.32,48),new THREE.MeshBasicMaterial({color:0,transparent:true,opacity:.28}));sh.scale.y=.22;
+const g=new THREE.Group();g.add(sh,sprite);g.position.set(-.12,-1.05,.55);sc.add(g);
+window.renderAt=(t)=>{const e=t*t*(3-2*t);
+ cam.position.set(.32-.5*e,.1+.06*e,3.1-.7*e);cam.lookAt(0,-.1,0);
+ const k=Math.sin(t*Math.PI*4);sprite.scale.set(1-.015*k,1+.02*k,1);sprite.rotation.z=.03*Math.sin(t*Math.PI*2);
+ r.render(sc,cam);};
+window.ready=true;
+</script>
