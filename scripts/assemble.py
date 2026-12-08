@@ -2,7 +2,7 @@
 """Uso: assemble.py <videoDir> <framesDir> <outDir>  — mezcla audio, codifica MP4 (CRF 22), genera .srt"""
 import json, sys, subprocess, os, re
 vd, frames, out = sys.argv[1:4]; os.makedirs(out, exist_ok=True)
-sb = json.load(open(f"{vd}/storyboard.json")); W = json.load(open(f"{vd}/words.json"))["words"]; A = "assets/audio"
+sb = json.load(open(f"{vd}/" + os.environ.get("SB","storyboard.json"))); W = json.load(open(f"{vd}/words.json"))["words"]; A = "assets/audio"
 T = lambda i: W[i]["s"]; dur = W[-1]["e"] + .3
 dlen = lambda f: float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]).decode())
 ev = []
