@@ -1,0 +1,41 @@
+{
+  "name": "Motion Pro Editorial",
+  "canvas": { "width": 1080, "height": 1920, "fps": 30 },
+  "safeZones": { "top": 220, "bottom": 480, "left": 60, "right": 150, "note": "TikTok/Shorts/Reels: UI de plataforma tapa arriba ~220px, abajo ~480px y lateral derecho ~150px (botones)." },
+  "grid": { "columns": 6, "gutter": 24, "margin": 60, "baseline": 8 },
+  "color": {
+    "bg": "#0A0B0F",
+    "bgRaised": "#12141B",
+    "card": "#161922",
+    "cardBorder": "rgba(255,255,255,0.08)",
+    "text": "#F4F5F8",
+    "textMuted": "#8A90A2",
+    "accent": "#6C5CFF",
+    "accentGlow": "rgba(108,92,255,0.45)",
+    "accent2": "#2BE4B5",
+    "danger": "#FF5C7A"
+  },
+  "type": {
+    "display": { "family": "Space Grotesk", "weights": [500, 700], "preload": true },
+    "body": { "family": "Inter", "weights": [400, 600], "preload": true },
+    "mono": { "family": "JetBrains Mono", "weights": [500], "preload": true },
+    "scale": { "hero": 168, "h1": 96, "h2": 56, "body": 40, "caption": 36, "label": 26 },
+    "rule": "Fuentes autoalojadas en assets/fonts y cargadas con document.fonts.ready antes del cuadro 0."
+  },
+  "surface": {
+    "radius": 36,
+    "border": "1.5px solid rgba(255,255,255,0.08)",
+    "shadow": "0 30px 80px rgba(0,0,0,0.55), 0 2px 0 rgba(255,255,255,0.04) inset",
+    "depth": "tarjetas con perspective(1400px) rotateX/rotateY ±6° y capa de glow del acento detrás"
+  },
+  "motion": {
+    "enter": { "duration": 0.5, "ease": "back.out(1.4)", "blurFrom": 8 },
+    "exit": { "duration": 0.3, "ease": "power2.in" },
+    "cursor": "trayectoria en arco (bezier), nunca recta",
+    "idle": "micro-movimiento continuo (float ±6px, 4 s sine.inOut yoyo) vía grupo padre null object",
+    "minReadPerCard": 1.5,
+    "counter": { "duration": 1.0, "ease": "power3.out", "decimals": "respetar los decimales del dato; autoajuste de tamaño para caber en el cuadro" }
+  },
+  "audio": { "sfxDb": -15, "sfxFadeMs": 20, "musicDb": -20, "ducking": true, "tailSec": 0.3 },
+  "captions": { "position": "y=1180–1380", "style": "palabra activa en accent2, resto en text, sin emojis, siempre limpios" }
+}
