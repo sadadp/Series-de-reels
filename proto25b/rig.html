@@ -1,0 +1,13 @@
+<!doctype html><body style="margin:0;background:#7a8a99">
+<canvas id=c width=2400 height=1500></canvas>
+<script type=module>
+import {drawRig,MOUTHS,BROWS} from '/lib/rig2d.js';
+const c=document.getElementById('c'),x=c.getContext('2d');
+const P={lean:8,headTilt:-6,turn:.4,armR:[1.25,-1.9],armL:[0.7,-0.9],legL:[0.32,-0.5],legR:[-0.1,0.38],mouth:'talk',brows:'confident',eyes:'dot',jarIn:1,light:1};
+x.save();x.translate(0,0);drawRig(x,P,{H:1300,cx:400,footY:1450});x.restore();
+const faces=[...MOUTHS.map(m=>({mouth:m,brows:'happy'})),...BROWS.map(b=>({mouth:'serious',brows:b}))];
+faces.forEach((f,i)=>{const cv=document.createElement('canvas');cv.width=600;cv.height=1500;const k=cv.getContext('2d');
+ drawRig(k,{...P,lean:0,headTilt:0,turn:0,armR:[0.3,-0.4],armL:[0.3,-0.4],jarIn:0,...f},{H:1300,cx:300,footY:1450});
+ x.drawImage(cv,40,120,520,560,850+(i%6)*258,(i<6?40:600),258,223);x.fillStyle='#fff';x.font='28px sans-serif';x.fillText(f.mouth+'/'+f.brows,860+(i%6)*258,(i<6?40:600)+250);});
+window.ready=true;
+</script>
