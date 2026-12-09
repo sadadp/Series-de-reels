@@ -1,0 +1,183 @@
+{
+ "slug": "2026-12-09_salario-minimo-2027",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Trescientos cuarenta y",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "kicker": "SALARIO MÍNIMO 2027",
+    "titulo": "$348 AL DÍA",
+    "sub": "y no es todo el país"
+   }
+  },
+  {
+   "at": "Ese será el",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "El nuevo mínimo",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "El gobierno anunció",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "ANUNCIO OFICIAL",
+    "titulo": "Sube el mínimo",
+    "sub": "desde el 1 de enero de 2027"
+   }
+  },
+  {
+   "at": "sube diez punto",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "kicker": "AUMENTO GENERAL",
+    "numero": 10.5,
+    "sufijo": "%",
+    "label": "Salario mínimo general",
+    "decimales": 1
+   }
+  },
+  {
+   "at": "Pasa de trescientos",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "numero": 348,
+    "prefijo": "$",
+    "label": "Pesos diarios (antes $315)"
+   }
+  },
+  {
+   "at": "Y la Conasami",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "CONASAMI",
+    "titulo": "Unanimidad",
+    "sub": "ni un voto en contra"
+   }
+  },
+  {
+   "at": "Hagamos la cuenta",
+   "type": "dato",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "AL MES",
+    "numero": 10588,
+    "prefijo": "$",
+    "label": "Primera vez arriba de $10,000 mensuales"
+   }
+  },
+  {
+   "at": "Pero ojo con",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "GIRO",
+    "titulo": "No todos reciben igual",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "En la frontera",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "FRONTERA NORTE",
+    "numero": 5,
+    "sufijo": "%",
+    "label": "Aumento en la frontera",
+    "pct": 5
+   }
+  },
+  {
+   "at": "Ahí el salario",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "numero": 462,
+    "prefijo": "$",
+    "label": "Diario en la frontera (antes $440)"
+   }
+  },
+  {
+   "at": "Y los patrones",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "LOS EMPRESARIOS",
+    "titulo": "Sí, pero con cuidado",
+    "sub": "el CCE pide proteger el empleo"
+   }
+  },
+  {
+   "at": "Traducción sí",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "TRADUCCIÓN",
+    "titulo": "Sí, pero no te pases",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Dato bomba son",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 33,
+    "prefijo": "+$",
+    "label": "Más cada día en tu bolsa (≈ $1,000 al mes)"
+   }
+  },
+  {
+   "at": "Guárdate esto diez",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "+10.5% salario general",
+     "+5% frontera norte",
+     "$348.12 al día desde enero"
+    ]
+   }
+  },
+  {
+   "at": "Y aquí va",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ HARÍAS",
+    "a": "Sí alcanza",
+    "b": "Se lo comen"
+   }
+  },
+  {
+   "at": "Porque al final",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "TODO SE RESUME EN",
+    "titulo": "$348 al día",
+    "sub": "¿ya te la rifas?"
+   }
+  },
+  {
+   "at": "Y la pregunta es",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "titulo": "$348 AL DÍA",
+    "sub": "¿te alcanza?"
+   }
+  }
+ ]
+}

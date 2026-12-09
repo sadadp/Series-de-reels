@@ -1,0 +1,165 @@
+{
+ "slug": "2026-12-09_inflacion-verduras",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Vas al súper",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "INFLACIÓN NOVIEMBRE 2026",
+    "titulo": "LA CUENTA DEL SÚPER",
+    "sub": "no es tu imaginación"
+   }
+  },
+  {
+   "at": "Y no es",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "No es tu imaginación",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Según el INEGI",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "kicker": "INFLACIÓN ANUAL",
+    "numero": 3.96,
+    "sufijo": "%",
+    "label": "1a quincena de noviembre (INEGI)",
+    "decimales": 2
+   }
+  },
+  {
+   "at": "Un mes antes",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "ANTES",
+    "titulo": "3.75 % → 3.96 %",
+    "sub": "otra vez para arriba"
+   }
+  },
+  {
+   "at": "Y los analistas",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "LO QUE ESPERABAN",
+    "titulo": "Esperaban 3.92 %",
+    "sub": "se les fue",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Pero aquí viene",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "GIRO",
+    "titulo": "¿Quién tuvo la culpa?",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Subieron veinte punto",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "FRUTAS Y VERDURAS",
+    "numero": 20,
+    "sufijo": "%",
+    "label": "Más caras en un año",
+    "pct": 20
+   }
+  },
+  {
+   "at": "Y ojo con",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "NO FUE LO ÚNICO",
+    "titulo": "También la luz",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "La electricidad se",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "ELECTRICIDAD",
+    "numero": 21,
+    "sufijo": "%",
+    "label": "En una sola quincena"
+   }
+  },
+  {
+   "at": "Hagamos la cuenta",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "LA CUENTA",
+    "titulo": "Comida sube, sueldo no",
+    "sub": "compras menos, comes peor"
+   }
+  },
+  {
+   "at": "Dato bomba la",
+   "type": "dato",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 3.68,
+    "sufijo": "%",
+    "label": "Inflación subyacente: el desmadre es comida y luz",
+    "decimales": 2
+   }
+  },
+  {
+   "at": "Guárdate esto tres",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "3.96% inflación anual",
+     "+20% frutas y verduras",
+     "+21% luz en la quincena"
+    ]
+   }
+  },
+  {
+   "at": "Y aquí va",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ HARÍAS",
+    "a": "Cambio de comida",
+    "b": "Pago lo mismo"
+   }
+  },
+  {
+   "at": "Porque la próxima",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "NO ERES TÚ",
+    "titulo": "Son los números",
+    "sub": "3.96 % anual"
+   }
+  },
+  {
+   "at": "casi llores wey",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "¿Y LA CUENTA?",
+    "sub": "no eres tú"
+   }
+  }
+ ]
+}
