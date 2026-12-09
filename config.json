@@ -59,7 +59,9 @@
     "burst_motion": 0.01
   },
   "video": {
-    "min_usable_s": 0.8,
+    "min_usable_s": 0.3,
+    "conform_slowmo": true,
+    "min_speed": 0.5,
     "motion_threshold": 0.02,
     "scene_threshold": 27,
     "stabilize": true,

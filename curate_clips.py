@@ -101,10 +101,13 @@ def gather(cfg):
     for v in sorted(p for p in media_dir(cfg, "raw").iterdir() if p.suffix.lower() in VIDEO_EXT):
         t0 = capture_time(v, off)
         shots = video_shots(v, cfg, tmp)
+        vs = next(x for x in ffprobe(v)["streams"] if x["codec_type"] == "video")
+        n, d = map(int, vs["r_frame_rate"].split("/"))
+        src_fps = n / max(d, 1)
         print(f"[curate] {v.name}: {len(shots)} usable shots")
         for s, e in shots:
             items.append({"type": "video", "path": str(v), "time": t0.isoformat(),
-                          "in": s, "out": e, "score": 500 + (e - s)})
+                          "in": s, "out": e, "fps": src_fps, "score": 500 + (e - s)})
     fill_missing_times(items)
     items.sort(key=lambda x: (x["time"], x.get("in", 0)))
     return items
@@ -168,23 +171,35 @@ def build(cfg):
     rnd = random.Random(tl["seed"] + 1)
     moves = ["push_in", "pull_out", "drift_left", "drift_right", "drift_up"]
     segs, prev_loc, last_move = [], None, None
+    fps = cfg["format"]["fps"]
+    # final breath goes on the last item that can hold one (a micro-clip becomes the tail)
+    can_hold = [i for i, it in enumerate(items) if it["type"] == "photo"
+                or playable(it, cfg) >= pc["breath_s"][0]]
+    last_hold = can_hold[-1] if can_hold else len(items) - 1
     for idx, it in enumerate(items):
         new_loc = it["loc"] != prev_loc
-        last = idx == len(items) - 1
+        last = idx == last_hold
         seg = {"type": it["type"], "src": it["path"], "loc": it["loc"], "moment": it["moment"],
                "score": it["score"], "gap": round(it.get("gap", 0)),
                "transition_in": pc["location_transition"] if new_loc and segs else "cut"}
-        if it.get("burst") and not last:
+        if it["type"] == "video" and playable(it, cfg) < pc["quick_s"][0]:
+            # micro-clip: native-frame slow-mo, whole clip, no invented frames
+            sp = speed_for(it, cfg)
+            seg.update(role="micro", speed=sp, **{"in": it["in"]},
+                       dur=round((it["out"] - it["in"]) / sp * fps) / fps)
+        elif it.get("burst") and not last:
             seg.update(role="burst", dur=rh.burst(),
                        move={"kind": "push_in", "amount": cfg["photos"]["burst_motion"]})
         else:
             role, dur = rh.next(force_breath=new_loc, must=last)
             seg.update(role=role, dur=dur)
             if it["type"] == "video":
+                sp = speed_for(it, cfg)
                 avail = it["out"] - it["in"]
-                seg["dur"] = round(min(dur, avail) * cfg["format"]["fps"]) / cfg["format"]["fps"]
+                seg["dur"] = round(min(dur, avail / sp) * fps) / fps
                 mid = it["in"] + avail / 2  # centered window = most "alive" part of the shot
-                seg["in"] = round(max(it["in"], mid - seg["dur"] / 2), 3)
+                seg["in"] = round(max(it["in"], mid - seg["dur"] * sp / 2), 3)
+                seg["speed"] = sp
             else:
                 mv = rnd.choice([m for m in moves if m != last_move])
                 last_move = mv
@@ -202,6 +217,20 @@ def build(cfg):
     hard = sum(s["transition_in"] == "cut" for s in segs[1:])
     print(f"[curate] {len(segs)} segments, {total}s, hard cuts {hard}/{max(len(segs) - 1, 1)}")
     return out
+
+
+def speed_for(it, cfg):
+    """1.0 normally; clips too short for a quick cut and shot at >=2x timeline fps are
+    conformed frame-for-frame (e.g. 60fps -> 30fps = 0.5x), never interpolated."""
+    v, fps = cfg["video"], cfg["format"]["fps"]
+    short = it["out"] - it["in"] < cfg["pacing"]["quick_s"][0]
+    if v.get("conform_slowmo") and short and it.get("fps", fps) >= 1.9 * fps:
+        return round(max(fps / it["fps"], v.get("min_speed", 0.5)), 4)
+    return 1.0
+
+
+def playable(it, cfg):
+    return (it["out"] - it["in"]) / speed_for(it, cfg)
 
 
 def limit_soft_transitions(segs, ratio):

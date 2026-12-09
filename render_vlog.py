@@ -122,7 +122,8 @@ def render_photo(seg, cfg, dst, fades):
 def render_video(seg, cfg, dst, fades, work):
     W, H = aspect_size(cfg)
     v = cfg["video"]
-    trim = ["-ss", str(seg["in"]), "-t", f"{seg['dur']:.3f}", "-i", seg["src"]]
+    sp = seg.get("speed", 1.0)
+    trim = ["-ss", str(seg["in"]), "-t", f"{seg['dur'] * sp + 0.05:.3f}", "-i", seg["src"]]
     pre = []
     if v["stabilize"]:
         trf = work / (dst.stem + ".trf")
@@ -137,9 +138,12 @@ def render_video(seg, cfg, dst, fades, work):
                f"[bg][fg]overlay=(W-w)/2:(H-h)/2")
     else:
         geo = f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}"
+    if sp != 1.0:
+        pre.append(f"setpts=PTS/{sp}")
     vf = ",".join([*pre, f"fps={cfg['format']['fps']}", geo, "setsar=1", grade_filter(cfg),
                    *fades, "format=yuv420p"])
-    run(["ffmpeg", "-y", "-v", "error", *trim, "-vf", vf, *enc_args(cfg), str(dst)])
+    run(["ffmpeg", "-y", "-v", "error", *trim, "-vf", vf, *enc_args(cfg), "-t", f"{seg['dur']:.3f}",
+         str(dst)])
 
 
 def delivery_copy(cfg, src):
