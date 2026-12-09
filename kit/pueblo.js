@@ -180,7 +180,7 @@ export function createPueblo(scene, { night = false, seed = 7 } = {}) {
     add(new THREE.ConeGeometry(0.55, 0.4, 4), lampPost, x, 6.2, z).rotation.y = Math.PI / 4;
     lamps.push(new THREE.Vector3(x, 5.6, z));
   }
-  if (night) for (const x of [-15, 0, 15]) { const pl = new THREE.PointLight(0xffd38a, 60, 22, 1.6); pl.position.set(x, 5.4, 8); scene.add(pl); }
+  if (night) for (const x of [-22, 22]) { const pl = new THREE.PointLight(0xffd38a, 45, 26, 1.6); pl.position.set(x, 7, 9); scene.add(pl); } // faroles lejos de la zona de acción: no queman caras
 
   // ---------- Nubes low-poly / estrellas y luna ----------
   if (!night) {
