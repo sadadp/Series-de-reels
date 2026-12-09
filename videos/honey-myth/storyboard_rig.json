@@ -1,0 +1,794 @@
+{
+ "title": "Honey myth",
+ "highlight": [
+  25,
+  32,
+  50,
+  72,
+  108,
+  125,
+  133,
+  185,
+  187,
+  189,
+  218
+ ],
+ "scenes": [
+  {
+   "img": "/videos/honey-myth/env/e1.png",
+   "w": 0,
+   "cam": "in",
+   "light": 1,
+   "char": {
+    "x": -0.13
+   },
+   "rim": "#FFC861",
+   "poses": [
+    {
+     "lean": 8,
+     "headTilt": -7,
+     "turn": 0.45,
+     "armL": [
+      0.75,
+      -0.9
+     ],
+     "armR": [
+      1.55,
+      1.25
+     ],
+     "mouth": "teeth",
+     "brows": "happy",
+     "eyes": "wide",
+     "jarIn": 1,
+     "legL": [
+      0.3,
+      -0.5
+     ],
+     "legR": [
+      -0.12,
+      0.36
+     ],
+     "w": 0
+    },
+    {
+     "w": 5,
+     "mouth": "smile",
+     "brows": "confident",
+     "eyes": "dot"
+    }
+   ],
+   "cards": [
+    {
+     "kind": "stat",
+     "color": "y",
+     "at": 8,
+     "until": 11,
+     "num": {
+      "to": 3000,
+      "sep": 1
+     },
+     "label": "years old?",
+     "x": 700,
+     "y": 230
+    }
+   ]
+  },
+  {
+   "img": "/videos/honey-myth/env/e1.png",
+   "w": 11,
+   "cam": "punch",
+   "light": 1,
+   "char": {
+    "x": -0.13
+   },
+   "rim": "#FFC861",
+   "poses": [
+    {
+     "lean": 8,
+     "headTilt": -7,
+     "turn": 0.45,
+     "armL": [
+      0.75,
+      -0.9
+     ],
+     "armR": [
+      1.35,
+      0.35
+     ],
+     "mouth": "talk",
+     "brows": "confident",
+     "eyes": "dot",
+     "jarIn": 0,
+     "legL": [
+      0.3,
+      -0.5
+     ],
+     "legR": [
+      -0.12,
+      0.36
+     ],
+     "w": 11
+    },
+    {
+     "w": 14,
+     "brows": "doubt",
+     "headTilt": 4,
+     "turn": 0.2,
+     "armR": [
+      0.3,
+      2.65
+     ]
+    },
+    {
+     "w": 22,
+     "mouth": "shout",
+     "brows": "scared",
+     "eyes": "wide",
+     "armR": [
+      2.5,
+      0.35
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "kind": "stamp",
+     "color": "r",
+     "at": 24,
+     "until": 26,
+     "text": "MYTH?",
+     "x": 540,
+     "y": 250,
+     "rot": -6
+    }
+   ],
+   "flash": true
+  },
+  {
+   "img": "/videos/honey-myth/env/e2.png",
+   "w": 26,
+   "cam": "panL",
+   "light": -1,
+   "char": {
+    "x": 0.2
+   },
+   "rim": "#FFD27A",
+   "poses": [
+    {
+     "lean": -8,
+     "headTilt": 7,
+     "turn": -0.45,
+     "armL": [
+      0.3,
+      2.65
+     ],
+     "armR": [
+      0.35,
+      -0.5
+     ],
+     "mouth": "serious",
+     "brows": "doubt",
+     "eyes": "dot",
+     "jarIn": 0,
+     "legL": [
+      0.3,
+      -0.5
+     ],
+     "legR": [
+      -0.12,
+      0.36
+     ],
+     "w": 26
+    },
+    {
+     "w": 30,
+     "jarIn": 1,
+     "mouth": "smile",
+     "brows": "happy",
+     "eyes": "happy",
+     "armL": [
+      1.55,
+      1.25
+     ]
+    },
+    {
+     "w": 34,
+     "eyes": "dot",
+     "brows": "confident"
+    }
+   ],
+   "cards": [
+    {
+     "kind": "stat",
+     "color": "y",
+     "at": 36,
+     "until": 41,
+     "text": "FOREVER",
+     "label": "sealed honey",
+     "x": 540,
+     "y": 250
+    }
+   ]
+  },
+  {
+   "img": "/videos/honey-myth/env/e3.png",
+   "w": 41,
+   "cam": "in",
+   "light": 1,
+   "char": {
+    "x": 0.22
+   },
+   "rim": "#FFE08A",
+   "poses": [
+    {
+     "lean": 8,
+     "headTilt": -7,
+     "turn": 0.45,
+     "armL": [
+      0.95,
+      1.35
+     ],
+     "armR": [
+      0.95,
+      1.35
+     ],
+     "mouth": "shout",
+     "brows": "doubt",
+     "eyes": "wide",
+     "jarIn": 0,
+     "legL": [
+      0.3,
+      -0.5
+     ],
+     "legR": [
+      -0.12,
+      0.36
+     ],
+     "w": 41
+    },
+    {
+     "w": 43,
+     "mouth": "talk",
+     "brows": "confident",
+     "eyes": "dot",
+     "armR": [
+      0.35,
+      -0.5
+     ],
+     "armL": [
+      0.75,
+      -0.9
+     ]
+    },
+    {
+     "w": 46,
+     "armR": [
+      2.5,
+      0.35
+     ]
+    },
+    {
+     "w": 53,
+     "mouth": "disgust",
+     "brows": "angry",
+     "armR": [
+      0.35,
+      -0.5
+     ],
+     "armL": [
+      1.6,
+      0.1
+     ]
+    },
+    {
+     "w": 59,
+     "mouth": "smile",
+     "brows": "happy",
+     "armL": [
+      0.75,
+      -0.9
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "kind": "stat",
+     "color": "b",
+     "at": 50,
+     "until": 53,
+     "num": {
+      "to": 18,
+      "suf": "%"
+     },
+     "label": "water",
+     "x": 540,
+     "y": 250
+    }
+   ]
+  },
+  {
+   "img": "/videos/honey-myth/env/e4.png",
+   "w": 62,
+   "cam": "panR",
+   "light": 1,
+   "char": {
+    "x": -0.25
+   },
+   "rim": "#BFF5FF",
+   "poses": [
+    {
+     "lean": 8,
+     "headTilt": -7,
+     "turn": 0.45,
+     "armL": [
+      0.75,
+      -0.9
+     ],
+     "armR": [
+      2.5,
+      0.35
+     ],
+     "mouth": "talk",
+     "brows": "confident",
+     "eyes": "dot",
+     "jarIn": 0,
+     "legL": [
+      0.3,
+      -0.5
+     ],
+     "legR": [
+      -0.12,
+      0.36
+     ],
+     "w": 62
+    },
+    {
+     "w": 69,
+     "mouth": "teeth",
+     "brows": "happy",
+     "eyes": "wide",
+     "armR": [
+      1.35,
+      0.35
+     ]
+    },
+    {
+     "w": 83,
+     "mouth": "disgust",
+     "brows": "angry",
+     "eyes": "dot",
+     "armR": [
+      1.6,
+      0.1
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "kind": "stat",
+     "color": "g",
+     "at": 74,
+     "until": 83,
+     "text": "pH 3–4.5",
+     "label": "acidic",
+     "x": 540,
+     "y": 250
+    }
+   ]
+  },
+  {
+   "img": "/videos/honey-myth/env/e5.png",
+   "w": 88,
+   "cam": "in",
+   "light": 1,
+   "char": {
+    "x": 0.22
+   },
+   "rim": "#FFC861",
+   "poses": [
+    {
+     "lean": -4,
+     "headTilt": -7,
+     "turn": 0.45,
+     "armL": [
+      2.2,
+      1.0
+     ],
+     "armR": [
+      2.2,
+      1.0
+     ],
+     "mouth": "shout",
+     "brows": "scared",
+     "eyes": "wide",
+     "jarIn": 0,
+     "legL": [
+      0.3,
+      -0.5
+     ],
+     "legR": [
+      -0.12,
+      0.36
+     ],
+     "w": 88
+    },
+    {
+     "w": 96,
+     "mouth": "talk",
+     "brows": "happy",
+     "eyes": "dot",
+     "lean": 8,
+     "armR": [
+      0.35,
+      -0.5
+     ],
+     "armL": [
+      1.6,
+      0.1
+     ]
+    },
+    {
+     "w": 112,
+     "mouth": "teeth",
+     "brows": "confident",
+     "armR": [
+      1.2,
+      1.3
+     ],
+     "armL": [
+      0.75,
+      -0.9
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "kind": "stamp",
+     "color": "r",
+     "at": 107,
+     "until": 112,
+     "text": "H₂O₂",
+     "label": "natural antiseptic",
+     "x": 540,
+     "y": 250
+    }
+   ]
+  },
+  {
+   "img": "/videos/honey-myth/env/e1.png",
+   "w": 118,
+   "cam": "tiltL",
+   "light": 1,
+   "char": {
+    "x": 0.12
+   },
+   "rim": "#FFC861",
+   "poses": [
+    {
+     "lean": 8,
+     "headTilt": -7,
+     "turn": 0.45,
+     "armL": [
+      0.95,
+      1.35
+     ],
+     "armR": [
+      0.95,
+      1.35
+     ],
+     "mouth": "talk",
+     "brows": "doubt",
+     "eyes": "dot",
+     "jarIn": 0,
+     "legL": [
+      0.3,
+      -0.5
+     ],
+     "legR": [
+      -0.12,
+      0.36
+     ],
+     "w": 118
+    },
+    {
+     "w": 126,
+     "mouth": "serious",
+     "brows": "angry",
+     "armR": [
+      1.2,
+      1.3
+     ],
+     "armL": [
+      0.75,
+      -0.9
+     ]
+    },
+    {
+     "w": 135,
+     "mouth": "talk",
+     "brows": "doubt",
+     "armR": [
+      0.95,
+      1.35
+     ],
+     "armL": [
+      0.95,
+      1.35
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "kind": "stamp",
+     "color": "r",
+     "at": 131,
+     "until": 135,
+     "text": "NO SOURCE",
+     "x": 540,
+     "y": 250,
+     "rot": -5
+    }
+   ]
+  },
+  {
+   "img": "/videos/honey-myth/env/e7.png",
+   "w": 147,
+   "cam": "panR",
+   "light": 1,
+   "char": {
+    "x": -0.22
+   },
+   "rim": "#FFE7A0",
+   "poses": [
+    {
+     "lean": 8,
+     "headTilt": -7,
+     "turn": 0.45,
+     "armL": [
+      0.75,
+      -0.9
+     ],
+     "armR": [
+      1.6,
+      0.1
+     ],
+     "mouth": "talk",
+     "brows": "happy",
+     "eyes": "dot",
+     "jarIn": 0,
+     "legL": [
+      0.3,
+      -0.5
+     ],
+     "legR": [
+      -0.12,
+      0.36
+     ],
+     "w": 147
+    },
+    {
+     "w": 160,
+     "armR": [
+      1.35,
+      0.35
+     ]
+    },
+    {
+     "w": 166,
+     "mouth": "disgust",
+     "brows": "doubt",
+     "armR": [
+      0.35,
+      -0.5
+     ]
+    },
+    {
+     "w": 177,
+     "mouth": "smile",
+     "brows": "confident",
+     "armR": [
+      2.5,
+      0.35
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "kind": "stat",
+     "color": "y",
+     "at": 152,
+     "until": 160,
+     "num": {
+      "to": 5500,
+      "sep": 1
+     },
+     "label": "years · residue only",
+     "x": 540,
+     "y": 250
+    }
+   ]
+  },
+  {
+   "img": "/videos/honey-myth/env/e2.png",
+   "w": 181,
+   "cam": "punch",
+   "light": -1,
+   "char": {
+    "x": 0.2
+   },
+   "rim": "#FFD27A",
+   "poses": [
+    {
+     "lean": -8,
+     "headTilt": 7,
+     "turn": -0.45,
+     "armL": [
+      2.5,
+      0.35
+     ],
+     "armR": [
+      0.35,
+      -0.5
+     ],
+     "mouth": "talk",
+     "brows": "confident",
+     "eyes": "dot",
+     "jarIn": 0,
+     "legL": [
+      0.3,
+      -0.5
+     ],
+     "legR": [
+      -0.12,
+      0.36
+     ],
+     "w": 181
+    },
+    {
+     "w": 191,
+     "mouth": "teeth",
+     "brows": "angry",
+     "eyes": "wide",
+     "armL": [
+      2.75,
+      0.5
+     ]
+    }
+   ],
+   "cards": [
+    {
+     "kind": "item",
+     "color": "b",
+     "at": 185,
+     "until": 187,
+     "text": "LOW WATER",
+     "x": 540,
+     "y": 250
+    },
+    {
+     "kind": "item",
+     "color": "g",
+     "at": 187,
+     "until": 189,
+     "text": "HIGH ACIDITY",
+     "x": 540,
+     "y": 250
+    },
+    {
+     "kind": "item",
+     "color": "y",
+     "at": 189,
+     "until": 191,
+     "text": "PEROXIDE",
+     "x": 540,
+     "y": 250
+    }
+   ]
+  },
+  {
+   "img": "/videos/honey-myth/env/e8.png",
+   "w": 201,
+   "cam": "in",
+   "light": -1,
+   "char": {
+    "x": 0.22
+   },
+   "rim": "#FFD08A",
+   "poses": [
+    {
+     "lean": -8,
+     "headTilt": 5,
+     "turn": -0.45,
+     "armL": [
+      0.3,
+      2.65
+     ],
+     "armR": [
+      0.35,
+      -0.5
+     ],
+     "mouth": "serious",
+     "brows": "doubt",
+     "eyes": "dot",
+     "jarIn": 0,
+     "legL": [
+      0.3,
+      -0.5
+     ],
+     "legR": [
+      -0.12,
+      0.36
+     ],
+     "w": 201
+    },
+    {
+     "w": 212,
+     "jarIn": 1,
+     "mouth": "teeth",
+     "brows": "doubt",
+     "eyes": "wide",
+     "headTilt": -7,
+     "armL": [
+      1.55,
+      1.25
+     ]
+    }
+   ],
+   "cards": []
+  },
+  {
+   "img": "/videos/honey-myth/env/e1.png",
+   "w": 217,
+   "cam": "out",
+   "light": 1,
+   "char": {
+    "x": -0.13
+   },
+   "rim": "#FFC861",
+   "poses": [
+    {
+     "lean": 8,
+     "headTilt": -7,
+     "turn": 0.45,
+     "armL": [
+      0.75,
+      -0.9
+     ],
+     "armR": [
+      1.55,
+      1.25
+     ],
+     "mouth": "smile",
+     "brows": "happy",
+     "eyes": "happy",
+     "jarIn": 1,
+     "legL": [
+      0.3,
+      -0.5
+     ],
+     "legR": [
+      -0.12,
+      0.36
+     ],
+     "w": 217
+    },
+    {
+     "w": 220,
+     "jarIn": 0,
+     "mouth": "talk",
+     "brows": "confident",
+     "eyes": "dot",
+     "armR": [
+      1.35,
+      0.35
+     ]
+    },
+    {
+     "w": 225,
+     "mouth": "teeth"
+    }
+   ],
+   "cards": []
+  }
+ ]
+}
