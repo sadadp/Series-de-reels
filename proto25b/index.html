@@ -21,7 +21,7 @@ const sprite=new THREE.Mesh(new THREE.PlaneGeometry(hh*ca,hh),new THREE.MeshBasi
 sprite.geometry.translate(0,hh/2,0);
 // sombra de contacto suave
 const sh=new THREE.Mesh(new THREE.CircleGeometry(.32,48),new THREE.MeshBasicMaterial({color:0,transparent:true,opacity:.28}));sh.scale.y=.22;
-const g=new THREE.Group();g.add(sh,sprite);g.position.set(-.18,-1.12,.35);sc.add(g);
+const g=new THREE.Group();g.add(sh,sprite);g.position.set(-.35,-1.15,.3);sc.add(g);
 window.renderAt=(t)=>{const e=t*t*(3-2*t);
  cam.position.set(.32-.5*e,.1+.06*e,3.1-.7*e);cam.lookAt(0,-.1,0);
  const k=Math.sin(t*Math.PI*4);sprite.scale.set(1-.015*k,1+.02*k,1);sprite.rotation.z=.03*Math.sin(t*Math.PI*2);
