@@ -64,7 +64,7 @@ const Overlay: React.FC<{scene: Scene; t: number}> = ({scene, t}) => {
           <Card t={t}>
             <div style={{...big, fontSize: p.numero >= 1e9 ? 104 : 150, color: C.acento, textShadow: `0 0 40px ${C.acento}88`, whiteSpace: 'nowrap'}}>
               {p.prefijo || ''}
-              {fmt(v)}
+              {p.decimales ? v.toFixed(p.decimales) : fmt(v)}
               {p.sufijo || ''}
             </div>
             {p.label && <div style={{fontFamily: FONT_TEXTO, fontWeight: 800, fontSize: 44, color: C.texto, marginTop: 14}}>{p.label}</div>}
