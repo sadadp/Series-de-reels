@@ -1,0 +1,7 @@
+/tmp_media/
+/output/
+__pycache__/
+*.pyc
+*.trf
+.env
+rclone.conf
