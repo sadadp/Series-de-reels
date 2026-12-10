@@ -40,7 +40,15 @@ const Kicker: React.FC<{text: string; t: number; color?: string}> = ({text, t, c
   );
 };
 
-const fmt = (n: number) => Math.round(n).toLocaleString('en-US');
+// Decimales: los que pida `decimales`; si no, los que tenga `numero` (2.6 -> 1, 3.96 -> 2). Nunca redondea de más.
+const decimalesDe = (n: number) => {
+  const m = String(n).match(/\.(\d+)/);
+  return m ? Math.min(4, m[1].length) : 0;
+};
+const fmt = (n: number, dec = 0) => n.toLocaleString('en-US', {minimumFractionDigits: dec, maximumFractionDigits: dec});
+// Ancho útil de la tarjeta: 940 - 2*54 de padding = 832 px; Anton ~0.54 em por carácter.
+const ANCHO_UTIL = 832;
+const tamanoQueCabe = (texto: string, max: number) => Math.min(max, Math.floor(ANCHO_UTIL / (Math.max(1, texto.length) * 0.54)));
 
 const Overlay: React.FC<{scene: Scene; t: number}> = ({scene, t}) => {
   const p = scene.props || {};
@@ -57,14 +65,17 @@ const Overlay: React.FC<{scene: Scene; t: number}> = ({scene, t}) => {
         </>
       );
     case 'dato': {
-      const v = interpolate(t, [0.1, 1.3], [0, p.numero || 0], {extrapolateRight: 'clamp', easing: (x) => 1 - Math.pow(1 - x, 3)});
+      const meta = p.numero || 0;
+      const dec = p.decimales ?? decimalesDe(meta);
+      const v = interpolate(t, [0.1, 1.3], [0, meta], {extrapolateRight: 'clamp', easing: (x) => 1 - Math.pow(1 - x, 3)});
+      const final = `${p.prefijo || ''}${fmt(meta, dec)}${p.sufijo || ''}`;
       return (
         <>
           {p.kicker && <Kicker text={p.kicker} t={t} />}
           <Card t={t}>
-            <div style={{...big, fontSize: p.numero >= 1e9 ? 104 : 150, color: C.acento, textShadow: `0 0 40px ${C.acento}88`, whiteSpace: 'nowrap'}}>
+            <div style={{...big, fontSize: tamanoQueCabe(final, 150), color: C.acento, textShadow: `0 0 40px ${C.acento}88`, whiteSpace: 'nowrap'}}>
               {p.prefijo || ''}
-              {p.decimales ? v.toFixed(p.decimales) : fmt(v)}
+              {fmt(t >= 1.3 ? meta : v, dec)}
               {p.sufijo || ''}
             </div>
             {p.label && <div style={{fontFamily: FONT_TEXTO, fontWeight: 800, fontSize: 44, color: C.texto, marginTop: 14}}>{p.label}</div>}
