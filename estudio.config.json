@@ -21,8 +21,15 @@
     120
   ],
   "publicacion": {
-    "modo": "manual",
-    "nota": "El usuario sube los videos a mano; el estudio solo los deja listos."
+    "modo": "automatico",
+    "redes": [
+      "youtube_shorts",
+      "instagram_reels",
+      "facebook_reels"
+    ],
+    "tiktok": "manual (artifact tiktok-listo)",
+    "drive": "api (GDRIVE_FOLDER_ID)",
+    "nota": "Push a main en entregas/** dispara .github/workflows/publicar.yml"
   },
   "entrega": {
     "videos_por_dia": 2,
