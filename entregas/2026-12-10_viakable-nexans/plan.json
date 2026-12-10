@@ -1,0 +1,135 @@
+{
+ "slug": "2026-12-10_viakable-nexans",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Adivina cuánto pagaron",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "kicker": "UNA EMPRESA DE CABLES",
+    "titulo": "$4,400 MILLONES",
+    "sub": "de dólares"
+   }
+  },
+  {
+   "at": "Ayer la francesa",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "9 DIC 2026",
+    "titulo": "Nexans compra Viakable",
+    "sub": "a Xignux, de Monterrey"
+   }
+  },
+  {
+   "at": "Pero aquí viene",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "LO QUE VENDE",
+    "numero": 65,
+    "sufijo": "%",
+    "label": "sale de Estados Unidos",
+    "pct": 65
+   }
+  },
+  {
+   "at": "Con esa compra",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "kicker": "NEXANS EN NORTEAMÉRICA",
+    "numero": 43,
+    "sufijo": "%",
+    "label": "de su negocio (antes 24%)"
+   }
+  },
+  {
+   "at": "Ahora el giro",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "GIRO",
+    "titulo": "Su negocio original",
+    "sub": "y lo sueltan",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Y con esa lana",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "SU NUEVA APUESTA",
+    "titulo": "De cables a comida",
+    "sub": "Qualtia y BYDSA"
+   }
+  },
+  {
+   "at": "Y ojo con la bolsa",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "LA BOLSA",
+    "titulo": "Cayeron las acciones",
+    "sub": "de Nexans tras el anuncio",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Dato bomba",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 12500,
+    "prefijo": "€",
+    "sufijo": " millones",
+    "label": "ventas combinadas Nexans + Viakable"
+   }
+  },
+  {
+   "at": "Y todavía no es",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "AÚN NO ES HECHO",
+    "titulo": "Cierre: 1er semestre 2027",
+    "sub": "si lo aprueban los reguladores"
+   }
+  },
+  {
+   "at": "Se espera que cierre",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "$4,400 mdd en efectivo",
+     "65% de sus ventas, en EE. UU.",
+     "Cierre esperado: 2027"
+    ]
+   }
+  },
+  {
+   "at": "Entonces aquí va",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ HARÍAS",
+    "a": "Vender",
+    "b": "Aferrarte"
+   }
+  },
+  {
+   "at": "Y ya sabes cuánto",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "titulo": "$4,400 MILLONES",
+    "sub": "¿valió la pena?"
+   }
+  }
+ ]
+}
