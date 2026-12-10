@@ -1,0 +1,50 @@
+name: Publicar entregas
+on:
+  push:
+    branches: [main]
+    paths: ['entregas/**']
+  workflow_dispatch:
+    inputs:
+      video: {description: 'Ruta del MP4 en entregas/ a publicar', required: true}
+concurrency: {group: publicar, cancel-in-progress: false}
+permissions: {contents: read}
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - name: Detectar MP4 nuevos
+        run: |
+          if [ -n "${{ inputs.video }}" ]; then echo "${{ inputs.video }}" > lista.txt
+          else
+            B="${{ github.event.before }}"
+            if [ -z "${B//0/}" ] || ! git cat-file -e "$B" 2>/dev/null; then B="${{ github.sha }}~1"; fi
+            git diff --name-only --diff-filter=A "$B" "${{ github.sha }}" -- 'entregas/**/*.mp4' > lista.txt
+          fi
+          echo "Videos a publicar:"; cat lista.txt
+      - name: Publicar (YouTube, Meta, Drive) y armar paquete TikTok
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
+          GDRIVE_REFRESH_TOKEN: ${{ secrets.GDRIVE_REFRESH_TOKEN }}
+          GDRIVE_CLIENT_ID: ${{ secrets.GDRIVE_CLIENT_ID }}
+          GDRIVE_CLIENT_SECRET: ${{ secrets.GDRIVE_CLIENT_SECRET }}
+        run: |
+          rc=0
+          while read -r f; do [ -n "$f" ] && { python3 scripts/publicar.py "$f" || rc=1; }; done < lista.txt
+          exit $rc
+      - name: Paquete TikTok (subida manual)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tiktok-listo
+          path: tiktok-listo/
+          if-no-files-found: ignore
