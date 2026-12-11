@@ -1,0 +1,148 @@
+{
+ "slug": "2026-12-11_deepseek-ipo",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Hace dos meses",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "kicker": "UNA IA CHINA",
+    "titulo": "$250 MIL MILLONES",
+    "sub": "¿el triple en dos meses?"
+   }
+  },
+  {
+   "at": "Ojo: según Reuters",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "REPORTA REUTERS",
+    "titulo": "DeepSeek va a bolsa",
+    "sub": "Shanghái · aún sin confirmar"
+   }
+  },
+  {
+   "at": "¿Y qué tan pendejo",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "OCTUBRE",
+    "numero": 90,
+    "prefijo": "$",
+    "sufijo": " mil mill.",
+    "label": "Valuación en su última ronda",
+    "pct": 36
+   }
+  },
+  {
+   "at": "En octubre levantó",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "numero": 15,
+    "prefijo": "$",
+    "sufijo": " mil mill.",
+    "label": "Lo que levantó en octubre (USD)"
+   }
+  },
+  {
+   "at": "De noventa a",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "EL SALTO",
+    "titulo": "Casi el triple",
+    "sub": "en solo dos meses",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Y todavía hay más",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "FECHA CLAVE",
+    "titulo": "6 de febrero",
+    "sub": "papeles en el mercado STAR"
+   }
+  },
+  {
+   "at": "Pero aquí viene el giro",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "GIRO",
+    "titulo": "Nadie ha visto sus números",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Tampoco cuántas",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Lo que no han dicho",
+    "items": [
+     "Cuánto gana",
+     "Cuántas acciones vende",
+     "Qué bancos van"
+    ]
+   }
+  },
+  {
+   "at": "Según Reuters, la empresa",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 250,
+    "prefijo": "$",
+    "sufijo": " mil mill.",
+    "label": "Valuación que busca, sin números públicos"
+   }
+  },
+  {
+   "at": "Acuérdate de esto",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "OJO",
+    "titulo": "Valuación ≠ dinero",
+    "sub": "es lo que alguien cree que vale"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "$90 mil mill. en octubre",
+     "$250 mil mill. en la mira",
+     "Papeles: 6 de febrero"
+    ]
+   }
+  },
+  {
+   "at": "Y ahora tú",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ HARÍAS",
+    "a": "Comprar ya",
+    "b": "Esperar números"
+   }
+  },
+  {
+   "at": "Porque hace dos meses",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "titulo": "$250 MIL MILLONES",
+    "sub": "¿el triple en dos meses?"
+   }
+  }
+ ]
+}
