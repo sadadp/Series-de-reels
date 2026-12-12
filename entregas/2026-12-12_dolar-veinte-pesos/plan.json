@@ -1,0 +1,170 @@
+{
+ "slug": "2026-12-12_dolar-veinte-pesos",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Tres. Dos. Uno.",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "kicker": "3 · 2 · 1",
+    "titulo": "EL DÓLAR PASÓ DE $20",
+    "sub": "¿y ahora?"
+   }
+  },
+  {
+   "at": "Pasó el diez",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "kicker": "10 DE DICIEMBRE",
+    "numero": 20.01,
+    "prefijo": "$",
+    "label": "Cierre del dólar en pesos"
+   }
+  },
+  {
+   "at": "Veinte pesos. Un",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Un numerito que te cambia todo",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Pero espérate",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "GIRO",
+    "titulo": "Al día siguiente…",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "El once de",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "11 DE DICIEMBRE",
+    "numero": 19.86,
+    "prefijo": "$",
+    "label": "El peso se levantó",
+    "pct": 99
+   }
+  },
+  {
+   "at": "¿Y por qué",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "LA CULPA",
+    "titulo": "La Reserva Federal",
+    "sub": "subió tasas 25 puntos base"
+   }
+  },
+  {
+   "at": "Cuando allá pagan",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "La lana se va de México",
+    "sub": "el peso, abandonado",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Ahora viene lo",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "LO QUE NADIE DICE",
+    "titulo": "Gana uno, pierde otro",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Si tu familia",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "kicker": "GANAS SI",
+    "titulo": "Te mandan remesas",
+    "sub": "valen más pesos"
+   }
+  },
+  {
+   "at": "Pero si compras",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "PIERDES SI",
+    "titulo": "Compras importado",
+    "sub": "celular, consola, tenis",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "O sea, el",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Mismo número, dos Navidades"
+   }
+  },
+  {
+   "at": "Y aquí va el dato",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 20,
+    "prefijo": "$",
+    "label": "No pasaba desde abril de 2025"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "10 dic: $20.01",
+     "11 dic: $19.86",
+     "Fed subió 25 pb"
+    ]
+   }
+  },
+  {
+   "at": "Y ahora el dilema",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ ELIGES",
+    "a": "Dólar caro",
+    "b": "Dólar barato"
+   }
+  },
+  {
+   "at": "Porque no puedes",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "ADMÍTELO",
+    "titulo": "No hay de las dos",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Piénsalo. Porque",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "titulo": "EL DÓLAR PASÓ DE $20",
+    "sub": "3 · 2 · 1"
+   }
+  }
+ ]
+}
