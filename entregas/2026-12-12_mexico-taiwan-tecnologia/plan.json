@@ -1,0 +1,177 @@
+{
+ "slug": "2026-12-12_mexico-taiwan-tecnologia",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Adivina quién le",
+   "type": "hook",
+   "obj": "pilares",
+   "props": {
+    "kicker": "¿QUIÉN LE VENDE MÁS A EU?",
+    "titulo": "¿MÁS QUE TAIWÁN?",
+    "sub": "adivina quién"
+   }
+  },
+  {
+   "at": "No fue China",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "No fue China. No fue Corea.",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "En octubre de este",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "OCTUBRE 2026",
+    "numero": 31610,
+    "prefijo": "$",
+    "sufijo": " mdd",
+    "label": "Tecnología avanzada de México a EU"
+   }
+  },
+  {
+   "at": "Taiwán, la potencia",
+   "type": "dato",
+   "obj": "pilares",
+   "props": {
+    "kicker": "TAIWÁN",
+    "numero": 29306,
+    "prefijo": "$",
+    "sufijo": " mdd",
+    "label": "Lo que mandó Taiwán"
+   }
+  },
+  {
+   "at": "Y es récord",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "RÉCORD",
+    "titulo": "Desde 1990",
+    "sub": "nunca había pasado"
+   }
+  },
+  {
+   "at": "Pero espérate",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "GIRO",
+    "titulo": "Aquí viene lo chingón",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "En octubre del año",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "VS OCTUBRE 2025",
+    "numero": 110,
+    "prefijo": "+",
+    "sufijo": "%",
+    "label": "Más del doble en un año",
+    "pct": 100
+   }
+  },
+  {
+   "at": "Y no fue casualidad",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "kicker": "JUNIO–OCTUBRE",
+    "numero": 132904,
+    "prefijo": "$",
+    "sufijo": " mdd",
+    "label": "México suma · Taiwán $114,332"
+   }
+  },
+  {
+   "at": "Ahora, ojo",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "OJO",
+    "titulo": "Aquí se pasan de verga",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Esto no quiere",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "EL MATIZ",
+    "titulo": "Taiwán sigue fabricando chips",
+    "sub": "lo nuestro es ensamblar"
+   }
+  },
+  {
+   "at": "O sea, somos",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "SOMOS EL",
+    "titulo": "Taller de EU",
+    "sub": "y al taller le llueve chamba"
+   }
+  },
+  {
+   "at": "Y aquí va el dato",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "titulo": "El vecino de abajo",
+    "sub": "nosotros, no un gigante asiático"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "$31,610 mdd en octubre",
+     "Récord desde 1990",
+     "+110% vs 2025"
+    ]
+   }
+  },
+  {
+   "at": "Y ahora el dilema",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ DICES",
+    "a": "Presumir",
+    "b": "Preocuparse"
+   }
+  },
+  {
+   "at": "Porque si todo",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "EL RIESGO",
+    "titulo": "Un solo cliente",
+    "sub": "si se enoja, el pedo es gordo",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Porque adivina",
+   "type": "hook",
+   "obj": "pilares",
+   "props": {
+    "titulo": "¿MÁS QUE TAIWÁN?",
+    "sub": "adivina quién"
+   }
+  }
+ ]
+}
