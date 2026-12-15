@@ -1,0 +1,135 @@
+{
+ "slug": "2026-12-15_stellantis-mexico",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "En enero dos",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "STELLANTIS",
+    "titulo": "DOS FÁBRICAS MEXICANAS",
+    "sub": "se apagan en enero"
+   }
+  },
+  {
+   "at": "Te explico rápido",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "LUNES 14 DE DICIEMBRE",
+    "titulo": "Stellantis frena 9 plantas",
+    "sub": "en Norteamérica"
+   }
+  },
+  {
+   "at": "Porque tiene tantos",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "kicker": "EL MOTIVO",
+    "titulo": "Coches sin vender",
+    "sub": "reducir inventarios y costos",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Y aquí viene",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "GIRO",
+    "titulo": "2 son mexicanas",
+    "sub": "Saltillo y Toluca",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "En Saltillo, donde",
+   "type": "dato",
+   "obj": "pilares",
+   "props": {
+    "kicker": "SALTILLO",
+    "numero": 1,
+    "sufijo": " semana",
+    "label": "Paro desde el 4 de enero"
+   }
+  },
+  {
+   "at": "Pero Toluca es",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "TOLUCA",
+    "titulo": "Jeep Recon y Cherokee",
+    "sub": "fábrica quieta"
+   }
+  },
+  {
+   "at": "Del cuatro de",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "TOLUCA",
+    "numero": 6,
+    "sufijo": " semanas",
+    "label": "Del 4 de enero al 8 de febrero",
+    "pct": 60
+   }
+  },
+  {
+   "at": "Y ojo, no",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "NO ES SOLO MÉXICO",
+    "titulo": "Michigan · Ohio · Canadá",
+    "sub": "paros hasta finales de marzo"
+   }
+  },
+  {
+   "at": "Pero aquí está",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 9,
+    "sufijo": " plantas",
+    "label": "Paradas porque sobran coches, no porque falten"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "9 plantas paradas",
+     "Saltillo: 1 semana",
+     "Toluca: 6 semanas · 4 de enero"
+    ]
+   }
+  },
+  {
+   "at": "Y ahora el",
+   "type": "dilema",
+   "obj": "corte",
+   "props": {
+    "kicker": "TÚ QUÉ HARÍAS",
+    "a": "Parar fábricas",
+    "b": "Seguir produciendo"
+   }
+  },
+  {
+   "at": "Porque en enero",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "4 DE ENERO",
+    "titulo": "SE APAGAN",
+    "sub": "dos fábricas mexicanas"
+   }
+  }
+ ]
+}
