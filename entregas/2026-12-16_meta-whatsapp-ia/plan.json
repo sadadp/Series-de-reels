@@ -1,0 +1,148 @@
+{
+ "slug": "2026-12-16_meta-whatsapp-ia",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "¿Por qué chingados Meta",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "META × WHATSAPP",
+    "titulo": "¿QUIÉN MANDA AQUÍ?",
+    "sub": "la IA rival, bloqueada"
+   }
+  },
+  {
+   "at": "Te cuento rápido",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "kicker": "9 DE DICIEMBRE",
+    "numero": 9,
+    "label": "Reino Unido abre investigación a Meta"
+   }
+  },
+  {
+   "at": "La sospecha es",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "LA SOSPECHA",
+    "titulo": "Cerrarle la puerta a IA rivales",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Y aquí viene el giro",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "14 DE DICIEMBRE",
+    "titulo": "Orden provisional",
+    "sub": "cinco días después"
+   }
+  },
+  {
+   "at": "Meta tiene que dejar",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "LA ORDEN",
+    "titulo": "Mismas reglas de antes",
+    "sub": "que las IA rivales sigan en WhatsApp"
+   }
+  },
+  {
+   "at": "Cinco días, wey",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "RÁPIDO",
+    "numero": 5,
+    "sufijo": " días",
+    "label": "de investigación a orden"
+   }
+  },
+  {
+   "at": "¿Por qué tanta prisa",
+   "type": "titulo",
+   "obj": "dona",
+   "props": {
+    "kicker": "LA PRISA",
+    "titulo": "Amenaza inminente",
+    "sub": "según la CMA, Meta iba a sacarlos"
+   }
+  },
+  {
+   "at": "Y la autoridad sospecha",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "SOSPECHA",
+    "titulo": "La IA de Meta, al frente",
+    "sub": "las demás, escondidas"
+   }
+  },
+  {
+   "at": "Meta responde",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "META RESPONDE",
+    "titulo": "“No es un canal clave”",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Y ojo, no es solo",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "EUROPA",
+    "titulo": "La Comisión Europea también investiga"
+   }
+  },
+  {
+   "at": "Aquí está el dato",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "titulo": "No dice que sea culpable",
+    "sub": "solo: no toques nada"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "linea",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "9 dic · investigación",
+     "14 dic · orden provisional",
+     "Europa también investiga"
+    ]
+   }
+  },
+  {
+   "at": "Y ahora el dilema",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ HARÍAS",
+    "a": "Su casa, su regla",
+    "b": "Que se abra"
+   }
+  },
+  {
+   "at": "Porque la pregunta",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "¿QUIÉN DECIDE?",
+    "sub": "tu WhatsApp, su regla"
+   }
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+1
+00:00:00,000 --> 00:00:01,253
+¿Por qué chingados Meta
+
+2
+00:00:01,253 --> 00:00:02,284
+no quiere otra inteligencia
+
+3
+00:00:02,284 --> 00:00:03,680
+artificial en tu WhatsApp?
+
+4
+00:00:03,680 --> 00:00:05,027
+Te cuento rápido. El
+
+5
+00:00:05,027 --> 00:00:05,827
+nueve de diciembre, la
+
+6
+00:00:05,827 --> 00:00:07,040
+autoridad de competencia del
+
+7
+00:00:07,040 --> 00:00:08,400
+Reino Unido, la CMA,
+
+8
+00:00:08,400 --> 00:00:09,691
+abrió una investigación contra
+
+9
+00:00:09,691 --> 00:00:11,099
+Meta. La sospecha es
+
+10
+00:00:11,099 --> 00:00:12,454
+bien cabrona: que Meta
+
+11
+00:00:12,454 --> 00:00:13,280
+le está cerrando la
+
+12
+00:00:13,280 --> 00:00:14,387
+puerta a las inteligencias
+
+13
+00:00:14,387 --> 00:00:16,000
+artificiales rivales dentro de
+
+14
+00:00:16,000 --> 00:00:17,254
+WhatsApp. Y aquí viene
+
+15
+00:00:17,254 --> 00:00:18,647
+el giro. Cinco días
+
+16
+00:00:18,647 --> 00:00:19,771
+después, el catorce de
+
+17
+00:00:19,771 --> 00:00:21,280
+diciembre, la CMA ya
+
+18
+00:00:21,280 --> 00:00:22,560
+no esperó. Soltó una
+
+19
+00:00:22,560 --> 00:00:24,307
+orden provisional: Meta tiene
+
+20
+00:00:24,307 --> 00:00:25,117
+que dejar que esas
+
+21
+00:00:25,117 --> 00:00:27,174
+inteligencias artificiales sigan funcionando
+
+22
+00:00:27,174 --> 00:00:28,315
+en WhatsApp, con las
+
+23
+00:00:28,315 --> 00:00:29,454
+mismas reglas que tenían
+
+24
+00:00:29,454 --> 00:00:30,887
+antes de la investigación.
+
+25
+00:00:30,887 --> 00:00:32,374
+Cinco días, wey. Eso
+
+26
+00:00:32,374 --> 00:00:33,427
+es rapidísimo para un
+
+27
+00:00:33,427 --> 00:00:34,760
+regulador. ¿Por qué tanta
+
+28
+00:00:34,760 --> 00:00:36,267
+prisa? Porque, según la
+
+29
+00:00:36,267 --> 00:00:37,400
+CMA, Meta estaba a
+
+30
+00:00:37,400 --> 00:00:38,087
+punto de sacar a
+
+31
+00:00:38,087 --> 00:00:39,560
+los rivales. Una amenaza
+
+32
+00:00:39,560 --> 00:00:40,987
+inminente, dicen. Y la
+
+33
+00:00:40,987 --> 00:00:42,440
+autoridad sospecha que mientras
+
+34
+00:00:42,440 --> 00:00:43,854
+tanto la inteligencia artificial
+
+35
+00:00:43,854 --> 00:00:44,787
+de la propia Meta
+
+36
+00:00:44,787 --> 00:00:45,880
+está ahí, a la
+
+37
+00:00:45,880 --> 00:00:47,067
+vista, en primer lugar
+
+38
+00:00:47,067 --> 00:00:48,527
+y bien accesible. Los
+
+39
+00:00:48,527 --> 00:00:50,600
+demás, escondidos. Qué pinche
+
+40
+00:00:50,600 --> 00:00:52,675
+coincidencia. Meta responde que
+
+41
+00:00:52,675 --> 00:00:53,240
+nada de eso es
+
+42
+00:00:53,240 --> 00:00:54,167
+cierto, que la puerta
+
+43
+00:00:54,167 --> 00:00:55,027
+que usan los rivales
+
+44
+00:00:55,027 --> 00:00:55,718
+no es un canal
+
+45
+00:00:55,718 --> 00:00:57,407
+importante para chatbots. O
+
+46
+00:00:57,407 --> 00:00:58,907
+sea, niega todo. Y
+
+47
+00:00:58,907 --> 00:00:59,760
+ojo, no es solo
+
+48
+00:00:59,760 --> 00:01:01,204
+Reino Unido. La Comisión
+
+49
+00:01:01,204 --> 00:01:02,307
+Europea también abrió una
+
+50
+00:01:02,307 --> 00:01:03,647
+investigación por lo mismo.
+
+51
+00:01:03,647 --> 00:01:05,867
+Dos reguladores, mismo WhatsApp.
+
+52
+00:01:05,867 --> 00:01:06,715
+Aquí está el dato
+
+53
+00:01:06,715 --> 00:01:08,400
+bomba, pinche dato: la
+
+54
+00:01:08,400 --> 00:01:09,131
+orden no dice que
+
+55
+00:01:09,131 --> 00:01:10,619
+Meta sea culpable. Solo
+
+56
+00:01:10,619 --> 00:01:11,435
+dice que no toque
+
+57
+00:01:11,435 --> 00:01:13,107
+nada mientras investigan. O
+
+58
+00:01:13,107 --> 00:01:14,107
+sea, el castigo es
+
+59
+00:01:14,107 --> 00:01:15,115
+no poder hacerte el
+
+60
+00:01:15,115 --> 00:01:17,777
+vivo. Guárdate esto. Investigación,
+
+61
+00:01:17,777 --> 00:01:19,267
+nueve de diciembre. Orden
+
+62
+00:01:19,267 --> 00:01:21,187
+provisional, catorce de diciembre.
+
+63
+00:01:21,187 --> 00:01:22,587
+Misma regla que antes.
+
+64
+00:01:22,587 --> 00:01:24,307
+Europa también investiga. Y
+
+65
+00:01:24,307 --> 00:01:25,200
+ahora el dilema, no
+
+66
+00:01:25,200 --> 00:01:26,854
+te hagas pendejo. WhatsApp
+
+67
+00:01:26,854 --> 00:01:27,774
+es de Meta, ¿puede
+
+68
+00:01:27,774 --> 00:01:29,414
+decidir qué inteligencia artificial
+
+69
+00:01:29,414 --> 00:01:30,347
+entra a su casa,
+
+70
+00:01:30,347 --> 00:01:31,047
+o una app que
+
+71
+00:01:31,047 --> 00:01:32,367
+usa muchísima gente tiene
+
+72
+00:01:32,367 --> 00:01:32,953
+que abrirse a la
+
+73
+00:01:32,953 --> 00:01:34,827
+competencia? Las dos opciones
+
+74
+00:01:34,827 --> 00:01:36,074
+joden a alguien. Porque
+
+75
+00:01:36,074 --> 00:01:36,820
+la pregunta ya no
+
+76
+00:01:36,820 --> 00:01:38,159
+es qué inteligencia artificial
+
+77
+00:01:38,159 --> 00:01:39,077
+vive en tu WhatsApp,
+
+78
+00:01:39,077 --> 00:01:40,887
+cabrón, sino quién decide.
