@@ -1,0 +1,132 @@
+{
+ "slug": "2026-12-16_nvidia-china",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Es legal venderlo",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "NVIDIA × CHINA",
+    "titulo": "LEGAL… Y LO FRENÓ",
+    "sub": "¿por qué?"
+   }
+  },
+  {
+   "at": "Te explico rápido",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "15 DE DICIEMBRE",
+    "titulo": "Frenó los envíos",
+    "sub": "según Reuters"
+   }
+  },
+  {
+   "at": "Los modelos se llaman",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Chips frenados",
+    "items": [
+     "L20",
+     "RTX Pro 5000",
+     "RTX Pro 6000D"
+    ]
+   }
+  },
+  {
+   "at": "Y lo pinche raro",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "LO RARO",
+    "titulo": "EE. UU. sí los permite",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Entonces, ¿por qué",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "EL GIRO",
+    "titulo": "Nadie sabe por qué",
+    "sub": "ni cuánto va a durar",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Y Nvidia no ha soltado",
+   "type": "titulo",
+   "obj": "dona",
+   "props": {
+    "kicker": "COMUNICADO OFICIAL",
+    "titulo": "Cero",
+    "pct": 0
+   }
+  },
+  {
+   "at": "Pero hay pistas",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TAMBIÉN CANCELÓ",
+    "numero": 1,
+    "label": "envío de diciembre del RTX Pro 5500"
+   }
+  },
+  {
+   "at": "Los reportes lo ligan",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "CONTEXTO",
+    "titulo": "Presión de Washington",
+    "sub": "no confirmado"
+   }
+  },
+  {
+   "at": "Aquí está el dato",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "titulo": "Chips con permiso legal",
+    "sub": "y aun así se autofrenó"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "15 dic · Reuters",
+     "3 chips frenados",
+     "Legales en EE. UU."
+    ]
+   }
+  },
+  {
+   "at": "Y ahora el dilema",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ HARÍAS",
+    "a": "Cerrar la llave",
+    "b": "Dejarla abierta"
+   }
+  },
+  {
+   "at": "Porque si algo legal",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "LEGAL… Y LO FRENÓ",
+    "sub": "¿quién manda?"
+   }
+  }
+ ]
+}

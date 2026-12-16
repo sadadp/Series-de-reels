@@ -1,0 +1,287 @@
+1
+00:00:00,000 --> 00:00:01,340
+Es legal venderlo. Y
+
+2
+00:00:01,340 --> 00:00:02,693
+aun así Nvidia dejó
+
+3
+00:00:02,693 --> 00:00:04,493
+de venderlo, cabrón. Te
+
+4
+00:00:04,493 --> 00:00:06,320
+explico rápido. Este quince
+
+5
+00:00:06,320 --> 00:00:08,350
+de diciembre, según Reuters,
+
+6
+00:00:08,350 --> 00:00:09,533
+Nvidia frenó en silencio
+
+7
+00:00:09,533 --> 00:00:10,506
+los envíos a China
+
+8
+00:00:10,506 --> 00:00:11,373
+de varios chips de
+
+9
+00:00:11,373 --> 00:00:13,760
+inteligencia artificial. Los modelos
+
+10
+00:00:13,760 --> 00:00:15,873
+se llaman L20, RTX
+
+11
+00:00:15,873 --> 00:00:17,186
+Pro cinco mil y
+
+12
+00:00:17,186 --> 00:00:18,533
+RTX Pro seis mil
+
+13
+00:00:18,533 --> 00:00:19,973
+D. Y lo pinche
+
+14
+00:00:19,973 --> 00:00:21,070
+raro es que Estados
+
+15
+00:00:21,070 --> 00:00:22,933
+Unidos sí deja venderlos.
+
+16
+00:00:22,933 --> 00:00:24,893
+Tienen permiso, wey. Entonces,
+
+17
+00:00:24,893 --> 00:00:26,293
+¿por qué chingados paró?
+
+18
+00:00:26,293 --> 00:00:28,433
+Aquí viene el giro:
+
+19
+00:00:28,433 --> 00:00:30,373
+nadie lo sabe. Las
+
+20
+00:00:30,373 --> 00:00:31,593
+fuentes de Reuters no
+
+21
+00:00:31,593 --> 00:00:32,733
+dieron razón ni dijeron
+
+22
+00:00:32,733 --> 00:00:33,506
+cuánto va a durar
+
+23
+00:00:33,506 --> 00:00:34,920
+la pausa. Y Nvidia
+
+24
+00:00:34,920 --> 00:00:35,746
+no ha soltado ni
+
+25
+00:00:35,746 --> 00:00:38,080
+un comunicado. Cero. Silencio
+
+26
+00:00:38,080 --> 00:00:39,933
+total. Pero hay pistas.
+
+27
+00:00:39,933 --> 00:00:41,510
+Otro reporte dice que
+
+28
+00:00:41,510 --> 00:00:42,873
+además canceló los pequeños
+
+29
+00:00:42,873 --> 00:00:43,981
+envíos de diciembre de
+
+30
+00:00:43,981 --> 00:00:45,913
+otro modelo, el RTX
+
+31
+00:00:45,913 --> 00:00:47,493
+Pro cinco mil quinientos.
+
+32
+00:00:47,493 --> 00:00:48,520
+O sea, no es
+
+33
+00:00:48,520 --> 00:00:49,840
+un descuido, es una
+
+34
+00:00:49,840 --> 00:00:51,280
+decisión. Y ojo con
+
+35
+00:00:51,280 --> 00:00:53,066
+el contexto. Los reportes
+
+36
+00:00:53,066 --> 00:00:53,637
+lo ligan a la
+
+37
+00:00:53,637 --> 00:00:54,833
+presión de Estados Unidos
+
+38
+00:00:54,833 --> 00:00:55,845
+por vigilar a dónde
+
+39
+00:00:55,845 --> 00:00:57,381
+llegan estos chips. La
+
+40
+00:00:57,381 --> 00:00:58,353
+lectura es que Nvidia
+
+41
+00:00:58,353 --> 00:00:59,673
+prefiere frenar antes de
+
+42
+00:00:59,673 --> 00:01:00,261
+que alguien se lo
+
+43
+00:01:00,261 --> 00:01:02,373
+prohíba. Pero ojo, eso
+
+44
+00:01:02,373 --> 00:01:04,417
+no está confirmado. Aquí
+
+45
+00:01:04,417 --> 00:01:05,713
+está el dato bomba,
+
+46
+00:01:05,713 --> 00:01:07,693
+pinche dato: son chips
+
+47
+00:01:07,693 --> 00:01:08,920
+que ya tenían bendición
+
+48
+00:01:08,920 --> 00:01:10,131
+legal. No es que
+
+49
+00:01:10,131 --> 00:01:12,067
+Washington los prohibiera. Es
+
+50
+00:01:12,067 --> 00:01:13,027
+que la empresa más
+
+51
+00:01:13,027 --> 00:01:14,158
+valiosa de la inteligencia
+
+52
+00:01:14,158 --> 00:01:16,720
+artificial se autocensuró. Guárdate
+
+53
+00:01:16,720 --> 00:01:19,200
+esto. Quince de diciembre.
+
+54
+00:01:19,200 --> 00:01:21,177
+Tres chips frenados, uno
+
+55
+00:01:21,177 --> 00:01:23,360
+cancelado. Legales en Estados
+
+56
+00:01:23,360 --> 00:01:25,960
+Unidos. Nvidia sin comentarios.
+
+57
+00:01:25,960 --> 00:01:27,373
+Y ahora el dilema,
+
+58
+00:01:27,373 --> 00:01:28,780
+no te hagas pendejo.
+
+59
+00:01:28,780 --> 00:01:30,333
+¿Estados Unidos debe cerrarle
+
+60
+00:01:30,333 --> 00:01:30,960
+la llave de los
+
+61
+00:01:30,960 --> 00:01:31,848
+chips a China para
+
+62
+00:01:31,848 --> 00:01:33,880
+frenar su inteligencia artificial,
+
+63
+00:01:33,880 --> 00:01:34,653
+o eso solo la
+
+64
+00:01:34,653 --> 00:01:35,620
+empuja a fabricar los
+
+65
+00:01:35,620 --> 00:01:37,460
+suyos más rápido? Las
+
+66
+00:01:37,460 --> 00:01:38,573
+dos opciones tienen su
+
+67
+00:01:38,573 --> 00:01:40,293
+madre. Porque si algo
+
+68
+00:01:40,293 --> 00:01:41,166
+legal se frena sin
+
+69
+00:01:41,166 --> 00:01:43,300
+explicación, cabrón, entonces lo
+
+70
+00:01:43,300 --> 00:01:44,187
+que importa ya no
+
+71
+00:01:44,187 --> 00:01:44,773
+es lo que dice
+
+72
+00:01:44,773 --> 00:01:45,400
+la ley.
