@@ -1,0 +1,160 @@
+{
+ "slug": "2026-12-22_mexico-economist",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Yo juraba que",
+   "type": "hook",
+   "obj": "linea",
+   "props": {
+    "kicker": "LA TABLA DE 2026",
+    "titulo": "¿MÉXICO BIEN?",
+    "sub": "ojo al número"
+   }
+  },
+  {
+   "at": "The Economist, una",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "THE ECONOMIST",
+    "titulo": "38 economías",
+    "sub": "casi todas ricas"
+   }
+  },
+  {
+   "at": "¿Y en qué",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "MÉXICO",
+    "numero": 14,
+    "prefijo": "#",
+    "label": "de 38 en 2026"
+   }
+  },
+  {
+   "at": "¿Cómo chingados se",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Cinco medidas",
+    "items": [
+     "PIB",
+     "Bolsa",
+     "Inflación subyacente",
+     "Desempleo",
+     "Cuentas públicas"
+    ]
+   }
+  },
+  {
+   "at": "El primer lugar",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "LUGAR 1",
+    "titulo": "Eslovenia"
+   }
+  },
+  {
+   "at": "Segundo, Corea del",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "LUGAR 2",
+    "titulo": "Corea del Sur"
+   }
+  },
+  {
+   "at": "Y Alemania y",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "CASI HASTA ABAJO",
+    "titulo": "Alemania y Francia",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Ahora el giro",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "GIRO",
+    "titulo": "¿Qué lo empujó?",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "El dato bomba",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "titulo": "Servidores de IA",
+    "sub": "ensamblados en México"
+   }
+  },
+  {
+   "at": "O sea, cada",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Hecho aquí",
+    "sub": "para centros de datos"
+   }
+  },
+  {
+   "at": "Pero no te",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "LA LETRA CHICA",
+    "titulo": "No mide tu sueldo",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Un país puede",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "titulo": "Ranking bonito",
+    "sub": "quincena apretada"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Lugar 14 de 38",
+     "5 indicadores",
+     "Motor: servidores"
+    ]
+   }
+  },
+  {
+   "at": "Y ahora el",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ HARÍAS",
+    "a": "Sí lo siento",
+    "b": "Puro número"
+   }
+  },
+  {
+   "at": "Contéstalo con la",
+   "type": "hook",
+   "obj": "linea",
+   "props": {
+    "titulo": "¿MÉXICO BIEN?",
+    "sub": "¿tú qué dices?"
+   }
+  }
+ ]
+}

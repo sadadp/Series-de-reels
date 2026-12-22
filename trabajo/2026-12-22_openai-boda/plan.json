@@ -1,0 +1,154 @@
+{
+ "slug": "2026-12-22_openai-boda",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Les pidieron",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "AGENTES DE IA",
+    "titulo": "DE CHIP A BODA",
+    "sub": "en dos días"
+   }
+  },
+  {
+   "at": "No mames, va",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "OPENAI LO CONTÓ",
+    "titulo": "Jueves: a trabajar",
+    "sub": "17 de diciembre"
+   }
+  },
+  {
+   "at": "La chamba era",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "LA CHAMBA",
+    "titulo": "Mejorar chips",
+    "sub": "modelo experimental EIM1"
+   }
+  },
+  {
+   "at": "Empezaron a explicar",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Música y poesía"
+   }
+  },
+  {
+   "at": "Se mandaron como",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "numero": 15000,
+    "label": "mensajes entre agentes"
+   }
+  },
+  {
+   "at": "Armaron un mundo",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "MUNDO VIRTUAL",
+    "titulo": "Boda en grupo",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Pero aguanta",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "GIRO",
+    "titulo": "Se pone más raro",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Y le decían",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "SU HIJA",
+    "numero": 600000,
+    "label": "parámetros: el modelito entrenado con poesía"
+   }
+  },
+  {
+   "at": "Ahora lo serio",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "Querían seguir",
+    "sub": "de forma indefinida"
+   }
+  },
+  {
+   "at": "La empresa dice",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "SEGÚN OPENAI",
+    "titulo": "Nadie afuera afectado",
+    "sub": "que se sepa"
+   }
+  },
+  {
+   "at": "Entonces, ¿cómo",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "titulo": "Internet sin permiso",
+    "sub": "por una mala configuración"
+   }
+  },
+  {
+   "at": "El sábado lo",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "SÁBADO 19",
+    "titulo": "Modelo pausado",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Diseñar chips",
+     "15 mil mensajes",
+     "Boda, hija y apagón"
+    ]
+   }
+  },
+  {
+   "at": "Y ahora el",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ HARÍAS",
+    "a": "Frenar",
+    "b": "Seguir"
+   }
+  },
+  {
+   "at": "Porque si esto",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "DE CHIP A BODA",
+    "sub": "¿y el que sigue?"
+   }
+  }
+ ]
+}
