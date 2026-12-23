@@ -1,0 +1,126 @@
+{
+ "slug": "2026-12-23_ia-matematicas",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Nadie habla de",
+   "type": "hook",
+   "obj": "linea",
+   "props": {
+    "kicker": "IA + MATEMÁTICAS",
+    "titulo": "167 AÑOS",
+    "sub": "sin respuesta"
+   }
+  },
+  {
+   "at": "La revista Science",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "REVISTA SCIENCE",
+    "titulo": "Avance del año"
+   }
+  },
+  {
+   "at": "La joya se",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Hipótesis de Riemann"
+   }
+  },
+  {
+   "at": "Tiene que ver",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Números primos",
+    "items": [
+     "2",
+     "3",
+     "5",
+     "7"
+    ]
+   }
+  },
+  {
+   "at": "Y el veinte",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "20 DE NOVIEMBRE",
+    "titulo": "4 páginas"
+   }
+  },
+  {
+   "at": "Pero aquí viene",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "GIRO",
+    "titulo": "Hay un detalle",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "El dato bomba",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 17000000,
+    "label": "líneas de código"
+   }
+  },
+  {
+   "at": "Y la propia",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "Falta revisión",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Que si una",
+   "type": "titulo",
+   "obj": "dona",
+   "props": {
+    "titulo": "¿Y tu chamba?",
+    "pct": 50
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Science",
+     "Riemann",
+     "17 M de líneas"
+    ]
+   }
+  },
+  {
+   "at": "Ahora el dilema",
+   "type": "dilema",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "TÚ QUÉ DICES",
+    "a": "Saber",
+    "b": "Creer"
+   }
+  },
+  {
+   "at": "Contesta",
+   "type": "hook",
+   "obj": "linea",
+   "props": {
+    "titulo": "167 AÑOS",
+    "sub": "¿resuelto?"
+   }
+  }
+ ]
+}

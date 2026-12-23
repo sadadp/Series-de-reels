@@ -1,0 +1,134 @@
+{
+ "slug": "2026-12-23_robo-chips",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Un tráiler huye",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "PERSECUCIÓN",
+    "titulo": "$200 MILLONES",
+    "sub": "en la caja"
+   }
+  },
+  {
+   "at": "Y no son",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Chips de Nvidia",
+    "sub": "el motor de la IA"
+   }
+  },
+  {
+   "at": "Esto pasó en",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "CALIFORNIA",
+    "titulo": "9 de diciembre"
+   }
+  },
+  {
+   "at": "El tráiler lo",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Reportado robado",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Y aguanta",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "GIRO",
+    "titulo": "Había otro",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Dos pinches cajas",
+   "type": "dato",
+   "obj": "pilares",
+   "props": {
+    "numero": 2,
+    "label": "tráileres robados recuperados"
+   }
+  },
+  {
+   "at": "Por qué chingados",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "titulo": "¿Por qué robarlos?"
+   }
+  },
+  {
+   "at": "El dato bomba",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 100000,
+    "prefijo": "+$",
+    "label": "USD puede costar un solo chip"
+   }
+  },
+  {
+   "at": "Y no es",
+   "type": "dato",
+   "obj": "flujo",
+   "props": {
+    "kicker": "AGOSTO",
+    "numero": 11,
+    "prefijo": "$",
+    "sufijo": " M",
+    "label": "otro cargamento desaparecido"
+   }
+  },
+  {
+   "at": "Antes los asaltos",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "El nuevo botín",
+    "sub": "va por carretera"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "$200 millones",
+     "2 tráileres",
+     "2 detenidos"
+    ]
+   }
+  },
+  {
+   "at": "Y ahora el",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ DICES",
+    "a": "Empresa",
+    "b": "Policía"
+   }
+  },
+  {
+   "at": "Piénsalo bien",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "$200 MILLONES",
+    "sub": "sobre ruedas"
+   }
+  }
+ ]
+}
