@@ -1,0 +1,156 @@
+{
+ "slug": "2026-12-24_tmec-sin-trato",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Quién chingados",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "FIN DE AÑO",
+    "titulo": "SIN ACUERDO",
+    "sub": "¿quién paga?"
+   }
+  },
+  {
+   "at": "Se acaba",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "Se acaba 2026",
+    "sub": "México y EE.UU."
+   }
+  },
+  {
+   "at": "Este miércoles",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "SHEINBAUM",
+    "titulo": "“Vamos a esperar”",
+    "sub": "23 de diciembre"
+   }
+  },
+  {
+   "at": "Y qué es un",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "¿Arancel?",
+    "sub": "un peaje en la frontera"
+   }
+  },
+  {
+   "at": "cincuenta por ciento",
+   "type": "dato",
+   "obj": "pilares",
+   "props": {
+    "numero": 50,
+    "sufijo": "%",
+    "label": "acero, aluminio y cobre"
+   }
+  },
+  {
+   "at": "Y a los autos",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "numero": 25,
+    "sufijo": "%",
+    "label": "arancel a los autos"
+   }
+  },
+  {
+   "at": "Pero aguanta",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "GIRO",
+    "titulo": "El T-MEC vive",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Lo que pasó",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "numero": 16,
+    "label": "años que EE.UU. no quiso renovar"
+   }
+  },
+  {
+   "at": "México quiere",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "numero": 0,
+    "sufijo": "%",
+    "label": "la meta de México en autos y acero",
+    "pct": 2
+   }
+  },
+  {
+   "at": "Lleva meses",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Miami: sin firma",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "El dato bomba",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 870,
+    "prefijo": "+$",
+    "label": "mil millones USD en mercancías, 2025"
+   }
+  },
+  {
+   "at": "cada semana",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Fábricas y empleos",
+    "sub": "en ambos lados"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Acero 50%",
+     "Autos 25%",
+     "T-MEC vigente",
+     "Sin acuerdo aún"
+    ]
+   }
+  },
+  {
+   "at": "Y ahora el",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ DICES",
+    "a": "Ceder",
+    "b": "Aguantar"
+   }
+  },
+  {
+   "at": "Piénsalo bien",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "SIN ACUERDO",
+    "sub": "¿quién paga?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "slug": "2026-12-24_inflacion-jitomate",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Un avión",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "kicker": "ANTES DE NOCHEBUENA",
+    "titulo": "+58%",
+    "sub": "y no es el avión"
+   }
+  },
+  {
+   "at": "El INEGI",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "INEGI",
+    "titulo": "1a quincena",
+    "sub": "diciembre 2026"
+   }
+  },
+  {
+   "at": "La inflación en",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "numero": 4.68,
+    "sufijo": "%",
+    "label": "inflación anual en México"
+   }
+  },
+  {
+   "at": "En noviembre",
+   "type": "dato",
+   "obj": "flujo",
+   "props": {
+    "numero": 3.88,
+    "sufijo": "%",
+    "label": "cerró noviembre"
+   }
+  },
+  {
+   "at": "Y ahora agárrate",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "El jitomate",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "El jitomate subió",
+   "type": "dato",
+   "obj": "pilares",
+   "props": {
+    "numero": 58.2,
+    "prefijo": "+",
+    "sufijo": "%",
+    "label": "jitomate en 15 días"
+   }
+  },
+  {
+   "at": "La calabaza",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "También subió",
+    "items": [
+     "Calabaza +24%",
+     "Nopales +23%"
+    ]
+   }
+  },
+  {
+   "at": "¿Y el avión",
+   "type": "dato",
+   "obj": "flujo",
+   "props": {
+    "numero": 24.49,
+    "prefijo": "+",
+    "sufijo": "%",
+    "label": "transporte aéreo"
+   }
+  },
+  {
+   "at": "Te chingan",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "titulo": "Cocina y vuelo",
+    "sub": "doble golpe",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Pero aguanta",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "GIRO",
+    "titulo": "Hay otra cifra"
+   }
+  },
+  {
+   "at": "la inflación que",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "numero": 3.77,
+    "sufijo": "%",
+    "label": "inflación subyacente anual",
+    "pct": 38
+   }
+  },
+  {
+   "at": "El dato bomba",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 4,
+    "sufijo": "%",
+    "label": "límite de Banxico, ya rebasado"
+   }
+  },
+  {
+   "at": "Y eso pesa",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Tu crédito",
+    "sub": "las tasas en la mira"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Inflación 4.68%",
+     "Jitomate +58%",
+     "Avión +24%"
+    ]
+   }
+  },
+  {
+   "at": "Y ahora el",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ HACES",
+    "a": "Misma receta",
+    "b": "Otro menú"
+   }
+  },
+  {
+   "at": "Piénsalo",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "titulo": "+58%",
+    "sub": "y no es el avión"
+   }
+  }
+ ]
+}
