@@ -1,0 +1,193 @@
+{
+ "slug": "2026-12-25_retencion-ahorro-2027",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "A partir de enero",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "kicker": "ENERO 2027",
+    "titulo": "TE QUITAN MENOS",
+    "sub": "¿neta ganas?"
+   }
+  },
+  {
+   "at": "Va la neta",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Tu lana invertida",
+    "sub": "banco · casa de bolsa · Cetesdirecto"
+   }
+  },
+  {
+   "at": "Se llama retención",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "Retención de ISR",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "En dos mil veintiséis",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "kicker": "2026",
+    "numero": 0.9,
+    "sufijo": "%",
+    "label": "Retención anual"
+   }
+  },
+  {
+   "at": "Para dos mil veintisiete",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "kicker": "2027",
+    "numero": 0.68,
+    "sufijo": "%",
+    "label": "Retención anual"
+   }
+  },
+  {
+   "at": "Ya quedó aprobada",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Ley de Ingresos 2027",
+    "sub": "ya aprobada"
+   }
+  },
+  {
+   "at": "Pero aguas",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "EL TRUCO",
+    "titulo": "Ojo aquí",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Se cobra sobre",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "titulo": "Sobre tu capital",
+    "sub": "no sobre tu ganancia"
+   }
+  },
+  {
+   "at": "Con cien mil",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "numero": 900,
+    "prefijo": "$",
+    "label": "Retención 2026 con $100,000"
+   }
+  },
+  {
+   "at": "Ahora van a",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "numero": 680,
+    "prefijo": "$",
+    "label": "Retención 2027 con $100,000"
+   }
+  },
+  {
+   "at": "Doscientos veinte pesos",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "DIFERENCIA",
+    "numero": 220,
+    "prefijo": "$",
+    "label": "al año",
+    "pct": 24
+   }
+  },
+  {
+   "at": "Y todavía falta",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Es un adelanto",
+    "sub": "no tu impuesto final"
+   }
+  },
+  {
+   "at": "La cuenta de",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "Declaración anual"
+   }
+  },
+  {
+   "at": "Si te quitaron de más",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "titulo": "¿Saldo a favor?",
+    "sub": "si te retuvieron de más"
+   }
+  },
+  {
+   "at": "Y si te quitaron",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "O te toca pagar",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "O sea que",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Menos retención",
+    "sub": "no es, por sí sola, menos impuesto"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "0.90% → 0.68%",
+     "Sobre tu capital",
+     "Se ajusta en la anual"
+    ]
+   }
+  },
+  {
+   "at": "Ahora dime",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ PREFIERES",
+    "a": "Cada mes",
+    "b": "De un jalón"
+   }
+  },
+  {
+   "at": "Porque de una",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "titulo": "TE QUITAN MENOS",
+    "sub": "¿neta ganas?"
+   }
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "slug": "2026-12-25_artemis-record",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Cuatrocientos seis mil",
+   "type": "hook",
+   "obj": "linea",
+   "props": {
+    "kicker": "RÉCORD HUMANO",
+    "titulo": "406,000 KM",
+    "sub": "de tu casa"
+   }
+  },
+  {
+   "at": "Pasó este año",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "kicker": "6 DE ABRIL 2026",
+    "numero": 4,
+    "label": "astronautas rodearon la Luna"
+   }
+  },
+  {
+   "at": "Y ahí cabrón",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "Récord roto",
+    "sub": "56 años después",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "El récord anterior",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "1970",
+    "titulo": "Apolo 13",
+    "sub": "el récord anterior"
+   }
+  },
+  {
+   "at": "Unos cuatrocientos mil",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "numero": 400000,
+    "sufijo": " km",
+    "label": "aprox. en 1970"
+   }
+  },
+  {
+   "at": "Desde entonces",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Medio siglo",
+    "sub": "sin moverlo"
+   }
+  },
+  {
+   "at": "Y la nueva",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 252756,
+    "sufijo": " mi",
+    "label": "máxima distancia a la Tierra"
+   }
+  },
+  {
+   "at": "Haz la cuenta",
+   "type": "dato",
+   "obj": "flujo",
+   "props": {
+    "numero": 6600,
+    "prefijo": "+",
+    "sufijo": " km",
+    "label": "que el récord anterior"
+   }
+  },
+  {
+   "at": "No mames eso",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Más que cruzar México"
+   }
+  },
+  {
+   "at": "Los que iban",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "La tripulación",
+    "items": [
+     "Wiseman",
+     "Glover",
+     "Koch",
+     "Hansen"
+    ]
+   }
+  },
+  {
+   "at": "Tres gringos",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Cápsula Orión",
+    "sub": "4 a bordo"
+   }
+  },
+  {
+   "at": "Y ojo que",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "No aterrizaron",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Le dieron la",
+   "type": "titulo",
+   "obj": "dona",
+   "props": {
+    "titulo": "Vuelta a la Luna",
+    "pct": 100
+   }
+  },
+  {
+   "at": "Fue un vuelo",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Vuelo de prueba",
+    "sub": "con gente adentro"
+   }
+  },
+  {
+   "at": "Por eso hay",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "titulo": "¿Un dineral?",
+    "sub": "por dar una vuelta"
+   }
+  },
+  {
+   "at": "Y hay quien",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "O el primer paso",
+    "sub": "para volver a pisarla"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Artemis II",
+     "Abril 2026",
+     "252,756 millas"
+    ]
+   }
+  },
+  {
+   "at": "Ahora dime",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ HARÍAS",
+    "a": "La Luna",
+    "b": "La Tierra"
+   }
+  },
+  {
+   "at": "Piénsalo porque",
+   "type": "hook",
+   "obj": "linea",
+   "props": {
+    "titulo": "406,000 KM",
+    "sub": "de tu casa"
+   }
+  }
+ ]
+}
