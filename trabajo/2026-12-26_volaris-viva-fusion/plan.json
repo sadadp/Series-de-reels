@@ -1,0 +1,180 @@
+{
+ "slug": "2026-12-26_volaris-viva-fusion",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Quieren ser una",
+   "type": "hook",
+   "obj": "linea",
+   "props": {
+    "kicker": "VOLARIS + VIVA",
+    "titulo": "UNA SOLA",
+    "sub": "¿y el boleto?"
+   }
+  },
+  {
+   "at": "Volaris y Viva",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "SE JUNTAN",
+    "titulo": "Volaris + Viva",
+    "sub": "las dos de bajo costo"
+   }
+  },
+  {
+   "at": "Y la Comisión",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "DICIEMBRE 2026",
+    "titulo": "Aprobada",
+    "sub": "con condiciones"
+   }
+  },
+  {
+   "at": "Juntas mueven",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 75,
+    "sufijo": "%",
+    "label": "de pasajeros nacionales, aprox.",
+    "pct": 75
+   }
+  },
+  {
+   "at": "Cuando una sola",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "El riesgo",
+    "sub": "menos competencia",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Primero al menos",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "CONDICIÓN 1",
+    "numero": 50,
+    "sufijo": "%",
+    "label": "de boletos a precio de costo",
+    "pct": 50
+   }
+  },
+  {
+   "at": "Segundo el precio",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "kicker": "CONDICIÓN 2",
+    "titulo": "El más barato",
+    "sub": "precio promedio por asiento del continente"
+   }
+  },
+  {
+   "at": "Tercero la maleta",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "CONDICIÓN 3",
+    "titulo": "Equipaje",
+    "sub": "no sube más que la inflación"
+   }
+  },
+  {
+   "at": "Cuarto no pueden",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "CONDICIÓN 4",
+    "titulo": "Cero rutas menos"
+   }
+  },
+  {
+   "at": "Tienen que abrir",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "numero": 45,
+    "prefijo": "+",
+    "label": "rutas nuevas en máximo 5 años"
+   }
+  },
+  {
+   "at": "sumar un millón",
+   "type": "dato",
+   "obj": "flujo",
+   "props": {
+    "numero": 1400000,
+    "prefijo": "+",
+    "label": "asientos nuevos cada año"
+   }
+  },
+  {
+   "at": "Y si se",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "SI NO CUMPLEN",
+    "titulo": "Sanciones",
+    "sub": "o separarlas otra vez",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Pero aguas porque",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Aún no cierra",
+    "sub": "previsto: inicios de 2027"
+   }
+  },
+  {
+   "at": "El pedo es",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "¿Quién vigila?",
+    "sub": "hasta 10 años"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "50% de boletos al costo",
+     "Ninguna ruta menos",
+     "45 rutas nuevas"
+    ]
+   }
+  },
+  {
+   "at": "Ahora dime",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ CREES",
+    "a": "Barato",
+    "b": "Más caro"
+   }
+  },
+  {
+   "at": "Porque acuérdate",
+   "type": "hook",
+   "obj": "linea",
+   "props": {
+    "titulo": "UNA SOLA",
+    "sub": "¿y el boleto?"
+   }
+  }
+ ]
+}

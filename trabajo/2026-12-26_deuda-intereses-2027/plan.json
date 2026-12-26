@@ -1,0 +1,159 @@
+{
+ "slug": "2026-12-26_deuda-intereses-2027",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Te están cobrando",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "kicker": "DEUDA PÚBLICA",
+    "titulo": "NO LA FIRMASTE",
+    "sub": "pero sí la pagas"
+   }
+  },
+  {
+   "at": "El gobierno de",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Sale de tus impuestos"
+   }
+  },
+  {
+   "at": "Para dos mil",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "PROYECCIÓN 2027",
+    "numero": 55,
+    "sufijo": "%",
+    "label": "del PIB en deuda",
+    "pct": 55
+   }
+  },
+  {
+   "at": "Y viene subiendo",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "Sigue subiendo"
+   }
+  },
+  {
+   "at": "Pero lo cabrón",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "Lo caro es deberlo",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Nomás en intereses",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 1600000000000,
+    "prefijo": "$",
+    "label": "costo de la deuda en 2027"
+   }
+  },
+  {
+   "at": "Es el cuatro",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "numero": 4,
+    "sufijo": "%",
+    "label": "del PIB",
+    "pct": 4
+   }
+  },
+  {
+   "at": "esos intereses pesan",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "COMPARA",
+    "titulo": "Más que salud",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Y también más",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Y que educación"
+   }
+  },
+  {
+   "at": "pagas más por",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Pagas el pasado"
+   }
+  },
+  {
+   "at": "Es como pagar",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Como tu tarjeta",
+    "sub": "interés y más interés"
+   }
+  },
+  {
+   "at": "Y ojo tampoco",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "No es el fin del mundo"
+   }
+  },
+  {
+   "at": "cada peso que",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "No llega a tu calle",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Deuda 2027: 55% del PIB",
+     "Costo: 4% del PIB",
+     "Más que salud y educación"
+    ]
+   }
+  },
+  {
+   "at": "Ahora dime",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ HARÍAS",
+    "a": "Impuestos",
+    "b": "Recortes"
+   }
+  },
+  {
+   "at": "porque te están",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "titulo": "NO LA FIRMASTE",
+    "sub": "pero sí la pagas"
+   }
+  }
+ ]
+}
