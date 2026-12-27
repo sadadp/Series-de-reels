@@ -1,0 +1,160 @@
+{
+ "slug": "2026-12-27_resico-cinco-millones",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Yo también creí",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "kicker": "RESICO 2027",
+    "titulo": "¿GANAR MÁS TE FRIEGA?",
+    "sub": "ya no tan rápido"
+   }
+  },
+  {
+   "at": "Va la neta",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "PERSONAS FÍSICAS",
+    "titulo": "RESICO",
+    "sub": "negocio, rentas o por tu cuenta"
+   }
+  },
+  {
+   "at": "Pagas poquito",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "LO QUE PAGAS",
+    "numero": 2.5,
+    "sufijo": "%",
+    "label": "tasa máxima sobre lo cobrado",
+    "pct": 3
+   }
+  },
+  {
+   "at": "El pedo era",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "ANTES",
+    "titulo": "Tope: 3.5 M",
+    "sub": "al año",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Y muchos le",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Frenar el negocio",
+    "sub": "para no pasarse"
+   }
+  },
+  {
+   "at": "Pues agárrate",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "DESDE",
+    "titulo": "1 ENE 2027",
+    "sub": "sube el tope"
+   }
+  },
+  {
+   "at": "el techo sube",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 5,
+    "prefijo": "$",
+    "sufijo": " M",
+    "label": "de pesos al año, nuevo tope"
+   }
+  },
+  {
+   "at": "Pero aguas",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "La trampa",
+    "sub": "cuenta el año anterior",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "lo que cuenta es",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "numero": 2026,
+    "label": "lo que cobres decide tu 2027"
+   }
+  },
+  {
+   "at": "Así que antes",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "ANTES DEL 31",
+    "titulo": "Haz tu cuenta",
+    "sub": "todo lo que cobraste"
+   }
+  },
+  {
+   "at": "Y ojo pagar",
+   "type": "titulo",
+   "obj": "dona",
+   "props": {
+    "kicker": "OJO",
+    "titulo": "No siempre conviene",
+    "sub": "si tienes muchos gastos"
+   }
+  },
+  {
+   "at": "Ahí es donde",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Tu contador",
+    "sub": "pídele la comparación"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Tope nuevo: 5 millones",
+     "Cuenta lo de 2026",
+     "Compara antes de cambiar"
+    ]
+   }
+  },
+  {
+   "at": "Ahora dime",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ CREES",
+    "a": "Justo",
+    "b": "Injusto"
+   }
+  },
+  {
+   "at": "Porque yo también",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "titulo": "¿GANAR MÁS TE FRIEGA?",
+    "sub": "haz tu cuenta"
+   }
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "slug": "2026-12-27_devoluciones-fraude-ia",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Si vas a devolver",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "DEVOLUCIONES",
+    "titulo": "NO HAGAS ESTO",
+    "sub": "con tu regalo"
+   }
+  },
+  {
+   "at": "Se acabó la",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "DESPUÉS DE NAVIDAD",
+    "titulo": "A devolver",
+    "sub": "temporada alta"
+   }
+  },
+  {
+   "at": "En Estados Unidos",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 18.6,
+    "sufijo": "%",
+    "label": "de ventas navideñas de regreso (EE. UU., estimado)",
+    "pct": 19
+   }
+  },
+  {
+   "at": "Casi una de",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "titulo": "Casi 1 de 5",
+    "sub": "regresa a la tienda"
+   }
+  },
+  {
+   "at": "El año pasado",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "VA SUBIENDO",
+    "titulo": "16.8 → 18.6%",
+    "sub": "un año"
+   }
+  },
+  {
+   "at": "El setenta y",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "numero": 78,
+    "sufijo": "%",
+    "label": "de tiendas espera más fraude",
+    "pct": 78
+   }
+  },
+  {
+   "at": "Unos usan la",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "TRAMPA 1",
+    "titulo": "Usar y devolver",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Otros ya se",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "kicker": "TRAMPA 2",
+    "titulo": "Fotos falsas",
+    "sub": "hechas con IA",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Hay tiendas que",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Ya las cachan",
+    "sub": "algunas tiendas"
+   }
+  },
+  {
+   "at": "Suena a jugada",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "Es fraude",
+    "sub": "cuenta bloqueada o algo peor",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Y el que no",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "titulo": "Pagas tú",
+    "sub": "más filtros para todos"
+   }
+  },
+  {
+   "at": "Porque las tiendas",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Más lento",
+    "sub": "pruebas y revisiones"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Checa la fecha límite",
+     "Ticket y empaque",
+     "Foto real al entregar"
+    ]
+   }
+  },
+  {
+   "at": "Ahora dime",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ CREES",
+    "a": "El cliente",
+    "b": "La tienda"
+   }
+  },
+  {
+   "at": "Piénsalo bien",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "NO HAGAS ESTO",
+    "sub": "con tu regalo"
+   }
+  }
+ ]
+}
