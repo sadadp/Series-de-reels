@@ -1,0 +1,170 @@
+{
+ "slug": "2026-12-28_tiktok-multa-ue",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Te tienen atrapado",
+   "type": "hook",
+   "obj": "flujo",
+   "props": {
+    "kicker": "TIKTOK",
+    "titulo": "¿QUIÉN CONTROLA A QUIÉN?",
+    "sub": "Europa ya respondió"
+   }
+  },
+  {
+   "at": "La Comisión Europea",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "UNIÓN EUROPEA",
+    "titulo": "Multa a TikTok",
+    "sub": "17 de diciembre de 2026"
+   }
+  },
+  {
+   "at": "una multa de",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 1910,
+    "prefijo": "€",
+    "sufijo": " M",
+    "label": "millones de euros de multa"
+   }
+  },
+  {
+   "at": "Es la multa",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "Récord",
+    "sub": "en su ley de servicios digitales"
+   }
+  },
+  {
+   "at": "fue por cómo",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "El diseño",
+    "sub": "no un video en especial",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "El scroll que",
+   "type": "lista",
+   "obj": "flujo",
+   "props": {
+    "titulo": "El gancho",
+    "items": [
+     "Scroll infinito",
+     "Autoplay",
+     "Recomendaciones a tu medida"
+    ]
+   }
+  },
+  {
+   "at": "Según Europa",
+   "type": "titulo",
+   "obj": "dona",
+   "props": {
+    "kicker": "SEGÚN EUROPA",
+    "titulo": "Salud en riesgo",
+    "sub": "sobre todo de menores"
+   }
+  },
+  {
+   "at": "la app funciona",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "kicker": "ASÍ LA DESCRIBIÓ",
+    "titulo": "Tragamonedas",
+    "sub": "abierta a toda hora"
+   }
+  },
+  {
+   "at": "Y aquí viene",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "No solo dinero",
+    "sub": "piden cambiar la app"
+   }
+  },
+  {
+   "at": "quitar el scroll",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Sin scroll infinito",
+    "sub": "y con pausas reales"
+   }
+  },
+  {
+   "at": "TikTok tiene hasta",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "PLAZO",
+    "titulo": "Mayo 2027",
+    "sub": "para presentar su plan"
+   }
+  },
+  {
+   "at": "Y ya dijo",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Va a tribunales",
+    "sub": "TikTok no está de acuerdo"
+   }
+  },
+  {
+   "at": "Ojo esto es",
+   "type": "titulo",
+   "obj": "dona",
+   "props": {
+    "kicker": "OJO",
+    "titulo": "Solo en Europa",
+    "sub": "por ahora",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Pon límite de tiempo",
+     "Apaga notificaciones",
+     "Cel fuera del cuarto"
+    ]
+   }
+  },
+  {
+   "at": "Ahora dime",
+   "type": "dilema",
+   "obj": "flujo",
+   "props": {
+    "kicker": "TÚ QUÉ CREES",
+    "a": "Que lo prohíban",
+    "b": "Cada quien se controla"
+   }
+  },
+  {
+   "at": "porque así es",
+   "type": "hook",
+   "obj": "flujo",
+   "props": {
+    "titulo": "¿QUIÉN CONTROLA A QUIÉN?",
+    "sub": "piénsalo"
+   }
+  }
+ ]
+}

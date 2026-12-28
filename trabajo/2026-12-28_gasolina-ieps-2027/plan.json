@@ -1,0 +1,171 @@
+{
+ "slug": "2026-12-28_gasolina-ieps-2027",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "¿Por qué chingados",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "kicker": "GASOLINA 2027",
+    "titulo": "¿SUBE Y NO SUBE?",
+    "sub": "mira el truco"
+   }
+  },
+  {
+   "at": "Va la neta",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "IEPS",
+    "titulo": "Impuesto por litro",
+    "sub": "ya publicado para 2027"
+   }
+  },
+  {
+   "at": "Y suben",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "DESDE",
+    "titulo": "1 ENE 2027",
+    "sub": "suben las cuotas",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "la Magna paga",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "numero": 26,
+    "prefijo": "+",
+    "sufijo": " ¢",
+    "label": "más de cuota por litro de Magna"
+   }
+  },
+  {
+   "at": "La Premium sube",
+   "type": "lista",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Cuánto sube la cuota",
+    "items": [
+     "Magna: +26 centavos",
+     "Premium: +22 centavos",
+     "Diésel: +28 centavos"
+    ]
+   }
+  },
+  {
+   "at": "Entonces vas",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "¿Viene el golpe?",
+    "sub": "no tan rápido"
+   }
+  },
+  {
+   "at": "para que la Magna",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 24,
+    "prefijo": "$",
+    "label": "tope acordado por litro de Magna",
+    "pct": 99
+   }
+  },
+  {
+   "at": "y lo estiraron",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "Hasta 2027",
+    "sub": "acuerdo extendido"
+   }
+  },
+  {
+   "at": "¿Cómo le hacen",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "EL TRUCO",
+    "titulo": "Estímulo fiscal",
+    "sub": "cambia cada semana"
+   }
+  },
+  {
+   "at": "Te ponen el",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "Cobran y perdonan",
+    "sub": "una parte del impuesto"
+   }
+  },
+  {
+   "at": "El pedo es",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "kicker": "OJO",
+    "titulo": "Es voluntario",
+    "sub": "y tiene vencimiento",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Además el tope",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Premium: sin ese tope",
+    "sub": "revisa tu ticket"
+   }
+  },
+  {
+   "at": "Y lo que el",
+   "type": "titulo",
+   "obj": "dona",
+   "props": {
+    "titulo": "¿Quién paga?",
+    "sub": "dinero que no se recauda"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Cuota nueva: 1 de enero",
+     "Magna: tope de 24 pesos",
+     "Vigila cuando venza"
+    ]
+   }
+  },
+  {
+   "at": "Ahora dime",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ CREES",
+    "a": "Gasolina topada",
+    "b": "Hospitales y calles"
+   }
+  },
+  {
+   "at": "Porque de ahí",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "titulo": "¿SUBE Y NO SUBE?",
+    "sub": "ya sabes por qué"
+   }
+  }
+ ]
+}
