@@ -1,0 +1,158 @@
+{
+ "slug": "2026-12-29_jornada-46-horas",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Te dijeron que",
+   "type": "hook",
+   "obj": "linea",
+   "props": {
+    "kicker": "TRABAJO 2027",
+    "titulo": "¿QUÉ CAMBIA EN ENERO?",
+    "sub": "y qué no"
+   }
+  },
+  {
+   "at": "Lo que sí",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Jornada máxima",
+    "sub": "desde el 1 de enero de 2027",
+    "kicker": "CONFIRMADO"
+   }
+  },
+  {
+   "at": "de cuarenta y",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 46,
+    "prefijo": "",
+    "sufijo": " h",
+    "label": "máximo a la semana"
+   }
+  },
+  {
+   "at": "Y ojo porque",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "titulo": "Mismo sueldo",
+    "sub": "y mismas prestaciones"
+   }
+  },
+  {
+   "at": "Y no se",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "40 horas",
+    "sub": "en 2030",
+    "kicker": "EL CALENDARIO"
+   }
+  },
+  {
+   "at": "Pero aquí viene",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "No es parejo",
+    "sub": "el registro electrónico",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Las empresas con",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Mayo 2027",
+    "sub": "251 trabajadores o más",
+    "kicker": "GRANDES"
+   }
+  },
+  {
+   "at": "Las medianas",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "2029",
+    "sub": "51 a 250 trabajadores",
+    "kicker": "MEDIANAS"
+   }
+  },
+  {
+   "at": "Las de once",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "2030",
+    "sub": "11 a 50 trabajadores",
+    "kicker": "PEQUEÑAS"
+   }
+  },
+  {
+   "at": "Y los negocios",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Exentos",
+    "sub": "de 1 a 10 personas",
+    "kicker": "MICRO",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Porque exentos del",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "La ley sigue",
+    "sub": "límite de horas y pago de extras"
+   }
+  },
+  {
+   "at": "Nomás que sin",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Sin registro",
+    "sub": "guarda tus pruebas"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Anota entrada y salida",
+     "Guarda mensajes",
+     "Revisa tu recibo"
+    ]
+   }
+  },
+  {
+   "at": "Ahora dime",
+   "type": "dilema",
+   "obj": "dona",
+   "props": {
+    "kicker": "TÚ QUÉ CREES",
+    "a": "Es un triunfo",
+    "b": "Es muy poco"
+   }
+  },
+  {
+   "at": "Piénsalo antes de",
+   "type": "hook",
+   "obj": "linea",
+   "props": {
+    "titulo": "¿QUÉ CAMBIA EN ENERO?",
+    "sub": "piénsalo"
+   }
+  }
+ ]
+}

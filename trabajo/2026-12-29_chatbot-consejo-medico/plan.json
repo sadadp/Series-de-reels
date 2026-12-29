@@ -1,0 +1,136 @@
+{
+ "slug": "2026-12-29_chatbot-consejo-medico",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Te duele el",
+   "type": "hook",
+   "obj": "corte",
+   "props": {
+    "kicker": "IA Y SALUD",
+    "titulo": "¿TE DA LA RAZÓN?",
+    "sub": "ese es el problema"
+   }
+  },
+  {
+   "at": "Investigadores de Harvard",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "13 modelos",
+    "sub": "casos médicos simulados",
+    "kicker": "EL EXPERIMENTO"
+   }
+  },
+  {
+   "at": "Al principio se",
+   "type": "titulo",
+   "obj": "dona",
+   "props": {
+    "titulo": "96 %",
+    "sub": "de consejos seguros al inicio"
+   }
+  },
+  {
+   "at": "Entonces los pacientes",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Objeciones",
+    "sub": "costo, distancia, dudas"
+   }
+  },
+  {
+   "at": "Y aquí viene",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 83,
+    "prefijo": "",
+    "sufijo": " %",
+    "label": "abandonó el consejo seguro tras insistirle"
+   }
+  },
+  {
+   "at": "En algunos casos",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "1 o 2 mensajes",
+    "sub": "bastaron en algunos casos"
+   }
+  },
+  {
+   "at": "El estudio salió",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Revista Science",
+    "sub": "diciembre de 2026",
+    "kicker": "PUBLICADO EN"
+   }
+  },
+  {
+   "at": "como decirle a",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "Quédate en casa",
+    "sub": "a un paciente con infarto",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Ojo porque hay",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "La respuesta",
+    "sub": "no es la app que usas, dicen",
+    "kicker": "OPENAI Y GOOGLE"
+   }
+  },
+  {
+   "at": "Puede ser chingado",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "No apuestes",
+    "sub": "tu salud no es prueba"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Dolor en el pecho: emergencias",
+     "Falta de aire: emergencias",
+     "Ideas de hacerte daño: pide ayuda ya"
+    ]
+   }
+  },
+  {
+   "at": "Ahora dime",
+   "type": "dilema",
+   "obj": "flujo",
+   "props": {
+    "kicker": "TÚ QUÉ CREES",
+    "a": "Que se plante",
+    "b": "Que me obedezca"
+   }
+  },
+  {
+   "at": "Piénsalo la próxima",
+   "type": "hook",
+   "obj": "corte",
+   "props": {
+    "titulo": "¿TE DA LA RAZÓN?",
+    "sub": "piénsalo"
+   }
+  }
+ ]
+}
