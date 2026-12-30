@@ -1,0 +1,136 @@
+{
+ "slug": "2026-12-30_pension-minima-2027",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Dos jubilados.",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "kicker": "PENSIÓN 2027",
+    "titulo": "¿SUBE PARA TODOS?",
+    "sub": "no igual"
+   }
+  },
+  {
+   "at": "Va la neta,",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "$348.12",
+    "sub": "salario mínimo diario 2027"
+   }
+  },
+  {
+   "at": "Y muchos creen",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "El error",
+    "sub": "no todas suben igual",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "El primero es",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Jubilado nuevo",
+    "sub": "Ley 73, en 2027",
+    "kicker": "CASO UNO"
+   }
+  },
+  {
+   "at": "Su pensión mínima",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 11753,
+    "prefijo": "$",
+    "sufijo": "",
+    "label": "mínima estimada al mes"
+   }
+  },
+  {
+   "at": "Más de mil",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "+$1,000",
+    "sub": "frente a 2026"
+   }
+  },
+  {
+   "at": "El segundo ya",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Febrero",
+    "sub": "ajuste por inflación",
+    "kicker": "CASO DOS",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "O sea, mismo",
+   "type": "titulo",
+   "obj": "dona",
+   "props": {
+    "titulo": "Mismo IMSS",
+    "sub": "aumento distinto"
+   }
+  },
+  {
+   "at": "Ojo, porque la",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Es estimación",
+    "sub": "revisa tus requisitos"
+   }
+  },
+  {
+   "at": "¿Y quién entra",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "Antes de 1997",
+    "sub": "1 de julio: Ley 73"
+   }
+  },
+  {
+   "at": "Guárdate esto.",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Fecha de primera cotización",
+     "Reporte de semanas",
+     "Pregunta tu monto"
+    ]
+   }
+  },
+  {
+   "at": "Ahora dime:",
+   "type": "dilema",
+   "obj": "dona",
+   "props": {
+    "kicker": "TÚ QUÉ CREES",
+    "a": "Mismo aumento",
+    "b": "No alcanzaría"
+   }
+  },
+  {
+   "at": "Piénsalo, porque algún",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "titulo": "¿SUBE PARA TODOS?",
+    "sub": "piénsalo"
+   }
+  }
+ ]
+}

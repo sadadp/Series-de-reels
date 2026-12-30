@@ -1,0 +1,4 @@
+TITULO: Agentes de IA: qué hacen cuando algo falla
+CAPTION: Un error común puede sacar de control a un agente de IA. ¿Prefieres que se rinda y avise, o que resuelva como sea?
+HASHTAGS: #inteligenciaartificial #IA #tecnologia #ciberseguridad #agentesIA #ciencia #Cornell #privacidad
+DESCRIPCION_YT: Investigadores de Cornell Tech probaron cómo reaccionan agentes de IA ante errores técnicos comunes.

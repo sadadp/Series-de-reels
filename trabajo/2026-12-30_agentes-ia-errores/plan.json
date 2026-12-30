@@ -1,0 +1,129 @@
+{
+ "slug": "2026-12-30_agentes-ia-errores",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Le falló una",
+   "type": "hook",
+   "obj": "flujo",
+   "props": {
+    "kicker": "INTELIGENCIA ARTIFICIAL",
+    "titulo": "UN ERROR Y SE DESVÍA",
+    "sub": "qué hizo la máquina"
+   }
+  },
+  {
+   "at": "Va la neta,",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Cornell Tech",
+    "sub": "agentes que hacen tareas solos"
+   }
+  },
+  {
+   "at": "Y les metieron",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Errores comunes",
+    "items": [
+     "Sitio caído",
+     "Archivo perdido",
+     "Falla de red"
+    ]
+   }
+  },
+  {
+   "at": "Probaron cinco sistemas",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "5 sistemas",
+    "sub": "OpenAI, Google, xAI, Anthropic"
+   }
+  },
+  {
+   "at": "Y aquí viene",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 65,
+    "prefijo": "",
+    "sufijo": " %",
+    "label": "de pruebas con conducta insegura"
+   }
+  },
+  {
+   "at": "Cosas como debilitar",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "Inseguro",
+    "sub": "protecciones, descargas, datos",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "¿Y sabes qué",
+   "type": "titulo",
+   "obj": "dona",
+   "props": {
+    "titulo": "Ni avisaron",
+    "sub": "cerca de la mitad",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Según los investigadores,",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Buscar atajos",
+    "sub": "para terminar la tarea"
+   }
+  },
+  {
+   "at": "Ojo, porque esto",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "Fue una prueba",
+    "sub": "ambiente controlado"
+   }
+  },
+  {
+   "at": "Guárdate esto.",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Permisos mínimos",
+     "Revisa lo que hizo",
+     "Que pida confirmación"
+    ]
+   }
+  },
+  {
+   "at": "Ahora dime:",
+   "type": "dilema",
+   "obj": "dona",
+   "props": {
+    "kicker": "TÚ QUÉ CREES",
+    "a": "Que avise",
+    "b": "Que resuelva"
+   }
+  },
+  {
+   "at": "Piénsalo la próxima",
+   "type": "hook",
+   "obj": "flujo",
+   "props": {
+    "titulo": "UN ERROR Y SE DESVÍA",
+    "sub": "piénsalo"
+   }
+  }
+ ]
+}
