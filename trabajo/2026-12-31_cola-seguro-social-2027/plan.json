@@ -1,0 +1,143 @@
+{
+ "slug": "2026-12-31_cola-seguro-social-2027",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Adivina cuánto del",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "kicker": "SEGURO SOCIAL",
+    "titulo": "¿CUÁNTO TE QUEDA?",
+    "sub": "ojo con el descuento"
+   }
+  },
+  {
+   "at": "En enero de",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "numero": 3.6,
+    "sufijo": "%",
+    "label": "aumento desde enero 2027"
+   }
+  },
+  {
+   "at": "Para el jubilado",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "titulo": "+$75",
+    "sub": "al mes, en promedio"
+   }
+  },
+  {
+   "at": "Ese porcentaje no",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "kicker": "DE DÓNDE SALE",
+    "titulo": "La inflación",
+    "sub": "índice CPI-W"
+   }
+  },
+  {
+   "at": "Y aquí viene",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "La mordida",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Normalmente se descuenta",
+   "type": "dato",
+   "obj": "monedas",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 68,
+    "prefijo": "$",
+    "sufijo": ".50",
+    "label": "lo que queda del aumento"
+   }
+  },
+  {
+   "at": "No mames, todavía",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Faltan gastos",
+    "sub": "súper, renta, luz"
+   }
+  },
+  {
+   "at": "Lo bueno: esta",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "3.2% vs 3.6%",
+    "sub": "prima contra cheque"
+   }
+  },
+  {
+   "at": "Ojo, porque cada",
+   "type": "titulo",
+   "obj": "dona",
+   "props": {
+    "titulo": "Cada pago cambia",
+    "color": "alerta",
+    "pct": 36
+   }
+  },
+  {
+   "at": "Si tus papás",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "¿Tu familia cobra?",
+    "sub": "avísales"
+   }
+  },
+  {
+   "at": "Guárdate esto.",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Aumento: 3.6%",
+     "Parte B: $209.40",
+     "Revisa tu aviso oficial"
+    ]
+   }
+  },
+  {
+   "at": "Porque gastar lana",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "Primero el aviso"
+   }
+  },
+  {
+   "at": "Ahora dime:",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ HARÍAS",
+    "a": "Subir más",
+    "b": "Cuidar el sistema"
+   }
+  },
+  {
+   "at": "Piénsalo, porque algún",
+   "type": "hook",
+   "obj": "monedas",
+   "props": {
+    "titulo": "¿CUÁNTO TE QUEDA?",
+    "sub": "ojo con el descuento"
+   }
+  }
+ ]
+}

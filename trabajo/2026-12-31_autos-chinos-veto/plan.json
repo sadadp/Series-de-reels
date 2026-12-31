@@ -1,0 +1,140 @@
+{
+ "slug": "2026-12-31_autos-chinos-veto",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "El país que",
+   "type": "hook",
+   "obj": "flujo",
+   "props": {
+    "kicker": "AUTOS CHINOS",
+    "titulo": "PUERTA CERRADA",
+    "sub": "¿libre mercado?"
+   }
+  },
+  {
+   "at": "El treinta de",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "30 de diciembre",
+    "sub": "se firmó la ley"
+   }
+  },
+  {
+   "at": "La prohibición llega,",
+   "type": "dato",
+   "obj": "linea",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 2042,
+    "label": "veto mínimo hasta este año"
+   }
+  },
+  {
+   "at": "No mames, un",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "15 años",
+    "sub": "como mínimo"
+   }
+  },
+  {
+   "at": "Y ojo, porque",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "Se puede alargar",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "El pretexto oficial",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "RAZÓN 1",
+    "titulo": "Tus datos",
+    "sub": "autos conectados"
+   }
+  },
+  {
+   "at": "Pero la otra",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "kicker": "RAZÓN 2",
+    "titulo": "La lana",
+    "sub": "competencia barata"
+   }
+  },
+  {
+   "at": "Y no solo",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "También el software",
+    "sub": "y componentes"
+   }
+  },
+  {
+   "at": "Y no apunta",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "4 países",
+    "sub": "China, Rusia, Irán, C. del Norte"
+   }
+  },
+  {
+   "at": "O sea, el",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "El cerebro del carro",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Guárdate esto.",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Firma: 30 dic 2026",
+     "Veto: mínimo a 2042",
+     "Se puede extender"
+    ]
+   }
+  },
+  {
+   "at": "Y ese veto",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "Viene pleito"
+   }
+  },
+  {
+   "at": "Ahora dime:",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ HARÍAS",
+    "a": "Auto barato",
+    "b": "Empleos"
+   }
+  },
+  {
+   "at": "Porque en el",
+   "type": "hook",
+   "obj": "flujo",
+   "props": {
+    "titulo": "PUERTA CERRADA",
+    "sub": "¿libre mercado?"
+   }
+  }
+ ]
+}
