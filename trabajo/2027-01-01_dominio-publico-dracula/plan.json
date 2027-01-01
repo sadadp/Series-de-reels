@@ -1,0 +1,130 @@
+{
+ "slug": "2027-01-01_dominio-publico-dracula",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Esto Hollywood no",
+   "type": "hook",
+   "obj": "corte",
+   "props": {
+    "kicker": "DRÁCULA",
+    "titulo": "SIN CANDADO",
+    "sub": "desde hoy"
+   }
+  },
+  {
+   "at": "No mames, va",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "Obras de 1931",
+    "sub": "dominio público en EE. UU."
+   }
+  },
+  {
+   "at": "Entre ellas las",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Drácula",
+    "sub": "y Frankenstein"
+   }
+  },
+  {
+   "at": "¿Qué significa dominio",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Copiar y adaptar",
+    "sub": "sin pedir permiso"
+   }
+  },
+  {
+   "at": "Noventa y cinco",
+   "type": "dato",
+   "obj": "pilares",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 95,
+    "label": "años bajo llave"
+   }
+  },
+  {
+   "at": "Pero aguas, cabrón,",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "Solo la de 1931",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Y las marcas",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Marcas: aparte",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Tampoco es gratis",
+   "type": "titulo",
+   "obj": "dona",
+   "props": {
+    "titulo": "Cada país",
+    "sub": "pone su reloj"
+   }
+  },
+  {
+   "at": "En México los",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "kicker": "MÉXICO",
+    "titulo": "Vida + 100 años"
+   }
+  },
+  {
+   "at": "Así que antes",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Revisa el país",
+    "sub": "antes de publicar"
+   }
+  },
+  {
+   "at": "Guárdate esto.",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "1931: libre en EE. UU.",
+     "Solo la versión original",
+     "México: vida + 100"
+    ]
+   }
+  },
+  {
+   "at": "Ahora dime:",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ OPINAS",
+    "a": "Libre pronto",
+    "b": "Un siglo"
+   }
+  },
+  {
+   "at": "Porque alguien ya",
+   "type": "hook",
+   "obj": "corte",
+   "props": {
+    "titulo": "SIN CANDADO",
+    "sub": "desde hoy"
+   }
+  }
+ ]
+}

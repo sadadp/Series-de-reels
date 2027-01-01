@@ -1,0 +1,122 @@
+{
+ "slug": "2027-01-01_semanas-imss-900",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Novecientas. Ese",
+   "type": "hook",
+   "obj": "linea",
+   "props": {
+    "kicker": "TU PENSIÓN",
+    "titulo": "900",
+    "sub": "¿te alcanza?"
+   }
+  },
+  {
+   "at": "Va la neta,",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Ley 1997",
+    "sub": "IMSS"
+   }
+  },
+  {
+   "at": "En dos mil veintiséis",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "875 → 900",
+    "sub": "desde el 1 de enero"
+   }
+  },
+  {
+   "at": "Son casi seis",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "+25 semanas",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "Y agárrate, porque",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "Sube cada año",
+    "sub": "hasta 2031"
+   }
+  },
+  {
+   "at": "Mil semanas son",
+   "type": "dato",
+   "obj": "pilares",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 1000,
+    "label": "semanas en 2031"
+   }
+  },
+  {
+   "at": "Ojo con la",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "Cuenta el año",
+    "sub": "en que tramitas",
+    "color": "alerta"
+   }
+  },
+  {
+   "at": "¿Y los de",
+   "type": "titulo",
+   "obj": "dona",
+   "props": {
+    "kicker": "LEY 1973",
+    "titulo": "500 semanas"
+   }
+  },
+  {
+   "at": "Guárdate esto.",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "900 semanas en 2027",
+     "1,000 en 2031",
+     "Vejez: 65 años"
+    ]
+   }
+  },
+  {
+   "at": "Así que no",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "Saca tu constancia",
+    "sub": "y revísala"
+   }
+  },
+  {
+   "at": "Ahora dime:",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ OPINAS",
+    "a": "Más semanas",
+    "b": "Injusto"
+   }
+  },
+  {
+   "at": "Porque a ti",
+   "type": "hook",
+   "obj": "linea",
+   "props": {
+    "titulo": "900",
+    "sub": "¿te alcanza?"
+   }
+  }
+ ]
+}
