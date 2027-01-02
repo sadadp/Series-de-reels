@@ -1,0 +1,113 @@
+{
+ "slug": "2027-01-02_eclipse-agosto-2027",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Seis minutos y",
+   "type": "hook",
+   "obj": "dona",
+   "props": {
+    "kicker": "ECLIPSE 2027",
+    "titulo": "6:23",
+    "sub": "de noche al mediodía"
+   }
+  },
+  {
+   "at": "No mames, no",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "2 de agosto",
+    "sub": "de 2027"
+   }
+  },
+  {
+   "at": "El punto máximo",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Luxor",
+    "sub": "Egipto"
+   }
+  },
+  {
+   "at": "Para que te",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "Más de 6 min",
+    "sub": "lo normal: 2 a 4"
+   }
+  },
+  {
+   "at": "¿Y cómo pasa",
+   "type": "dato",
+   "obj": "dona",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 400,
+    "label": "veces más grande y más lejos"
+   }
+  },
+  {
+   "at": "Ahora la mala",
+   "type": "titulo",
+   "obj": "flujo",
+   "props": {
+    "titulo": "México",
+    "sub": "fuera de la franja total"
+   }
+  },
+  {
+   "at": "Y ojo, pendejadas",
+   "type": "titulo",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Ojo",
+    "sub": "filtro certificado"
+   }
+  },
+  {
+   "at": "¿Por qué importa",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "titulo": "Planea antes",
+    "sub": "o pagas más"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "2 agosto 2027",
+     "Luxor, Egipto",
+     "6 min 23 s",
+     "Filtro certificado"
+    ]
+   }
+  },
+  {
+   "at": "Ahora dime",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ OPINAS",
+    "a": "Viajar",
+    "b": "En el celular"
+   }
+  },
+  {
+   "at": "Piénsalo bien",
+   "type": "hook",
+   "obj": "dona",
+   "props": {
+    "titulo": "6:23",
+    "sub": "¿lo vale?"
+   }
+  }
+ ]
+}

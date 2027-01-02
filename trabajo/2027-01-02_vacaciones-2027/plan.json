@@ -1,0 +1,113 @@
+{
+ "slug": "2027-01-02_vacaciones-2027",
+ "tono": "irreverente",
+ "scenes": [
+  {
+   "at": "Si en tu",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "kicker": "VACACIONES",
+    "titulo": "¿SEIS DÍAS?",
+    "sub": "revisa otra vez"
+   }
+  },
+  {
+   "at": "No mames, esa",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "Desde 2023",
+    "sub": "cambió la ley"
+   }
+  },
+  {
+   "at": "Y van subiendo",
+   "type": "titulo",
+   "obj": "pilares",
+   "props": {
+    "titulo": "Suben cada año",
+    "sub": "14, 16, 18, 20"
+   }
+  },
+  {
+   "at": "Del sexto al",
+   "type": "dato",
+   "obj": "pilares",
+   "props": {
+    "kicker": "DATO BOMBA",
+    "numero": 22,
+    "label": "días del año 6 al 10"
+   }
+  },
+  {
+   "at": "De esos días",
+   "type": "titulo",
+   "obj": "corte",
+   "props": {
+    "titulo": "12 seguidos",
+    "sub": "si tú quieres"
+   }
+  },
+  {
+   "at": "Además te deben",
+   "type": "titulo",
+   "obj": "dona",
+   "props": {
+    "titulo": "Prima 25 %",
+    "sub": "mínimo"
+   }
+  },
+  {
+   "at": "Y tu patrón",
+   "type": "titulo",
+   "obj": "linea",
+   "props": {
+    "titulo": "6 meses",
+    "sub": "de plazo"
+   }
+  },
+  {
+   "at": "¿Y si te",
+   "type": "titulo",
+   "obj": "monedas",
+   "props": {
+    "titulo": "No se venden",
+    "sub": "se descansan"
+   }
+  },
+  {
+   "at": "Guárdate esto",
+   "type": "lista",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "Guárdate esto",
+    "items": [
+     "Año 1: 12 días",
+     "Año 5: 20 días",
+     "Prima: 25 % mínimo",
+     "Plazo: 6 meses"
+    ]
+   }
+  },
+  {
+   "at": "Ahora dime",
+   "type": "dilema",
+   "obj": "monedas",
+   "props": {
+    "kicker": "TÚ QUÉ OPINAS",
+    "a": "Cobrarlas",
+    "b": "Descansar"
+   }
+  },
+  {
+   "at": "Porque por no",
+   "type": "hook",
+   "obj": "tarjeta",
+   "props": {
+    "titulo": "6",
+    "sub": "¿en serio?"
+   }
+  }
+ ]
+}
